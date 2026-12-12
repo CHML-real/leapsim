@@ -1,5 +1,5 @@
 epistemic-space @ git+https://github.com/CHML-real/epistemic-space.git@f1e3bb0b2e1c7c3ceea3ecfd532fe1a45dbc63f7
 kledger @ git+https://github.com/CHML-real/kledger.git@a8e1743fdb756f21357fe7ffc6efffc356f488b1
 epistemic-gate @ git+https://github.com/CHML-real/epistemic-gate.git@33cf347218ee4e384bd853eef1ff5b04d51f83f3
-duens @ git+https://github.com/CHML-real/duens.git@ec8e08c85832dacff17e0611cf167d714c6bb116
+duens @ git+https://github.com/CHML-real/duens.git@ad56ea5a6a93e8febf023585a149800093a50afc
 -e .[dev,chml]
