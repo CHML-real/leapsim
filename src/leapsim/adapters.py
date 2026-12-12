@@ -25,7 +25,7 @@ def ledger_to_tbg(ledger: Ledger, claims: dict[tuple[int, int], list[tuple[float
 
     g = BeliefGraph()
     for e in ledger.entries.values():
-        g.add_node(EventNode(id=f"c{e.key}", label=f"answer={e.answer}"))
+        g.add_node(EventNode(id=f"c{e.key}", label=f"{e.query}={e.answer}"))
     up = BayesianUpdater(g)
     for (a, b), cl in claims.items():
         g.add_edge(BeliefEdge(source_id=f"c{a}", target_id=f"c{b}", relation_type="preference"))

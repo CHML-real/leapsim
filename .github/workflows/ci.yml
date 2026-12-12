@@ -13,6 +13,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python-version }}
-      - run: pip install "epistemic-space @ git+https://github.com/CHML-real/epistemic-space"
+      - run: pip install "epistemic-space @ git+https://github.com/CHML-real/epistemic-space" "kledger @ git+https://github.com/CHML-real/kledger" "epistemic-gate @ git+https://github.com/CHML-real/epistemic-gate" "duens @ git+https://github.com/CHML-real/duens"
       - run: pip install -e ".[dev]"
       - run: pytest -q

@@ -3,6 +3,17 @@
 ## [Unreleased] - 0.2.0.dev0
 
 ### Changed
+- Ledger, gates and ensemble aggregation now come from `kledger`, `epistemic-gate` and `duens`;
+  `leapsim.ledger` and `leapsim.gates` are thin layers. E1–E6 values are unchanged.
+- E5 marks self-admitted claims in the no-verifier condition with verifier `"self"`.
+
+### Added
+- E4 reports the estimated error correlation (`error_rho_bar`) and effective ensemble size (`n_eff`).
+
+### Removed
+- The heuristic scan gate (superseded by the MAPIE gate).
+
+### Changed (earlier in 0.2.0.dev0)
 - Spaces now come from `epistemic-space` (`epispace`); `leapsim.spaces` is a compatibility layer.
 - E6 splits the block with the largest BIC gain instead of the first block that passes,
   so results no longer depend on block numbering.

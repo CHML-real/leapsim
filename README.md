@@ -28,11 +28,15 @@ python run_all.py results   # about 15 s on 2 CPU cores -> results/results.json
 
 ## Layout
 
-`spaces` (re-exports from epistemic-space) · `world` (synthetic world) · `agents` (Generator, Verifier, Outcome) ·
-`ledger` (two-store ledger with rollback) · `gates` (MAPIE gate, ontology gate, efficiency) · `adapters`
-(tbg / ecp / sna) · `experiments` (E1–E6).
+`world` (synthetic world) · `agents` (Generator, Verifier, Outcome) · `experiments` (E1–E6) · `adapters`
+(tbg / ecp / sna). Shared pieces come from sibling packages:
 
-Planned: the ledger, gates and ensemble code move to `kledger`, `epistemic-gate` and `duens`.
+| Package | Used for |
+| --- | --- |
+| [epistemic-space](https://github.com/CHML-real/epistemic-space) | spaces: Fisher–Rao, partition lattice, completeness |
+| [kledger](https://github.com/CHML-real/kledger) | two-store ledger with rollback (E5) |
+| [epistemic-gate](https://github.com/CHML-real/epistemic-gate) | validity gate (E3, E5), ontology gate (E6) |
+| [duens](https://github.com/CHML-real/duens) | ensemble aggregation, minority registry, error correlation (E4) |
 
 ## Contributors
 

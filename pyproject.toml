@@ -18,7 +18,7 @@ classifiers = [
   "Programming Language :: Python :: 3",
   "Topic :: Scientific/Engineering :: Artificial Intelligence",
 ]
-dependencies = ["numpy>=1.24", "scipy>=1.10", "epistemic-space>=0.1.0"]
+dependencies = ["numpy>=1.24", "scipy>=1.10", "epistemic-space>=0.1.0", "kledger>=0.1.0", "epistemic-gate>=0.1.0", "duens>=0.1.0"]
 
 [project.optional-dependencies]
 gate = ["mapie>=1.6"]

@@ -10,10 +10,12 @@ E6 ontology restructure : MDL-gated refinement of a coarse ontology
 from __future__ import annotations
 
 import numpy as np
+from duens import Aggregator, EnsembleMatrix, MinorityRegistry, estimate_correlation
+from epigate import EpistemicGate, OntologyGate
+from kledger import Ledger
 
 from .agents import Generator, Verifier
-from .gates import MapieGate, OntologyGate, efficiency
-from .ledger import Ledger
+from .gates import efficiency
 from .spaces import Partition, completeness, softmax, variation_of_information
 from .world import World
 
@@ -89,9 +91,9 @@ def e3_boundaries(seeds=range(5), taus=(0.5, 0.75, 1.0, 1.5, 2.0, 3.0, 5.0),
             rng = np.random.default_rng(300 + s)
             g = Generator(w, seed=s + 7)
             cal, test = w.sample(n, 0.25, rng), w.sample(n, 0.25, rng)
-            gate = MapieGate(alpha=alpha)
+            gate = EpistemicGate(alpha=alpha, confidence=0.9)
             oc = g.generate(cal, tau, rng)
-            gate.calibrate(oc.confidence, 1 - oc.truth)
+            gate.calibrate(oc.confidence, oc.truth)
             ver = Verifier()
             seen, gen_n, ver_n, val_nov, adm_loss, adm_n, ver_true = set(), 0, 0, 0, 0.0, 0, []
             for _ in range(k_samples):
@@ -101,7 +103,7 @@ def e3_boundaries(seeds=range(5), taus=(0.5, 0.75, 1.0, 1.5, 2.0, 3.0, 5.0),
                     if (i, o.y_hat[i]) in seen:
                         continue
                     seen.add((i, o.y_hat[i]))
-                    if o.confidence[i] >= gate.lam:
+                    if o.confidence[i] >= gate.threshold:
                         adm_n += 1
                         adm_loss += 1 - o.truth[i]
                         ver_n += 1
@@ -110,7 +112,7 @@ def e3_boundaries(seeds=range(5), taus=(0.5, 0.75, 1.0, 1.5, 2.0, 3.0, 5.0),
                             ver_true.append(o.truth[i])
                             val_nov += o.truth[i] * o.novelty[i]
             acc.append(dict(
-                admitted_risk=adm_loss / max(adm_n, 1), lam=gate.lam,
+                admitted_risk=adm_loss / max(adm_n, 1), lam=gate.threshold,
                 risk_violation=float(adm_n > 0 and adm_loss / adm_n > alpha),
                 verified_precision=float(np.mean(ver_true)) if ver_true else np.nan,
                 validated_novel=val_nov,
@@ -148,22 +150,28 @@ def e4_dual_ensemble(seeds=range(5), rhos=(0.0, 0.5, 0.9), M=5, n=2000, tau=0.7)
                                           ontology=onto, familiarity=0.5))
                 b = w.sample(n, 0.25, rng)
                 Y = np.stack([g.generate(b, tau, rng).y_hat for g in gens], 1)   # (n, M)
-                votes = np.stack([(Y == k).sum(1) for k in range(w.k)], 1)
-                maj = votes.argmax(1)
-                agree = votes.max(1) / M
+                ens = EnsembleMatrix(Y, tuple(range(M)), tuple(range(M)) if mode == "crossed_ontology"
+                                     else (0,) * M, n_classes=w.k)
+                maj, support = Aggregator().majority(ens)
+                agree = support
                 maj_true = maj == b.y
-                in_set = votes[np.arange(n), b.y] > 0          # truth survives somewhere
-                minority_true = in_set & ~maj_true             # truth only in minority
+                reg = MinorityRegistry()
+                reg.collect(ens, maj)
+                cov = reg.coverage(b.y, maj)
+                in_set = ens.votes()[np.arange(n), b.y] > 0     # truth survives somewhere
                 unanimous = agree == 1.0
+                corr = estimate_correlation(ens, b.y)
                 acc.append(dict(
                     single_acc=float(np.mean(Y[:, 0] == b.y)),
                     majority_acc=float(maj_true.mean()),
                     coverage=float(in_set.mean()),
-                    minority_only_truth=float(minority_true.mean()),
+                    minority_only_truth=cov["minority_only"],
                     unanimous_rate=float(unanimous.mean()),
                     unanimous_acc=float(maj_true[unanimous].mean()) if unanimous.any() else np.nan,
                     agree_acc_corr=float(np.corrcoef(agree, maj_true)[0, 1]),
-                    mean_candidates=float((votes > 0).sum(1).mean()),
+                    mean_candidates=float((ens.votes() > 0).sum(1).mean()),
+                    error_rho_bar=corr.rho_bar,
+                    n_eff=corr.n_eff,
                 ))
             rows.append({"rho": rho, "mode": mode,
                          **{k: float(np.nanmean([a[k] for a in acc])) for k in acc[0]}})
@@ -203,7 +211,7 @@ def e5_growth(seeds=range(5), T=30, per_round=150, tau=1.5,
             g = Generator(w, seed=s + 7)
             initially_known = w.known.copy()
             ledger, ver, audit = Ledger(), Verifier(), Verifier(fp=0.01, fn=0.01, cost=3.0)
-            gate = MapieGate(alpha=0.4)
+            gate = EpistemicGate(alpha=0.4, confidence=0.9)
             held = w.sample(1500, 0.25, np.random.default_rng(77 + s))
             cost, cum_val, series, calib = 0.0, 0.0, [], []
             for t in range(T):
@@ -215,7 +223,7 @@ def e5_growth(seeds=range(5), T=30, per_round=150, tau=1.5,
                     # a 10% random exploration slice limits selection bias.
                     if calib:
                         cs, cl = map(np.concatenate, zip(*calib[-3:]))
-                        gate.calibrate(cs, cl)
+                        gate.calibrate(cs, 1.0 - cl)   # verifier verdicts as labels
                         send = gate.admit(o.confidence) | (rng.random(b.n) < 0.1)
                     else:
                         send = np.ones(b.n, bool)
@@ -233,21 +241,22 @@ def e5_growth(seeds=range(5), T=30, per_round=150, tau=1.5,
                     sub = type(b)(b.c[idx], b.mask[idx], b.y[idx], b.p_full[idx], b.p_obs[idx])
                     dW = g.learn(sub, o.y_hat[idx])
                     for i in idx:
-                        e = ledger.propose(o.y_hat[i], t, "gen0", o.truth[i], conf=o.confidence[i])
-                        ledger.admit(e.key, t, dW / len(idx))
+                        e = ledger.propose(f"r{t}q{i}", int(o.y_hat[i]), "gen0", t,
+                                           oracle_truth=float(o.truth[i]), conf=float(o.confidence[i]))
+                        # no_verifier = the generator admits its own claims ("self")
+                        ledger.admit(e.key, "self" if cond == "no_verifier" else "verifier", t, dW / len(idx))
                 if cond.endswith("audit") and t % 5 == 4:
                     v = ledger.verified()
                     pick = rng.choice(len(v), size=min(40, len(v)), replace=False) if v else []
                     for j in pick:
                         e = v[j]
                         cost += audit.cost
-                        if not audit.check(np.array([e.truth]), rng)[0]:
-                            u = ledger.retract(e.key, t)
-                            if u is not None:
+                        if not audit.check(np.array([e.oracle_truth]), rng)[0]:
+                            for u in ledger.retract(e.key, t, "audit"):
                                 g.W_hat -= u
-                cum_val = sum(e.truth * (not initially_known[e.answer]) for e in ledger.verified())
+                cum_val = sum(e.oracle_truth * (not initially_known[e.answer]) for e in ledger.verified())
                 held_acc = float(np.mean(g.predict(held).argmax(1) == held.y))
-                n_false = sum(1 - e.truth for e in ledger.verified())
+                n_false = sum(1 - e.oracle_truth for e in ledger.verified())
                 series.append(dict(verified=len(ledger.verified()), precision=ledger.precision(),
                                    false_in_store=float(n_false),
                                    validated_novel=float(cum_val), cost=cost, held_acc=held_acc))

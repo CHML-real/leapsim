@@ -207,7 +207,9 @@
    "unanimous_rate": 0.0369,
    "unanimous_acc": 0.6143868828840434,
    "agree_acc_corr": 0.254054848000259,
-   "mean_candidates": 3.2769999999999997
+   "mean_candidates": 3.2769999999999997,
+   "error_rho_bar": 0.21444511255612664,
+   "n_eff": 2.726344545171596
   },
   {
    "rho": 0.0,
@@ -219,7 +221,9 @@
    "unanimous_rate": 0.022600000000000002,
    "unanimous_acc": 0.7498003848003847,
    "agree_acc_corr": 0.3434803076115521,
-   "mean_candidates": 3.5342
+   "mean_candidates": 3.5342,
+   "error_rho_bar": 0.2024779605740504,
+   "n_eff": 2.7710653185505576
   },
   {
    "rho": 0.5,
@@ -231,7 +235,9 @@
    "unanimous_rate": 0.0964,
    "unanimous_acc": 0.5012823582868574,
    "agree_acc_corr": 0.22131962630526636,
-   "mean_candidates": 2.804
+   "mean_candidates": 2.804,
+   "error_rho_bar": 0.3421509018057706,
+   "n_eff": 2.1349090742954515
   },
   {
    "rho": 0.5,
@@ -243,7 +249,9 @@
    "unanimous_rate": 0.051500000000000004,
    "unanimous_acc": 0.5970075391957511,
    "agree_acc_corr": 0.2570372280457009,
-   "mean_candidates": 3.1655
+   "mean_candidates": 3.1655,
+   "error_rho_bar": 0.3128804386720575,
+   "n_eff": 2.2236763976898164
   },
   {
    "rho": 0.9,
@@ -255,7 +263,9 @@
    "unanimous_rate": 0.20600000000000002,
    "unanimous_acc": 0.39846099209970476,
    "agree_acc_corr": 0.17922877412780527,
-   "mean_candidates": 2.3083
+   "mean_candidates": 2.3083,
+   "error_rho_bar": 0.4792732387875446,
+   "n_eff": 1.7323277985086523
   },
   {
    "rho": 0.9,
@@ -267,7 +277,9 @@
    "unanimous_rate": 0.10049999999999999,
    "unanimous_acc": 0.47924082374847643,
    "agree_acc_corr": 0.19220591757675504,
-   "mean_candidates": 2.7733999999999996
+   "mean_candidates": 2.7733999999999996,
+   "error_rho_bar": 0.43259485624892813,
+   "n_eff": 1.8328638130392645
   }
  ],
  "E5": {

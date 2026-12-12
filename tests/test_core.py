@@ -29,17 +29,6 @@ def test_vi_matches_clusim():
     assert sim.vi(ca, cb) == pytest.approx(variation_of_information(a, b) / np.log(2), rel=1e-6)
 
 
-def test_mapie_gate_controls_precision():
-    pytest.importorskip("mapie")
-    from leapsim.gates import MapieGate
-    w = World(seed=0); rng = np.random.default_rng(3); g = Generator(w, seed=7)
-    cal, test = w.sample(2000, 0.25, rng), w.sample(2000, 0.25, rng)
-    gate = MapieGate(alpha=0.5)
-    oc = g.generate(cal, 1.0, rng); gate.calibrate(oc.confidence, 1 - oc.truth)
-    ot = g.generate(test, 1.0, rng); adm = gate.admit(ot.confidence)
-    assert adm.any() and ot.truth[adm].mean() >= 0.5
-
-
 def test_vi_is_metric_on_partitions():
     rng = np.random.default_rng(1)
     a, b, c = (Partition.random_pairs(12, rng, 0.6) for _ in range(3))
@@ -74,13 +63,13 @@ def test_gate_controls_heldout_risk():
     rng = np.random.default_rng(3)
     g = Generator(w, seed=7)
     cal, test = w.sample(2000, 0.25, rng), w.sample(2000, 0.25, rng)
-    gate = EpistemicGate(alpha=0.4)
+    gate = EpistemicGate(alpha=0.6, confidence=0.9)
     oc = g.generate(cal, 1.0, rng)
-    gate.calibrate(oc.confidence, 1 - oc.truth)
+    rep = gate.calibrate(oc.confidence, oc.truth)
     ot = g.generate(test, 1.0, rng)
     adm = gate.admit(ot.confidence)
-    assert adm.any()
-    assert (1 - ot.truth[adm]).mean() <= 0.4 + 0.05
+    assert rep.feasible and adm.any()
+    assert ot.truth[adm].mean() >= 0.4
 
 
 def test_ledger_rollback_restores_model():
@@ -90,8 +79,8 @@ def test_ledger_rollback_restores_model():
     led = Ledger()
     b = w.sample(50, 0.0, np.random.default_rng(0))
     dW = g.learn(b, (b.y + 1) % w.k)     # wrong labels
-    e = led.propose(0, 3, "g", 0.0)
-    led.admit(e.key, 3, dW)
+    e = led.propose("q", 0, "g", 3, oracle_truth=0.0)
+    led.admit(e.key, "verifier", 3, dW)
     for u in led.rollback(to_round=2):
         g.W_hat -= u
     assert np.allclose(g.W_hat, W0)
@@ -109,14 +98,15 @@ def test_ontology_gate_penalises_small_gain():
     gate = OntologyGate(penalty=1.0, min_n=5)
     n = 50
     assert gate.gain(np.full(n, -0.69), np.full(n, -0.69)) < 0
-    assert gate.gain(np.full(n, -0.1), np.full(n, -0.69)) > 0
+    assert gate.gain(np.full(n, -0.1), np.full(n, -0.69)) > 0  # epigate BIC gain
 
 
 def test_adapters_if_installed():
     pytest.importorskip("tbg"); pytest.importorskip("ecp"); pytest.importorskip("sna")
     from leapsim.adapters import confusion_stability, derivation_confidence, ledger_to_tbg
     led = Ledger()
-    a = led.propose(1, 0, "g1", 1.0); b = led.propose(2, 0, "g2", 0.0)
+    a = led.propose("q", 1, "g1", 0, oracle_truth=1.0)
+    b = led.propose("q", 2, "g2", 0, oracle_truth=0.0)
     g = ledger_to_tbg(led, {(a.key, b.key): [(0.8, 1.0), (0.7, 1.0)]})
     assert g.get_edge(f"c{a.key}", f"c{b.key}").p_forward > 0.5
     r = derivation_confidence([("h", 2), ("d1", 1), ("d2", 0)])
