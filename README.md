@@ -1,5 +1,7 @@
 # leapsim
 
+[![PyPI](https://img.shields.io/pypi/v/leapsim)](https://pypi.org/project/leapsim/) [![Python](https://img.shields.io/pypi/pyversions/leapsim)](https://pypi.org/project/leapsim/) [![CI](https://github.com/CHML-real/leapsim/actions/workflows/ci.yml/badge.svg)](https://github.com/CHML-real/leapsim/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 Simulation testbed for generative leaps in language models: intuition vs hallucination, sources of error,
 uncertainty boundaries, dual ensembles, self-regulated knowledge growth and ontology restructuring.
 
@@ -40,15 +42,18 @@ The same-budget control tests whether MDL improves the choice of which groups to
 
 ## Install and run
 
-The library is on PyPI: `python -m pip install leapsim`. To reproduce the results, use the pinned
-development setup:
+```bash
+python -m pip install leapsim             # experiments E1–E6b and the claim checks
+python -m pip install "leapsim[chml]"     # optional exporters to tbg, ecp and sna
+```
 
-    python -m pip install -r requirements-dev.txt
-    python -m pytest -q
-    python run_all.py results
+To reproduce `results/results.json`, use the pinned development setup from the repository root:
 
-Run these commands from the repository root. The requirements file installs the four sibling
-packages at pinned GitHub commits.
+```bash
+python -m pip install -r requirements-dev.txt   # sibling packages at their v0.1.1 commits
+python -m pytest -q
+python run_all.py results
+```
 
 The runner writes standard JSON with schema version 2. Undefined statistics and unavailable thresholds
 are represented by null. Default runs use five seeds and E3 risk targets 0.4, 0.5 and 0.6.
@@ -65,6 +70,17 @@ Use the --seeds 30 option for a larger run.
 | [kledger](https://github.com/CHML-real/kledger) | two-store ledger with rollback (E5) |
 | [epistemic-gate](https://github.com/CHML-real/epistemic-gate) | validity gate (E3, E5), ontology gate (E6) |
 | [duens](https://github.com/CHML-real/duens) | ensemble aggregation, minority registry, error correlation (E4) |
+
+## Related packages
+
+| Package | Role |
+| --- | --- |
+| [epistemic-space](https://pypi.org/project/epistemic-space/) | shared types: predictive simplex, partition lattice, prompt lattice, five-axis outcome, cost ledger |
+| [kledger](https://pypi.org/project/kledger/) | two-store knowledge ledger with an append-only event log |
+| [epistemic-gate](https://pypi.org/project/epistemic-gate/) | validity gate, efficiency frontier and ontology gate on a MAPIE backend |
+| [duens](https://pypi.org/project/duens/) | dual ensembles, error-correlation estimates and minority hypotheses |
+| **leapsim** (this package) | simulation testbed built on the four packages above |
+| [leapsim-bench](https://github.com/CHML-real/leapsim-bench) | benchmark runs and result files (GitHub only) |
 
 ## Contributors
 

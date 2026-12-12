@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Documentation
+
+- README: PyPI, Python, CI and license badges, a related-packages table and PyPI install commands.
+
 ## [0.2.0] - 2026-12-12
 
 ### Changed
