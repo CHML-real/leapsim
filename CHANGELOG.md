@@ -1,0 +1,15 @@
+# Changelog
+
+## [Unreleased] - 0.2.0.dev0
+
+### Changed
+- Spaces now come from `epistemic-space` (`epispace`); `leapsim.spaces` is a compatibility layer.
+- E6 splits the block with the largest BIC gain instead of the first block that passes,
+  so results no longer depend on block numbering.
+- E3 and E5 use the MAPIE risk-control gate (`MapieGate`).
+- src layout, hatchling build.
+
+## [0.1.0] - 2026-12-12
+
+### Added
+- Synthetic world, generators, verifier, two-store ledger, gates and experiments E1–E6.
