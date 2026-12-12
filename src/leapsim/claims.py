@@ -53,10 +53,13 @@ def _c2(r):
 
 
 def _c3(r):
-    rates = [row["risk_violation"] for p in r["E3"]["profiles"] for row in p["rows"]
-             if row["risk_violation"] is not None and np.isfinite(row["risk_violation"])]
-    v = float(np.mean(rates)) if rates else float("nan")
-    return v, 0.10, bool(rates) and v <= 0.10
+    """Learn-then-Test controls, per setting, the share of calibration draws that certify a
+    threshold whose risk exceeds alpha; draws that admit nothing are not violations.
+    Value = mean of that unconditional share over all E3 settings."""
+    shares = [(row["risk_violation"] or 0.0) * (1.0 - row["empty_gate_frac"])
+              for p in r["E3"]["profiles"] for row in p["rows"]]
+    v = float(np.mean(shares)) if shares else float("nan")
+    return v, 0.10, bool(shares) and v <= 0.10
 
 
 def _e4(r, rho, mode):
@@ -111,7 +114,7 @@ CLAIMS: tuple[Claim, ...] = (
     Claim("C1a", "H2", "Prompt masking (0.5) lowers task value at tau=1: prompt_effect > 0", _c1a),
     Claim("C1b", "H2", "Model error (0.6) lowers task value at tau=1: model_effect > 0", _c1b),
     Claim("C2", "H2", "A complete prompt still leaves world error > 0 (completeness is not truth)", _c2),
-    Claim("C3", "H3", "Validity gate: mean seed-level risk-violation rate <= 0.10", _c3),
+    Claim("C3", "H3", "Validity gate: mean unconditional violation share over E3 settings <= 0.10 (abstention = no violation; amended 2026-12-12)", _c3),
     Claim("C4a", "H4", "Unanimous accuracy falls when shared error rises (rho 0 -> 0.9, same ontology)", _c4a),
     Claim("C4b", "H4", "Crossed ontologies beat a shared ontology in plurality accuracy at every rho", _c4b),
     Claim("C5a", "H5", "Self-admission without verification has negative net claims per cost", _c5a),

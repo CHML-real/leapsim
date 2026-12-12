@@ -2,6 +2,11 @@
 
 ## [Unreleased] - 0.2.0.dev0
 
+### Changed
+
+- Claim C3 now uses the unconditional violation share that Learn-then-Test controls
+  (abstention counts as no violation); amended after the stage-3 sweep.
+
 ### Added
 
 - E6b: a twin-class world whose true ontology needs merges; bidirectional MDL (split and merge,

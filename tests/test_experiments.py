@@ -106,3 +106,10 @@ def test_claims_are_evaluated_and_unevaluable_ones_flagged():
     from leapsim.claims import evaluate_claims
     out = evaluate_claims({})
     assert all(c["passed"] is None and c["note"].startswith("not evaluable") for c in out)
+
+
+def test_c3_counts_abstentions_as_no_violation():
+    from leapsim.claims import _c3
+    rows = [{"risk_violation": 1 / 3, "empty_gate_frac": 0.7}, {"risk_violation": None, "empty_gate_frac": 1.0}]
+    value, ref, passed = _c3({"E3": {"profiles": [{"rows": rows}]}})
+    assert value == pytest.approx(0.05) and ref == 0.10 and passed

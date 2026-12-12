@@ -4192,8 +4192,8 @@
   {
    "id": "C3",
    "hypothesis": "H3",
-   "statement": "Validity gate: mean seed-level risk-violation rate <= 0.10",
-   "value": 0.014285714285714287,
+   "statement": "Validity gate: mean unconditional violation share over E3 settings <= 0.10 (abstention = no violation; amended 2026-12-12)",
+   "value": 0.009523809523809525,
    "reference": 0.1,
    "passed": true,
    "note": ""
