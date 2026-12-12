@@ -2,11 +2,16 @@
 
 ## [Unreleased] - 0.2.0.dev0
 
+### Added
+
+- E1 reports `intuition_rate` and `hallucination_rate` from the shared epistemic-space `Outcome5` rule.
+
 ### Fixed
 
 - Added paired utility-threshold interventions, order-averaged error attribution, and tied-score AUROC.
 - Aligned E3 calibration and evaluation, excluded empty admissions from risk, and added risk sweeps.
 - Distinguished plurality and majority, tracked distinct knowledge classes, and restored familiarity on retraction.
+- Regenerated results with the patched epistemic-space, kledger and epistemic-gate; pins updated.
 - Added matched ontology-refinement controls, pinned development dependencies, and emitted strict JSON (schema 2).
 
 ### Changed

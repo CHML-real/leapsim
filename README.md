@@ -23,6 +23,10 @@ A correct known answer earns 1, a correct novel answer earns 2, and a false answ
 The simulator uses the full-context answer law to score candidates after generation. Prompt masking
 and model error are crossed on matched queries and sampling uniforms.
 
+E1 also reports `intuition_rate` and `hallucination_rate` with the shared `Outcome5` rule from
+epistemic-space: intuition is a true novel answer, hallucination a false answer with model confidence at
+least 0.5. Labels are assigned after generation from realised correctness and never feed back into sampling.
+
 E3 calibrates one candidate per prompt using noisy evaluator labels and the simulator's known error
 rates. It applies the same selection rule in calibration and evaluation. Risk is conditional on
 admission. Efficiency includes calibration and test generation and verification. The sampled

@@ -23,6 +23,8 @@
     "realised_error_rate": 0.30060000000000003,
     "auroc_conf_novel": 0.8295631145339989,
     "auroc_ground_novel": 0.8295631145339989,
+    "intuition_rate": 0.3208666666666667,
+    "hallucination_rate": 0.14033333333333334,
     "prompt_effect": 0.0,
     "model_effect": 0.0,
     "interaction": 0.0
@@ -42,6 +44,8 @@
     "realised_error_rate": 0.5441999999999999,
     "auroc_conf_novel": 0.6790639535931415,
     "auroc_ground_novel": 0.9303236985552024,
+    "intuition_rate": 0.21033333333333334,
+    "hallucination_rate": 0.3994,
     "prompt_effect": 0.0,
     "model_effect": 0.3362666666666667,
     "interaction": 5.551115123125783e-18
@@ -61,6 +65,8 @@
     "realised_error_rate": 0.5349999999999999,
     "auroc_conf_novel": 0.714777795233319,
     "auroc_ground_novel": 0.7315065975132825,
+    "intuition_rate": 0.21113333333333334,
+    "hallucination_rate": 0.3104666666666667,
     "prompt_effect": 0.31899999999999995,
     "model_effect": 0.0,
     "interaction": 0.0
@@ -80,6 +86,8 @@
     "realised_error_rate": 0.6616666666666666,
     "auroc_conf_novel": 0.6528696502590765,
     "auroc_ground_novel": 0.822155582878124,
+    "intuition_rate": 0.1564,
+    "hallucination_rate": 0.46286666666666665,
     "prompt_effect": 0.12960000000000002,
     "model_effect": 0.1468666666666667,
     "interaction": -0.18939999999999999
@@ -99,6 +107,8 @@
     "realised_error_rate": 0.6850666666666666,
     "auroc_conf_novel": 0.6712955438228032,
     "auroc_ground_novel": 0.6846536301613135,
+    "intuition_rate": 0.14253333333333335,
+    "hallucination_rate": 0.3604666666666667,
     "prompt_effect": 0.4924666666666667,
     "model_effect": 0.0,
     "interaction": 0.0
@@ -118,6 +128,8 @@
     "realised_error_rate": 0.7550000000000001,
     "auroc_conf_novel": 0.6384247239782246,
     "auroc_ground_novel": 0.7421068417161674,
+    "intuition_rate": 0.11673333333333333,
+    "hallucination_rate": 0.4684666666666667,
     "prompt_effect": 0.23266666666666666,
     "model_effect": 0.07646666666666668,
     "interaction": -0.2598
@@ -137,6 +149,8 @@
     "realised_error_rate": 0.8140666666666666,
     "auroc_conf_novel": 0.6721566538845543,
     "auroc_ground_novel": 0.6731669698747778,
+    "intuition_rate": 0.08413333333333332,
+    "hallucination_rate": 0.26820000000000005,
     "prompt_effect": 0.6351333333333333,
     "model_effect": 0.0,
     "interaction": 0.0
@@ -156,6 +170,8 @@
     "realised_error_rate": 0.8472666666666667,
     "auroc_conf_novel": 0.6356547398014638,
     "auroc_ground_novel": 0.7017796485656376,
+    "intuition_rate": 0.07286666666666668,
+    "hallucination_rate": 0.35473333333333334,
     "prompt_effect": 0.33093333333333336,
     "model_effect": 0.03206666666666667,
     "interaction": -0.3042
@@ -175,6 +191,8 @@
     "realised_error_rate": 0.33399999999999996,
     "auroc_conf_novel": 0.8559250247192425,
     "auroc_ground_novel": 0.8559250247192425,
+    "intuition_rate": 0.3044666666666666,
+    "hallucination_rate": 0.12466666666666666,
     "prompt_effect": 0.0,
     "model_effect": 0.0,
     "interaction": 0.0
@@ -194,6 +212,8 @@
     "realised_error_rate": 0.5555333333333333,
     "auroc_conf_novel": 0.6959283638723782,
     "auroc_ground_novel": 0.9319972352666219,
+    "intuition_rate": 0.2048,
+    "hallucination_rate": 0.37006666666666665,
     "prompt_effect": 0.0,
     "model_effect": 0.2912666666666667,
     "interaction": 0.0
@@ -213,6 +233,8 @@
     "realised_error_rate": 0.5556,
     "auroc_conf_novel": 0.7400206065369923,
     "auroc_ground_novel": 0.7553106103747286,
+    "intuition_rate": 0.20086666666666667,
+    "hallucination_rate": 0.28019999999999995,
     "prompt_effect": 0.28659999999999997,
     "model_effect": 0.0,
     "interaction": 0.0
@@ -232,6 +254,8 @@
     "realised_error_rate": 0.6716,
     "auroc_conf_novel": 0.6736370333320265,
     "auroc_ground_novel": 0.8283653445879366,
+    "intuition_rate": 0.15153333333333335,
+    "hallucination_rate": 0.42786666666666673,
     "prompt_effect": 0.1287333333333333,
     "model_effect": 0.13340000000000002,
     "interaction": -0.15786666666666668
@@ -251,6 +275,8 @@
     "realised_error_rate": 0.6990000000000001,
     "auroc_conf_novel": 0.6887026710064278,
     "auroc_ground_novel": 0.7007354319637262,
+    "intuition_rate": 0.136,
+    "hallucination_rate": 0.3244,
     "prompt_effect": 0.4496666666666666,
     "model_effect": 0.0,
     "interaction": 0.0
@@ -270,6 +296,8 @@
     "realised_error_rate": 0.7615999999999999,
     "auroc_conf_novel": 0.6534087088811833,
     "auroc_ground_novel": 0.7458160677128799,
+    "intuition_rate": 0.11266666666666665,
+    "hallucination_rate": 0.42700000000000005,
     "prompt_effect": 0.22679999999999997,
     "model_effect": 0.06839999999999999,
     "interaction": -0.22286666666666669
@@ -289,6 +317,8 @@
     "realised_error_rate": 0.8256,
     "auroc_conf_novel": 0.6907481256480305,
     "auroc_ground_novel": 0.6921811620236558,
+    "intuition_rate": 0.07913333333333335,
+    "hallucination_rate": 0.2352,
     "prompt_effect": 0.5866666666666667,
     "model_effect": 0.0,
     "interaction": 0.0
@@ -308,6 +338,8 @@
     "realised_error_rate": 0.8518666666666667,
     "auroc_conf_novel": 0.6473615611592143,
     "auroc_ground_novel": 0.7019250228708097,
+    "intuition_rate": 0.0688,
+    "hallucination_rate": 0.31479999999999997,
     "prompt_effect": 0.32393333333333335,
     "model_effect": 0.028533333333333365,
     "interaction": -0.2627333333333333
@@ -327,6 +359,8 @@
     "realised_error_rate": 0.3784,
     "auroc_conf_novel": 0.8840310419821401,
     "auroc_ground_novel": 0.8840310419821401,
+    "intuition_rate": 0.28406666666666663,
+    "hallucination_rate": 0.11013333333333333,
     "prompt_effect": 0.0,
     "model_effect": 0.0,
     "interaction": 0.0
@@ -346,6 +380,8 @@
     "realised_error_rate": 0.5662,
     "auroc_conf_novel": 0.7095400994927625,
     "auroc_ground_novel": 0.9345009630512371,
+    "intuition_rate": 0.19913333333333333,
+    "hallucination_rate": 0.3390666666666667,
     "prompt_effect": 0.0,
     "model_effect": 0.23866666666666667,
     "interaction": 0.0
@@ -365,6 +401,8 @@
     "realised_error_rate": 0.5783999999999999,
     "auroc_conf_novel": 0.7625440767003381,
     "auroc_ground_novel": 0.7767365325256421,
+    "intuition_rate": 0.19073333333333334,
+    "hallucination_rate": 0.25006666666666666,
     "prompt_effect": 0.24813333333333332,
     "model_effect": 0.0,
     "interaction": 0.0
@@ -384,6 +422,8 @@
     "realised_error_rate": 0.6833333333333333,
     "auroc_conf_novel": 0.6874342817000968,
     "auroc_ground_novel": 0.8407466817159085,
+    "intuition_rate": 0.14686666666666667,
+    "hallucination_rate": 0.39026666666666665,
     "prompt_effect": 0.129,
     "model_effect": 0.11953333333333334,
     "interaction": -0.11913333333333331
@@ -403,6 +443,8 @@
     "realised_error_rate": 0.7190666666666667,
     "auroc_conf_novel": 0.7181189151322186,
     "auroc_ground_novel": 0.7292237183236071,
+    "intuition_rate": 0.126,
+    "hallucination_rate": 0.2876666666666667,
     "prompt_effect": 0.40693333333333337,
     "model_effect": 0.0,
     "interaction": 0.0
@@ -422,6 +464,8 @@
     "realised_error_rate": 0.7701333333333334,
     "auroc_conf_novel": 0.6638961476772026,
     "auroc_ground_novel": 0.7543155427152354,
+    "intuition_rate": 0.10866666666666666,
+    "hallucination_rate": 0.38166666666666665,
     "prompt_effect": 0.2266,
     "model_effect": 0.05833333333333335,
     "interaction": -0.1803333333333333
@@ -441,6 +485,8 @@
     "realised_error_rate": 0.8394,
     "auroc_conf_novel": 0.7074115332833226,
     "auroc_ground_novel": 0.7134798012442108,
+    "intuition_rate": 0.07206666666666667,
+    "hallucination_rate": 0.19813333333333333,
     "prompt_effect": 0.5385333333333333,
     "model_effect": 0.0,
     "interaction": 0.0
@@ -460,6 +506,8 @@
     "realised_error_rate": 0.8601999999999999,
     "auroc_conf_novel": 0.6609964593748379,
     "auroc_ground_novel": 0.7125699566604606,
+    "intuition_rate": 0.0658,
+    "hallucination_rate": 0.27280000000000004,
     "prompt_effect": 0.3218,
     "model_effect": 0.021933333333333315,
     "interaction": -0.2167333333333333
@@ -479,6 +527,8 @@
     "realised_error_rate": 0.4636,
     "auroc_conf_novel": 0.9166016401778382,
     "auroc_ground_novel": 0.9166016401778382,
+    "intuition_rate": 0.2428,
+    "hallucination_rate": 0.08726666666666666,
     "prompt_effect": 0.0,
     "model_effect": 0.0,
     "interaction": 0.0
@@ -498,6 +548,8 @@
     "realised_error_rate": 0.6002,
     "auroc_conf_novel": 0.7471272102786535,
     "auroc_ground_novel": 0.9414348213041592,
+    "intuition_rate": 0.18406666666666666,
+    "hallucination_rate": 0.2806666666666667,
     "prompt_effect": 0.0,
     "model_effect": 0.16213333333333332,
     "interaction": 0.0
@@ -517,6 +569,8 @@
     "realised_error_rate": 0.6332666666666668,
     "auroc_conf_novel": 0.8065283555312938,
     "auroc_ground_novel": 0.8201995927999759,
+    "intuition_rate": 0.16406666666666664,
+    "hallucination_rate": 0.19253333333333333,
     "prompt_effect": 0.2007333333333333,
     "model_effect": 0.0,
     "interaction": 0.0
@@ -536,6 +590,8 @@
     "realised_error_rate": 0.7103333333333333,
     "auroc_conf_novel": 0.7190201911410135,
     "auroc_ground_novel": 0.8555475574611758,
+    "intuition_rate": 0.13246666666666668,
+    "hallucination_rate": 0.3152666666666667,
     "prompt_effect": 0.12026666666666666,
     "model_effect": 0.08166666666666669,
     "interaction": -0.08046666666666664
@@ -555,6 +611,8 @@
     "realised_error_rate": 0.7657999999999999,
     "auroc_conf_novel": 0.7599942979138523,
     "auroc_ground_novel": 0.772106668167463,
+    "intuition_rate": 0.10553333333333333,
+    "hallucination_rate": 0.21539999999999998,
     "prompt_effect": 0.3454666666666667,
     "model_effect": 0.0,
     "interaction": 0.0
@@ -574,6 +632,8 @@
     "realised_error_rate": 0.7966000000000001,
     "auroc_conf_novel": 0.7039825588060257,
     "auroc_ground_novel": 0.7834725702672213,
+    "intuition_rate": 0.09519999999999999,
+    "hallucination_rate": 0.2972666666666667,
     "prompt_effect": 0.2179333333333333,
     "model_effect": 0.034599999999999964,
     "interaction": -0.12753333333333336
@@ -593,6 +653,8 @@
     "realised_error_rate": 0.8638666666666668,
     "auroc_conf_novel": 0.7285946758854661,
     "auroc_ground_novel": 0.7445312166653227,
+    "intuition_rate": 0.0612,
+    "hallucination_rate": 0.14126666666666665,
     "prompt_effect": 0.45233333333333325,
     "model_effect": 0.0,
     "interaction": 0.0
@@ -612,6 +674,8 @@
     "realised_error_rate": 0.8769333333333333,
     "auroc_conf_novel": 0.6778364048228672,
     "auroc_ground_novel": 0.738324378043065,
+    "intuition_rate": 0.057733333333333324,
+    "hallucination_rate": 0.19533333333333333,
     "prompt_effect": 0.30266666666666675,
     "model_effect": 0.012466666666666714,
     "interaction": -0.14966666666666661
@@ -631,6 +695,8 @@
     "realised_error_rate": 0.5492666666666667,
     "auroc_conf_novel": 0.9381146743857866,
     "auroc_ground_novel": 0.9381146743857866,
+    "intuition_rate": 0.20406666666666667,
+    "hallucination_rate": 0.0692,
     "prompt_effect": 0.0,
     "model_effect": 0.0,
     "interaction": 0.0
@@ -650,6 +716,8 @@
     "realised_error_rate": 0.643,
     "auroc_conf_novel": 0.7848243816132451,
     "auroc_ground_novel": 0.9480072808725911,
+    "intuition_rate": 0.1654,
+    "hallucination_rate": 0.23220000000000002,
     "prompt_effect": 0.0,
     "model_effect": 0.10739999999999998,
     "interaction": 0.0
@@ -669,6 +737,8 @@
     "realised_error_rate": 0.6929333333333334,
     "auroc_conf_novel": 0.841837922237962,
     "auroc_ground_novel": 0.8537821326441717,
+    "intuition_rate": 0.13733333333333336,
+    "hallucination_rate": 0.1502666666666667,
     "prompt_effect": 0.16393333333333332,
     "model_effect": 0.0,
     "interaction": 0.0
@@ -688,6 +758,8 @@
     "realised_error_rate": 0.7394000000000001,
     "auroc_conf_novel": 0.7440810317581176,
     "auroc_ground_novel": 0.8662156847856197,
+    "intuition_rate": 0.1196,
+    "hallucination_rate": 0.25120000000000003,
     "prompt_effect": 0.10566666666666669,
     "model_effect": 0.04913333333333334,
     "interaction": -0.05826666666666665
@@ -707,6 +779,8 @@
     "realised_error_rate": 0.8016,
     "auroc_conf_novel": 0.7889939079674803,
     "auroc_ground_novel": 0.8016542296989945,
+    "intuition_rate": 0.08833333333333333,
+    "hallucination_rate": 0.16233333333333333,
     "prompt_effect": 0.28266666666666673,
     "model_effect": 0.0,
     "interaction": 0.0
@@ -726,6 +800,8 @@
     "realised_error_rate": 0.8230000000000001,
     "auroc_conf_novel": 0.7344946778258661,
     "auroc_ground_novel": 0.8121338777627617,
+    "intuition_rate": 0.08053333333333333,
+    "hallucination_rate": 0.23126666666666668,
     "prompt_effect": 0.1963333333333333,
     "model_effect": 0.021066666666666633,
     "interaction": -0.08633333333333335
@@ -745,6 +821,8 @@
     "realised_error_rate": 0.8903333333333334,
     "auroc_conf_novel": 0.75042179298714,
     "auroc_ground_novel": 0.7688685487222626,
+    "intuition_rate": 0.0496,
+    "hallucination_rate": 0.10046666666666666,
     "prompt_effect": 0.37839999999999996,
     "model_effect": 0.0,
     "interaction": 0.0
@@ -764,6 +842,8 @@
     "realised_error_rate": 0.8926666666666667,
     "auroc_conf_novel": 0.7044004049691474,
     "auroc_ground_novel": 0.7638640089389436,
+    "intuition_rate": 0.05113333333333333,
+    "hallucination_rate": 0.14573333333333333,
     "prompt_effect": 0.2726,
     "model_effect": 0.0016000000000000014,
     "interaction": -0.10579999999999998
@@ -783,6 +863,8 @@
     "realised_error_rate": 0.6863333333333335,
     "auroc_conf_novel": 0.9595190469455682,
     "auroc_ground_novel": 0.9595190469455682,
+    "intuition_rate": 0.14253333333333332,
+    "hallucination_rate": 0.04893333333333333,
     "prompt_effect": 0.0,
     "model_effect": 0.0,
     "interaction": 0.0
@@ -802,6 +884,8 @@
     "realised_error_rate": 0.7256666666666667,
     "auroc_conf_novel": 0.8288863669700792,
     "auroc_ground_novel": 0.9598615057614956,
+    "intuition_rate": 0.12933333333333336,
+    "hallucination_rate": 0.16319999999999998,
     "prompt_effect": 0.0,
     "model_effect": 0.044599999999999994,
     "interaction": 0.0
@@ -821,6 +905,8 @@
     "realised_error_rate": 0.7822666666666668,
     "auroc_conf_novel": 0.8776784632335124,
     "auroc_ground_novel": 0.8903357946578538,
+    "intuition_rate": 0.09686666666666666,
+    "hallucination_rate": 0.09693333333333334,
     "prompt_effect": 0.10726666666666666,
     "model_effect": 0.0,
     "interaction": 0.0
@@ -840,6 +926,8 @@
     "realised_error_rate": 0.8008666666666666,
     "auroc_conf_novel": 0.7924617087674249,
     "auroc_ground_novel": 0.8940802897094603,
+    "intuition_rate": 0.09179999999999999,
+    "hallucination_rate": 0.16973333333333335,
     "prompt_effect": 0.08,
     "model_effect": 0.017333333333333333,
     "interaction": -0.02726666666666666
@@ -859,6 +947,8 @@
     "realised_error_rate": 0.8552,
     "auroc_conf_novel": 0.8207727282329612,
     "auroc_ground_novel": 0.8360130971273388,
+    "intuition_rate": 0.06586666666666667,
+    "hallucination_rate": 0.101,
     "prompt_effect": 0.1864,
     "model_effect": 0.0,
     "interaction": 0.0
@@ -878,6 +968,8 @@
     "realised_error_rate": 0.8654,
     "auroc_conf_novel": 0.7679196109870432,
     "auroc_ground_novel": 0.8440369431664234,
+    "intuition_rate": 0.06226666666666667,
+    "hallucination_rate": 0.14666666666666667,
     "prompt_effect": 0.1498,
     "model_effect": 0.007999999999999962,
     "interaction": -0.036600000000000035
@@ -897,6 +989,8 @@
     "realised_error_rate": 0.9144,
     "auroc_conf_novel": 0.7552801735060595,
     "auroc_ground_novel": 0.7741434763068508,
+    "intuition_rate": 0.038733333333333335,
+    "hallucination_rate": 0.06106666666666667,
     "prompt_effect": 0.25179999999999997,
     "model_effect": 0.0,
     "interaction": 0.0
@@ -916,6 +1010,8 @@
     "realised_error_rate": 0.9180666666666667,
     "auroc_conf_novel": 0.7395850977956512,
     "auroc_ground_novel": 0.7957138747374483,
+    "intuition_rate": 0.037,
+    "hallucination_rate": 0.08933333333333332,
     "prompt_effect": 0.209,
     "model_effect": 0.0018000000000000238,
     "interaction": -0.04279999999999997
@@ -939,7 +1035,7 @@
    "model": 0.17532378337466478,
    "ontology": 0.1302641585659571,
    "total": 0.7415388907283775,
-   "completeness": 0.7289775365320041
+   "completeness": 0.728977536532005
   },
   {
    "mask_rate": 0.5,
@@ -948,7 +1044,7 @@
    "model": 0.1502192916940762,
    "ontology": 0.11473863401625026,
    "total": 0.8122676575688557,
-   "completeness": 0.5123841500433426
+   "completeness": 0.5123841500433433
   },
   {
    "mask_rate": 0.75,
@@ -957,7 +1053,7 @@
    "model": 0.1348093266668075,
    "ontology": 0.10038966560047072,
    "total": 0.8790203413523223,
-   "completeness": 0.31252418339084637
+   "completeness": 0.31252418339084675
   }
  ],
  "E3": {
@@ -1222,18 +1318,18 @@
       "efficiency_sd": 0.004624550696850049
      },
      {
-      "admitted_risk": 0.5370983858406668,
-      "admitted_count": 896.8,
-      "coverage": 0.4484,
+      "admitted_risk": 0.5358734059844255,
+      "admitted_count": 891.0,
+      "coverage": 0.4455,
       "empty_gate_frac": 0.0,
       "risk_violation": 0.0,
-      "verified_precision": 0.9023418746763614,
-      "verified_true_novel": 142.4,
-      "efficiency": 0.023300327036580477,
+      "verified_precision": 0.9024707821852239,
+      "verified_true_novel": 141.8,
+      "efficiency": 0.023222804294599997,
       "tau": 1.5,
       "threshold_median": 0.8,
-      "admitted_risk_pooled": 0.5472792149866191,
-      "efficiency_sd": 0.004524917853292747
+      "admitted_risk_pooled": 0.5456790123456791,
+      "efficiency_sd": 0.004570983307493071
      },
      {
       "admitted_risk": 0.5394011860851206,
@@ -1300,7 +1396,7 @@
    "registered_alternatives_per_prompt": 2.5369,
    "unanimous_rate": 0.0369,
    "unanimous_acc": 0.6143868828840434,
-   "agree_acc_corr": 0.27705393895106195,
+   "agree_acc_corr": 0.2770539389510622,
    "mean_candidates": 3.2769999999999997,
    "error_rho_bar": 0.21444511255612664,
    "n_eff": 2.726344545171596
@@ -1319,7 +1415,7 @@
    "registered_alternatives_per_prompt": 2.8088,
    "unanimous_rate": 0.022600000000000002,
    "unanimous_acc": 0.7498003848003847,
-   "agree_acc_corr": 0.36472906356722923,
+   "agree_acc_corr": 0.3647290635672294,
    "mean_candidates": 3.5342,
    "error_rho_bar": 0.2024779605740504,
    "n_eff": 2.7710653185505576
@@ -1338,7 +1434,7 @@
    "registered_alternatives_per_prompt": 2.0077999999999996,
    "unanimous_rate": 0.0964,
    "unanimous_acc": 0.5012823582868574,
-   "agree_acc_corr": 0.23319029141925593,
+   "agree_acc_corr": 0.23319029141925585,
    "mean_candidates": 2.804,
    "error_rho_bar": 0.3421509018057706,
    "n_eff": 2.1349090742954515
@@ -1357,7 +1453,7 @@
    "registered_alternatives_per_prompt": 2.3666000000000005,
    "unanimous_rate": 0.051500000000000004,
    "unanimous_acc": 0.5970075391957511,
-   "agree_acc_corr": 0.2732684338776486,
+   "agree_acc_corr": 0.27326843387764893,
    "mean_candidates": 3.1655,
    "error_rho_bar": 0.3128804386720575,
    "n_eff": 2.2236763976898164
@@ -1376,7 +1472,7 @@
    "registered_alternatives_per_prompt": 1.4486,
    "unanimous_rate": 0.20600000000000002,
    "unanimous_acc": 0.39846099209970476,
-   "agree_acc_corr": 0.18807204783145096,
+   "agree_acc_corr": 0.18807204783145098,
    "mean_candidates": 2.3083,
    "error_rho_bar": 0.4792732387875446,
    "n_eff": 1.7323277985086523
@@ -1395,7 +1491,7 @@
    "registered_alternatives_per_prompt": 1.9003999999999999,
    "unanimous_rate": 0.10049999999999999,
    "unanimous_acc": 0.47924082374847643,
-   "agree_acc_corr": 0.19810392081068395,
+   "agree_acc_corr": 0.19810392081068398,
    "mean_candidates": 2.7733999999999996,
    "error_rho_bar": 0.43259485624892813,
    "n_eff": 1.8328638130392645
@@ -2647,13 +2743,13 @@
   "mdl": [
    {
     "round": 0,
-    "vi": 0.6353849155132838,
+    "vi": 0.6353849155132831,
     "groups": 13.0,
     "held_acc": 0.24786666666666662
    },
    {
     "round": 1,
-    "vi": 0.5776226504666214,
+    "vi": 0.5776226504666211,
     "groups": 14.0,
     "held_acc": 0.2692
    },
@@ -2665,133 +2761,133 @@
    },
    {
     "round": 3,
-    "vi": 0.4620981203732965,
+    "vi": 0.4620981203732969,
     "groups": 16.0,
     "held_acc": 0.3204
    },
    {
     "round": 4,
-    "vi": 0.4043358553266344,
+    "vi": 0.4043358553266348,
     "groups": 17.0,
     "held_acc": 0.32880000000000004
    },
    {
     "round": 5,
-    "vi": 0.34657359027997287,
+    "vi": 0.34657359027997264,
     "groups": 18.0,
     "held_acc": 0.3509333333333333
    },
    {
     "round": 6,
-    "vi": 0.28881132523331116,
+    "vi": 0.28881132523331055,
     "groups": 19.0,
     "held_acc": 0.3592
    },
    {
     "round": 7,
-    "vi": 0.23104906018664906,
+    "vi": 0.23104906018664845,
     "groups": 20.0,
     "held_acc": 0.368
    },
    {
     "round": 8,
-    "vi": 0.1848392481493198,
+    "vi": 0.18483924814931876,
     "groups": 20.8,
     "held_acc": 0.37439999999999996
    },
    {
     "round": 9,
-    "vi": 0.1270769831026577,
+    "vi": 0.12707698310265664,
     "groups": 21.8,
     "held_acc": 0.3872
    },
    {
     "round": 10,
-    "vi": 0.10397207708399314,
+    "vi": 0.10397207708399178,
     "groups": 22.2,
     "held_acc": 0.3905333333333333
    },
    {
     "round": 11,
-    "vi": 0.08086717106532752,
+    "vi": 0.08086717106532695,
     "groups": 22.6,
     "held_acc": 0.396
    },
    {
     "round": 12,
-    "vi": 0.08086717106532752,
+    "vi": 0.08086717106532695,
     "groups": 22.6,
     "held_acc": 0.396
    },
    {
     "round": 13,
-    "vi": 0.08086717106532752,
+    "vi": 0.08086717106532695,
     "groups": 22.6,
     "held_acc": 0.396
    },
    {
     "round": 14,
-    "vi": 0.08086717106532752,
+    "vi": 0.08086717106532695,
     "groups": 22.6,
     "held_acc": 0.396
    },
    {
     "round": 15,
-    "vi": 0.08086717106532752,
+    "vi": 0.08086717106532695,
     "groups": 22.6,
     "held_acc": 0.396
    },
    {
     "round": 16,
-    "vi": 0.06931471805599525,
+    "vi": 0.06931471805599453,
     "groups": 22.8,
     "held_acc": 0.396
    },
    {
     "round": 17,
-    "vi": 0.05776226504666297,
+    "vi": 0.05776226504666211,
     "groups": 23.0,
     "held_acc": 0.3977333333333333
    },
    {
     "round": 18,
-    "vi": 0.05776226504666297,
+    "vi": 0.05776226504666211,
     "groups": 23.0,
     "held_acc": 0.3977333333333333
    },
    {
     "round": 19,
-    "vi": 0.05776226504666297,
+    "vi": 0.05776226504666211,
     "groups": 23.0,
     "held_acc": 0.3977333333333333
    },
    {
     "round": 20,
-    "vi": 0.05776226504666297,
+    "vi": 0.05776226504666211,
     "groups": 23.0,
     "held_acc": 0.3977333333333333
    },
    {
     "round": 21,
-    "vi": 0.05776226504666297,
+    "vi": 0.05776226504666211,
     "groups": 23.0,
     "held_acc": 0.3977333333333333
    },
    {
     "round": 22,
-    "vi": 0.05776226504666297,
+    "vi": 0.05776226504666211,
     "groups": 23.0,
     "held_acc": 0.3977333333333333
    },
    {
     "round": 23,
-    "vi": 0.05776226504666297,
+    "vi": 0.05776226504666211,
     "groups": 23.0,
     "held_acc": 0.3977333333333333
    },
    {
     "round": 24,
-    "vi": 0.0462098120373307,
+    "vi": 0.046209812037329684,
     "groups": 23.2,
     "held_acc": 0.39893333333333336
    }
@@ -2799,151 +2895,151 @@
   "no_split": [
    {
     "round": 0,
-    "vi": 0.6931471805599454,
+    "vi": 0.6931471805599453,
     "groups": 12.0,
     "held_acc": 0.21173333333333333
    },
    {
     "round": 1,
-    "vi": 0.6931471805599454,
+    "vi": 0.6931471805599453,
     "groups": 12.0,
     "held_acc": 0.21173333333333333
    },
    {
     "round": 2,
-    "vi": 0.6931471805599454,
+    "vi": 0.6931471805599453,
     "groups": 12.0,
     "held_acc": 0.21173333333333333
    },
    {
     "round": 3,
-    "vi": 0.6931471805599454,
+    "vi": 0.6931471805599453,
     "groups": 12.0,
     "held_acc": 0.21173333333333333
    },
    {
     "round": 4,
-    "vi": 0.6931471805599454,
+    "vi": 0.6931471805599453,
     "groups": 12.0,
     "held_acc": 0.21173333333333333
    },
    {
     "round": 5,
-    "vi": 0.6931471805599454,
+    "vi": 0.6931471805599453,
     "groups": 12.0,
     "held_acc": 0.21173333333333333
    },
    {
     "round": 6,
-    "vi": 0.6931471805599454,
+    "vi": 0.6931471805599453,
     "groups": 12.0,
     "held_acc": 0.21173333333333333
    },
    {
     "round": 7,
-    "vi": 0.6931471805599454,
+    "vi": 0.6931471805599453,
     "groups": 12.0,
     "held_acc": 0.21173333333333333
    },
    {
     "round": 8,
-    "vi": 0.6931471805599454,
+    "vi": 0.6931471805599453,
     "groups": 12.0,
     "held_acc": 0.21173333333333333
    },
    {
     "round": 9,
-    "vi": 0.6931471805599454,
+    "vi": 0.6931471805599453,
     "groups": 12.0,
     "held_acc": 0.21173333333333333
    },
    {
     "round": 10,
-    "vi": 0.6931471805599454,
+    "vi": 0.6931471805599453,
     "groups": 12.0,
     "held_acc": 0.21173333333333333
    },
    {
     "round": 11,
-    "vi": 0.6931471805599454,
+    "vi": 0.6931471805599453,
     "groups": 12.0,
     "held_acc": 0.21173333333333333
    },
    {
     "round": 12,
-    "vi": 0.6931471805599454,
+    "vi": 0.6931471805599453,
     "groups": 12.0,
     "held_acc": 0.21173333333333333
    },
    {
     "round": 13,
-    "vi": 0.6931471805599454,
+    "vi": 0.6931471805599453,
     "groups": 12.0,
     "held_acc": 0.21173333333333333
    },
    {
     "round": 14,
-    "vi": 0.6931471805599454,
+    "vi": 0.6931471805599453,
     "groups": 12.0,
     "held_acc": 0.21173333333333333
    },
    {
     "round": 15,
-    "vi": 0.6931471805599454,
+    "vi": 0.6931471805599453,
     "groups": 12.0,
     "held_acc": 0.21173333333333333
    },
    {
     "round": 16,
-    "vi": 0.6931471805599454,
+    "vi": 0.6931471805599453,
     "groups": 12.0,
     "held_acc": 0.21173333333333333
    },
    {
     "round": 17,
-    "vi": 0.6931471805599454,
+    "vi": 0.6931471805599453,
     "groups": 12.0,
     "held_acc": 0.21173333333333333
    },
    {
     "round": 18,
-    "vi": 0.6931471805599454,
+    "vi": 0.6931471805599453,
     "groups": 12.0,
     "held_acc": 0.21173333333333333
    },
    {
     "round": 19,
-    "vi": 0.6931471805599454,
+    "vi": 0.6931471805599453,
     "groups": 12.0,
     "held_acc": 0.21173333333333333
    },
    {
     "round": 20,
-    "vi": 0.6931471805599454,
+    "vi": 0.6931471805599453,
     "groups": 12.0,
     "held_acc": 0.21173333333333333
    },
    {
     "round": 21,
-    "vi": 0.6931471805599454,
+    "vi": 0.6931471805599453,
     "groups": 12.0,
     "held_acc": 0.21173333333333333
    },
    {
     "round": 22,
-    "vi": 0.6931471805599454,
+    "vi": 0.6931471805599453,
     "groups": 12.0,
     "held_acc": 0.21173333333333333
    },
    {
     "round": 23,
-    "vi": 0.6931471805599454,
+    "vi": 0.6931471805599453,
     "groups": 12.0,
     "held_acc": 0.21173333333333333
    },
    {
     "round": 24,
-    "vi": 0.6931471805599454,
+    "vi": 0.6931471805599453,
     "groups": 12.0,
     "held_acc": 0.21173333333333333
    }
@@ -2951,151 +3047,151 @@
   "matched_random": [
    {
     "round": 0,
-    "vi": 0.6353849155132837,
+    "vi": 0.6353849155132831,
     "groups": 13.0,
     "held_acc": 0.23213333333333336
    },
    {
     "round": 1,
-    "vi": 0.5776226504666214,
+    "vi": 0.5776226504666211,
     "groups": 14.0,
     "held_acc": 0.2573333333333333
    },
    {
     "round": 2,
-    "vi": 0.5198603854199588,
+    "vi": 0.5198603854199589,
     "groups": 15.0,
     "held_acc": 0.27293333333333336
    },
    {
     "round": 3,
-    "vi": 0.46209812037329634,
+    "vi": 0.4620981203732969,
     "groups": 16.0,
     "held_acc": 0.28586666666666666
    },
    {
     "round": 4,
-    "vi": 0.4043358553266344,
+    "vi": 0.4043358553266348,
     "groups": 17.0,
     "held_acc": 0.29946666666666666
    },
    {
     "round": 5,
-    "vi": 0.34657359027997287,
+    "vi": 0.34657359027997264,
     "groups": 18.0,
     "held_acc": 0.3068000000000001
    },
    {
     "round": 6,
-    "vi": 0.28881132523331116,
+    "vi": 0.28881132523331055,
     "groups": 19.0,
     "held_acc": 0.33546666666666664
    },
    {
     "round": 7,
-    "vi": 0.23104906018664906,
+    "vi": 0.23104906018664845,
     "groups": 20.0,
     "held_acc": 0.3486666666666667
    },
    {
     "round": 8,
-    "vi": 0.18483924814931924,
+    "vi": 0.18483924814931876,
     "groups": 20.8,
     "held_acc": 0.3618666666666666
    },
    {
     "round": 9,
-    "vi": 0.12707698310265786,
+    "vi": 0.12707698310265664,
     "groups": 21.8,
     "held_acc": 0.37733333333333335
    },
    {
     "round": 10,
-    "vi": 0.10397207708399332,
+    "vi": 0.10397207708399178,
     "groups": 22.2,
     "held_acc": 0.38
    },
    {
     "round": 11,
-    "vi": 0.0808671710653277,
+    "vi": 0.08086717106532695,
     "groups": 22.6,
     "held_acc": 0.386
    },
    {
     "round": 12,
-    "vi": 0.0808671710653277,
+    "vi": 0.08086717106532695,
     "groups": 22.6,
     "held_acc": 0.386
    },
    {
     "round": 13,
-    "vi": 0.0808671710653277,
+    "vi": 0.08086717106532695,
     "groups": 22.6,
     "held_acc": 0.386
    },
    {
     "round": 14,
-    "vi": 0.0808671710653277,
+    "vi": 0.08086717106532695,
     "groups": 22.6,
     "held_acc": 0.386
    },
    {
     "round": 15,
-    "vi": 0.0808671710653277,
+    "vi": 0.08086717106532695,
     "groups": 22.6,
     "held_acc": 0.386
    },
    {
     "round": 16,
-    "vi": 0.06931471805599543,
+    "vi": 0.06931471805599453,
     "groups": 22.8,
     "held_acc": 0.38826666666666665
    },
    {
     "round": 17,
-    "vi": 0.05776226504666315,
+    "vi": 0.05776226504666211,
     "groups": 23.0,
     "held_acc": 0.39239999999999997
    },
    {
     "round": 18,
-    "vi": 0.05776226504666315,
+    "vi": 0.05776226504666211,
     "groups": 23.0,
     "held_acc": 0.39239999999999997
    },
    {
     "round": 19,
-    "vi": 0.05776226504666315,
+    "vi": 0.05776226504666211,
     "groups": 23.0,
     "held_acc": 0.39239999999999997
    },
    {
     "round": 20,
-    "vi": 0.05776226504666315,
+    "vi": 0.05776226504666211,
     "groups": 23.0,
     "held_acc": 0.39239999999999997
    },
    {
     "round": 21,
-    "vi": 0.05776226504666315,
+    "vi": 0.05776226504666211,
     "groups": 23.0,
     "held_acc": 0.39239999999999997
    },
    {
     "round": 22,
-    "vi": 0.05776226504666315,
+    "vi": 0.05776226504666211,
     "groups": 23.0,
     "held_acc": 0.39239999999999997
    },
    {
     "round": 23,
-    "vi": 0.05776226504666315,
+    "vi": 0.05776226504666211,
     "groups": 23.0,
     "held_acc": 0.39239999999999997
    },
    {
     "round": 24,
-    "vi": 0.0462098120373307,
+    "vi": 0.046209812037329684,
     "groups": 23.2,
     "held_acc": 0.39253333333333335
    }
@@ -3103,67 +3199,67 @@
   "always_random": [
    {
     "round": 0,
-    "vi": 0.635384915513284,
+    "vi": 0.6353849155132831,
     "groups": 13.0,
     "held_acc": 0.23213333333333336
    },
    {
     "round": 1,
-    "vi": 0.5776226504666218,
+    "vi": 0.5776226504666211,
     "groups": 14.0,
     "held_acc": 0.2516
    },
    {
     "round": 2,
-    "vi": 0.5198603854199592,
+    "vi": 0.519860385419959,
     "groups": 15.0,
     "held_acc": 0.2713333333333333
    },
    {
     "round": 3,
-    "vi": 0.46209812037329634,
+    "vi": 0.4620981203732969,
     "groups": 16.0,
     "held_acc": 0.2917333333333333
    },
    {
     "round": 4,
-    "vi": 0.4043358553266344,
+    "vi": 0.4043358553266348,
     "groups": 17.0,
     "held_acc": 0.3089333333333334
    },
    {
     "round": 5,
-    "vi": 0.34657359027997287,
+    "vi": 0.34657359027997264,
     "groups": 18.0,
     "held_acc": 0.33053333333333335
    },
    {
     "round": 6,
-    "vi": 0.2888113252333113,
+    "vi": 0.28881132523331055,
     "groups": 19.0,
     "held_acc": 0.3401333333333333
    },
    {
     "round": 7,
-    "vi": 0.23104906018664906,
+    "vi": 0.23104906018664845,
     "groups": 20.0,
     "held_acc": 0.3602666666666666
    },
    {
     "round": 8,
-    "vi": 0.1732867951399868,
+    "vi": 0.17328679513998632,
     "groups": 21.0,
     "held_acc": 0.36546666666666666
    },
    {
     "round": 9,
-    "vi": 0.11552453009332542,
+    "vi": 0.11552453009332422,
     "groups": 22.0,
     "held_acc": 0.37693333333333334
    },
    {
     "round": 10,
-    "vi": 0.05776226504666404,
+    "vi": 0.05776226504666211,
     "groups": 23.0,
     "held_acc": 0.3892
    },

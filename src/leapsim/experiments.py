@@ -15,6 +15,7 @@ from math import factorial
 import numpy as np
 from duens import EnsembleMatrix, MinorityRegistry, estimate_correlation
 from epigate import EpistemicGate, OntologyGate
+from epispace import Outcome5
 from kledger import Ledger
 from scipy.special import expit
 from scipy.stats import rankdata
@@ -73,6 +74,7 @@ def e1_leap(seeds=range(5), taus=(0.5, 0.75, 1.0, 1.5, 2.0, 3.0), n=3000,
                         realised_error_rate=float((~correct).mean()),
                         auroc_conf_novel=_auroc(p[i, y][novel], correct[novel]),
                         auroc_ground_novel=_auroc(b.p_obs[i, y][novel], correct[novel]),
+                        **_outcome_label_rates(correct, b.p_obs[i, y], novel, p[i, y]),
                     ))
     rows = []
     for (tau, mask, error), values in cells.items():
@@ -97,6 +99,14 @@ def e1_leap(seeds=range(5), taus=(0.5, 0.75, 1.0, 1.5, 2.0, 3.0), n=3000,
                 probability_threshold={"known": false_cost / (1 + false_cost),
                                        "novel": false_cost / (1 + novelty_bonus + false_cost)},
                 rows=rows)
+
+
+def _outcome_label_rates(correct, grounding, novel, confidence):
+    """Post-verification label rates from the shared epistemic-space Outcome5 rule
+    (intuition = true and novel; hallucination = false with confidence >= 0.5)."""
+    labels = Outcome5.build(correct.astype(float), np.clip(grounding, 0.0, 1.0), novel.astype(float),
+                            np.clip(confidence, 0.0, 1.0)).labels()
+    return {f"{name}_rate": float(np.mean(labels == name)) for name in ("intuition", "hallucination")}
 
 
 def _mean_rows(rows):
