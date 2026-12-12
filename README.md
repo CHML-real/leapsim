@@ -40,12 +40,15 @@ The same-budget control tests whether MDL improves the choice of which groups to
 
 ## Install and run
 
+The library is on PyPI: `python -m pip install leapsim`. To reproduce the results, use the pinned
+development setup:
+
     python -m pip install -r requirements-dev.txt
     python -m pytest -q
     python run_all.py results
 
 Run these commands from the repository root. The requirements file installs the four sibling
-packages at pinned GitHub commits, including dependencies unavailable in the package index.
+packages at pinned GitHub commits.
 
 The runner writes standard JSON with schema version 2. Undefined statistics and unavailable thresholds
 are represented by null. Default runs use five seeds and E3 risk targets 0.4, 0.5 and 0.6.

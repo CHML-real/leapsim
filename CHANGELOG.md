@@ -1,6 +1,8 @@
 # Changelog
 
-## [Unreleased] - 0.2.0.dev0
+## [Unreleased]
+
+## [0.2.0] - 2026-12-12
 
 ### Changed
 
