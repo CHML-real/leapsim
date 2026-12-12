@@ -75,15 +75,28 @@ def test_gate_controls_heldout_risk():
 def test_ledger_rollback_restores_model():
     w = World(seed=0)
     g = Generator(w, seed=7)
-    W0 = g.W_hat.copy()
+    original_weights = g.W_hat.copy()
     led = Ledger()
-    b = w.sample(50, 0.0, np.random.default_rng(0))
-    dW = g.learn(b, (b.y + 1) % w.k)     # wrong labels
-    e = led.propose("q", 0, "g", 3, oracle_truth=0.0)
-    led.admit(e.key, "verifier", 3, dW)
-    for u in led.rollback(to_round=2):
-        g.W_hat -= u
-    assert np.allclose(g.W_hat, W0)
+    batch = w.sample(2, 0.0, np.random.default_rng(0))
+    original_predictions = g.predict(batch)
+    target = np.flatnonzero(~w.known)[0]
+    labels = np.full(batch.n, target)
+    updates = g.learn_contributions(batch, labels)
+    assert not np.allclose(updates[0], updates[1])
+    for i, update in enumerate(updates):
+        entry = led.propose(f"q{i}", int(target), "g", 0, oracle_truth=0.0)
+        led.admit(entry.key, "verifier", i + 2, update)
+
+    active = led.rollback(to_round=2)
+    g.undo_learning(active, (e.answer for e in led.verified()))
+    assert np.allclose(g.W_hat, original_weights + updates[0])
+    assert g.known[target]
+
+    active = led.rollback(to_round=1)
+    g.undo_learning(active, (e.answer for e in led.verified()))
+    assert np.allclose(g.W_hat, original_weights)
+    assert np.allclose(g.predict(batch), original_predictions)
+    assert np.array_equal(g.known, w.known)
     assert not led.verified()
 
 

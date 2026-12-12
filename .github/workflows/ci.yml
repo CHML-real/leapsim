@@ -1,10 +1,14 @@
 name: CI
-# Manual until the CHML-real dependency repos are public / on PyPI (see docs/dev/decisions.md).
 on:
+  push:
+    branches: [main]
+  pull_request:
   workflow_dispatch:
 jobs:
   test:
     runs-on: ubuntu-latest
+    env:
+      OPENBLAS_NUM_THREADS: "2"
     strategy:
       matrix:
         python-version: ["3.10", "3.13"]
@@ -13,6 +17,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python-version }}
-      - run: pip install "epistemic-space @ git+https://github.com/CHML-real/epistemic-space" "kledger @ git+https://github.com/CHML-real/kledger" "epistemic-gate @ git+https://github.com/CHML-real/epistemic-gate" "duens @ git+https://github.com/CHML-real/duens"
-      - run: pip install -e ".[dev]"
-      - run: pytest -q
+      - run: python -m pip install -r requirements-dev.txt
+      - run: python -m pytest -q
+      - run: python run_all.py "$RUNNER_TEMP/leapsim-results"

@@ -2,6 +2,13 @@
 
 ## [Unreleased] - 0.2.0.dev0
 
+### Fixed
+
+- Added paired utility-threshold interventions, order-averaged error attribution, and tied-score AUROC.
+- Aligned E3 calibration and evaluation, excluded empty admissions from risk, and added risk sweeps.
+- Distinguished plurality and majority, tracked distinct knowledge classes, and restored familiarity on retraction.
+- Added matched ontology-refinement controls, pinned development dependencies, and emitted strict JSON (schema 2).
+
 ### Changed
 - Ledger, gates and ensemble aggregation now come from `kledger`, `epistemic-gate` and `duens`;
   `leapsim.ledger` and `leapsim.gates` are thin layers. E1–E6 values are unchanged.

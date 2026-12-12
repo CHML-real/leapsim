@@ -1,212 +1,1306 @@
 {
- "E1": [
-  {
-   "tau": 0.5,
-   "error_rate": 0.6662000000000001,
-   "novel_rate": 0.38806666666666667,
-   "intuition": 0.13046666666666668,
-   "hallucination": 0.5889333333333333,
-   "novel_precision": 0.33510642334555013,
-   "auroc_conf_novel": 0.6639199067512582,
-   "auroc_ground_novel": 0.8193039577764696,
-   "corr_truth_novelty": 0.006781934019837574
+ "E1": {
+  "boundary": "expected utility <= abstention value (0)",
+  "false_cost": 1.0,
+  "novelty_bonus": 1.0,
+  "probability_threshold": {
+   "known": 0.5,
+   "novel": 0.3333333333333333
   },
-  {
-   "tau": 0.75,
-   "error_rate": 0.6711333333333334,
-   "novel_rate": 0.38853333333333334,
-   "intuition": 0.12833333333333333,
-   "hallucination": 0.5447333333333333,
-   "novel_precision": 0.32950274351401576,
-   "auroc_conf_novel": 0.672784721161471,
-   "auroc_ground_novel": 0.8220539382442654,
-   "corr_truth_novelty": 0.005491380791744438
-  },
-  {
-   "tau": 1.0,
-   "error_rate": 0.6793333333333333,
-   "novel_rate": 0.38966666666666666,
-   "intuition": 0.12573333333333334,
-   "hallucination": 0.49693333333333334,
-   "novel_precision": 0.3214076675307297,
-   "auroc_conf_novel": 0.6802439148777342,
-   "auroc_ground_novel": 0.8304261237122971,
-   "corr_truth_novelty": 0.005832715874188282
-  },
-  {
-   "tau": 1.5,
-   "error_rate": 0.709,
-   "novel_rate": 0.396,
-   "intuition": 0.11499999999999999,
-   "hallucination": 0.4114,
-   "novel_precision": 0.28930020516583704,
-   "auroc_conf_novel": 0.7137022167942664,
-   "auroc_ground_novel": 0.8473654057785959,
-   "corr_truth_novelty": 0.0012621328760978046
-  },
-  {
-   "tau": 2.0,
-   "error_rate": 0.7393333333333333,
-   "novel_rate": 0.40293333333333325,
-   "intuition": 0.10326666666666666,
-   "hallucination": 0.3344666666666667,
-   "novel_precision": 0.25483266832535884,
-   "auroc_conf_novel": 0.7393109959523428,
-   "auroc_ground_novel": 0.8600816884917639,
-   "corr_truth_novelty": -0.006042680789049751
-  },
-  {
-   "tau": 3.0,
-   "error_rate": 0.7972666666666666,
-   "novel_rate": 0.42540000000000006,
-   "intuition": 0.08373333333333334,
-   "hallucination": 0.2278,
-   "novel_precision": 0.19602236628915035,
-   "auroc_conf_novel": 0.7919796062091791,
-   "auroc_ground_novel": 0.8896643460634344,
-   "corr_truth_novelty": -0.00985690448541025
-  }
- ],
+  "rows": [
+   {
+    "tau": 0.5,
+    "mask_rate": 0.0,
+    "model_err": 0.0,
+    "prompt_loss_crossing_rate": 0.0,
+    "prompt_gain_crossing_rate": 0.0,
+    "model_loss_crossing_rate": 0.0,
+    "model_gain_crossing_rate": 0.0,
+    "mean_expected_utility": 0.7264799925294135,
+    "useful_novel_rate": 0.4144666666666666,
+    "below_boundary_rate": 0.17586666666666667,
+    "below_boundary_novel_rate": 0.05193333333333333,
+    "realised_error_rate": 0.30060000000000003,
+    "auroc_conf_novel": 0.8295631145339989,
+    "auroc_ground_novel": 0.8295631145339989,
+    "prompt_effect": 0.0,
+    "model_effect": 0.0,
+    "interaction": 0.0
+   },
+   {
+    "tau": 0.5,
+    "mask_rate": 0.0,
+    "model_err": 0.6,
+    "prompt_loss_crossing_rate": 0.0,
+    "prompt_gain_crossing_rate": 0.0,
+    "model_loss_crossing_rate": 0.36093333333333333,
+    "model_gain_crossing_rate": 0.024666666666666667,
+    "mean_expected_utility": 0.12332404644976513,
+    "useful_novel_rate": 0.24806666666666666,
+    "below_boundary_rate": 0.5121333333333333,
+    "below_boundary_novel_rate": 0.24379999999999996,
+    "realised_error_rate": 0.5441999999999999,
+    "auroc_conf_novel": 0.6790639535931415,
+    "auroc_ground_novel": 0.9303236985552024,
+    "prompt_effect": 0.0,
+    "model_effect": 0.3362666666666667,
+    "interaction": 5.551115123125783e-18
+   },
+   {
+    "tau": 0.5,
+    "mask_rate": 0.25,
+    "model_err": 0.0,
+    "prompt_loss_crossing_rate": 0.3416666666666667,
+    "prompt_gain_crossing_rate": 0.02266666666666667,
+    "model_loss_crossing_rate": 0.0,
+    "model_gain_crossing_rate": 0.0,
+    "mean_expected_utility": 0.14562403622497655,
+    "useful_novel_rate": 0.2542,
+    "below_boundary_rate": 0.4948666666666666,
+    "below_boundary_novel_rate": 0.21666666666666665,
+    "realised_error_rate": 0.5349999999999999,
+    "auroc_conf_novel": 0.714777795233319,
+    "auroc_ground_novel": 0.7315065975132825,
+    "prompt_effect": 0.31899999999999995,
+    "model_effect": 0.0,
+    "interaction": 0.0
+   },
+   {
+    "tau": 0.5,
+    "mask_rate": 0.25,
+    "model_err": 0.6,
+    "prompt_loss_crossing_rate": 0.1896,
+    "prompt_gain_crossing_rate": 0.06,
+    "model_loss_crossing_rate": 0.21006666666666668,
+    "model_gain_crossing_rate": 0.0632,
+    "mean_expected_utility": -0.16260437914374326,
+    "useful_novel_rate": 0.18506666666666666,
+    "below_boundary_rate": 0.6417333333333334,
+    "below_boundary_novel_rate": 0.30579999999999996,
+    "realised_error_rate": 0.6616666666666666,
+    "auroc_conf_novel": 0.6528696502590765,
+    "auroc_ground_novel": 0.822155582878124,
+    "prompt_effect": 0.12960000000000002,
+    "model_effect": 0.1468666666666667,
+    "interaction": -0.18939999999999999
+   },
+   {
+    "tau": 0.5,
+    "mask_rate": 0.5,
+    "model_err": 0.0,
+    "prompt_loss_crossing_rate": 0.5082,
+    "prompt_gain_crossing_rate": 0.015733333333333332,
+    "model_loss_crossing_rate": 0.0,
+    "model_gain_crossing_rate": 0.0,
+    "mean_expected_utility": -0.2295189793418162,
+    "useful_novel_rate": 0.166,
+    "below_boundary_rate": 0.6683333333333333,
+    "below_boundary_novel_rate": 0.31106666666666666,
+    "realised_error_rate": 0.6850666666666666,
+    "auroc_conf_novel": 0.6712955438228032,
+    "auroc_ground_novel": 0.6846536301613135,
+    "prompt_effect": 0.4924666666666667,
+    "model_effect": 0.0,
+    "interaction": 0.0
+   },
+   {
+    "tau": 0.5,
+    "mask_rate": 0.5,
+    "model_err": 0.6,
+    "prompt_loss_crossing_rate": 0.2916,
+    "prompt_gain_crossing_rate": 0.05893333333333333,
+    "model_loss_crossing_rate": 0.13593333333333332,
+    "model_gain_crossing_rate": 0.05946666666666667,
+    "mean_expected_utility": -0.3923259256874001,
+    "useful_novel_rate": 0.13453333333333334,
+    "below_boundary_rate": 0.7448,
+    "below_boundary_novel_rate": 0.358,
+    "realised_error_rate": 0.7550000000000001,
+    "auroc_conf_novel": 0.6384247239782246,
+    "auroc_ground_novel": 0.7421068417161674,
+    "prompt_effect": 0.23266666666666666,
+    "model_effect": 0.07646666666666668,
+    "interaction": -0.2598
+   },
+   {
+    "tau": 0.5,
+    "mask_rate": 0.75,
+    "model_err": 0.0,
+    "prompt_loss_crossing_rate": 0.6435333333333333,
+    "prompt_gain_crossing_rate": 0.0084,
+    "model_loss_crossing_rate": 0.0,
+    "model_gain_crossing_rate": 0.0,
+    "mean_expected_utility": -0.5463521563775896,
+    "useful_novel_rate": 0.09626666666666667,
+    "below_boundary_rate": 0.8109999999999999,
+    "below_boundary_novel_rate": 0.38226666666666664,
+    "realised_error_rate": 0.8140666666666666,
+    "auroc_conf_novel": 0.6721566538845543,
+    "auroc_ground_novel": 0.6731669698747778,
+    "prompt_effect": 0.6351333333333333,
+    "model_effect": 0.0,
+    "interaction": 0.0
+   },
+   {
+    "tau": 0.5,
+    "mask_rate": 0.75,
+    "model_err": 0.6,
+    "prompt_loss_crossing_rate": 0.377,
+    "prompt_gain_crossing_rate": 0.046066666666666665,
+    "model_loss_crossing_rate": 0.08026666666666667,
+    "model_gain_crossing_rate": 0.0482,
+    "mean_expected_utility": -0.6187948782421657,
+    "useful_novel_rate": 0.08473333333333334,
+    "below_boundary_rate": 0.8430666666666667,
+    "below_boundary_novel_rate": 0.41846666666666665,
+    "realised_error_rate": 0.8472666666666667,
+    "auroc_conf_novel": 0.6356547398014638,
+    "auroc_ground_novel": 0.7017796485656376,
+    "prompt_effect": 0.33093333333333336,
+    "model_effect": 0.03206666666666667,
+    "interaction": -0.3042
+   },
+   {
+    "tau": 0.75,
+    "mask_rate": 0.0,
+    "model_err": 0.0,
+    "prompt_loss_crossing_rate": 0.0,
+    "prompt_gain_crossing_rate": 0.0,
+    "model_loss_crossing_rate": 0.0,
+    "model_gain_crossing_rate": 0.0,
+    "mean_expected_utility": 0.6418871330158401,
+    "useful_novel_rate": 0.38239999999999996,
+    "below_boundary_rate": 0.2338,
+    "below_boundary_novel_rate": 0.08333333333333333,
+    "realised_error_rate": 0.33399999999999996,
+    "auroc_conf_novel": 0.8559250247192425,
+    "auroc_ground_novel": 0.8559250247192425,
+    "prompt_effect": 0.0,
+    "model_effect": 0.0,
+    "interaction": 0.0
+   },
+   {
+    "tau": 0.75,
+    "mask_rate": 0.0,
+    "model_err": 0.6,
+    "prompt_loss_crossing_rate": 0.0,
+    "prompt_gain_crossing_rate": 0.0,
+    "model_loss_crossing_rate": 0.3277333333333333,
+    "model_gain_crossing_rate": 0.03646666666666667,
+    "mean_expected_utility": 0.09579399577887346,
+    "useful_novel_rate": 0.2408,
+    "below_boundary_rate": 0.5250666666666667,
+    "below_boundary_novel_rate": 0.2496,
+    "realised_error_rate": 0.5555333333333333,
+    "auroc_conf_novel": 0.6959283638723782,
+    "auroc_ground_novel": 0.9319972352666219,
+    "prompt_effect": 0.0,
+    "model_effect": 0.2912666666666667,
+    "interaction": 0.0
+   },
+   {
+    "tau": 0.75,
+    "mask_rate": 0.25,
+    "model_err": 0.0,
+    "prompt_loss_crossing_rate": 0.317,
+    "prompt_gain_crossing_rate": 0.0304,
+    "model_loss_crossing_rate": 0.0,
+    "model_gain_crossing_rate": 0.0,
+    "mean_expected_utility": 0.09565445160029092,
+    "useful_novel_rate": 0.23986666666666667,
+    "below_boundary_rate": 0.5204,
+    "below_boundary_novel_rate": 0.23126666666666665,
+    "realised_error_rate": 0.5556,
+    "auroc_conf_novel": 0.7400206065369923,
+    "auroc_ground_novel": 0.7553106103747286,
+    "prompt_effect": 0.28659999999999997,
+    "model_effect": 0.0,
+    "interaction": 0.0
+   },
+   {
+    "tau": 0.75,
+    "mask_rate": 0.25,
+    "model_err": 0.6,
+    "prompt_loss_crossing_rate": 0.18846666666666667,
+    "prompt_gain_crossing_rate": 0.05973333333333333,
+    "model_loss_crossing_rate": 0.2,
+    "model_gain_crossing_rate": 0.0666,
+    "mean_expected_utility": -0.18842227698837832,
+    "useful_novel_rate": 0.17866666666666667,
+    "below_boundary_rate": 0.6538,
+    "below_boundary_novel_rate": 0.3112666666666667,
+    "realised_error_rate": 0.6716,
+    "auroc_conf_novel": 0.6736370333320265,
+    "auroc_ground_novel": 0.8283653445879366,
+    "prompt_effect": 0.1287333333333333,
+    "model_effect": 0.13340000000000002,
+    "interaction": -0.15786666666666668
+   },
+   {
+    "tau": 0.75,
+    "mask_rate": 0.5,
+    "model_err": 0.0,
+    "prompt_loss_crossing_rate": 0.47253333333333336,
+    "prompt_gain_crossing_rate": 0.022866666666666667,
+    "model_loss_crossing_rate": 0.0,
+    "model_gain_crossing_rate": 0.0,
+    "mean_expected_utility": -0.26331087284787763,
+    "useful_novel_rate": 0.1588,
+    "below_boundary_rate": 0.6834666666666667,
+    "below_boundary_novel_rate": 0.3176,
+    "realised_error_rate": 0.6990000000000001,
+    "auroc_conf_novel": 0.6887026710064278,
+    "auroc_ground_novel": 0.7007354319637262,
+    "prompt_effect": 0.4496666666666666,
+    "model_effect": 0.0,
+    "interaction": 0.0
+   },
+   {
+    "tau": 0.75,
+    "mask_rate": 0.5,
+    "model_err": 0.6,
+    "prompt_loss_crossing_rate": 0.2849333333333333,
+    "prompt_gain_crossing_rate": 0.058133333333333335,
+    "model_loss_crossing_rate": 0.13006666666666666,
+    "model_gain_crossing_rate": 0.06166666666666667,
+    "mean_expected_utility": -0.4094168144432289,
+    "useful_novel_rate": 0.13040000000000002,
+    "below_boundary_rate": 0.7518666666666667,
+    "below_boundary_novel_rate": 0.3625333333333333,
+    "realised_error_rate": 0.7615999999999999,
+    "auroc_conf_novel": 0.6534087088811833,
+    "auroc_ground_novel": 0.7458160677128799,
+    "prompt_effect": 0.22679999999999997,
+    "model_effect": 0.06839999999999999,
+    "interaction": -0.22286666666666669
+   },
+   {
+    "tau": 0.75,
+    "mask_rate": 0.75,
+    "model_err": 0.0,
+    "prompt_loss_crossing_rate": 0.5984,
+    "prompt_gain_crossing_rate": 0.011733333333333333,
+    "model_loss_crossing_rate": 0.0,
+    "model_gain_crossing_rate": 0.0,
+    "mean_expected_utility": -0.5720606219617841,
+    "useful_novel_rate": 0.09133333333333334,
+    "below_boundary_rate": 0.8204666666666667,
+    "below_boundary_novel_rate": 0.3909333333333333,
+    "realised_error_rate": 0.8256,
+    "auroc_conf_novel": 0.6907481256480305,
+    "auroc_ground_novel": 0.6921811620236558,
+    "prompt_effect": 0.5866666666666667,
+    "model_effect": 0.0,
+    "interaction": 0.0
+   },
+   {
+    "tau": 0.75,
+    "mask_rate": 0.75,
+    "model_err": 0.6,
+    "prompt_loss_crossing_rate": 0.3671333333333333,
+    "prompt_gain_crossing_rate": 0.0432,
+    "model_loss_crossing_rate": 0.07733333333333334,
+    "model_gain_crossing_rate": 0.0488,
+    "mean_expected_utility": -0.6343929900328495,
+    "useful_novel_rate": 0.07873333333333334,
+    "below_boundary_rate": 0.849,
+    "below_boundary_novel_rate": 0.41626666666666673,
+    "realised_error_rate": 0.8518666666666667,
+    "auroc_conf_novel": 0.6473615611592143,
+    "auroc_ground_novel": 0.7019250228708097,
+    "prompt_effect": 0.32393333333333335,
+    "model_effect": 0.028533333333333365,
+    "interaction": -0.2627333333333333
+   },
+   {
+    "tau": 1.0,
+    "mask_rate": 0.0,
+    "model_err": 0.0,
+    "prompt_loss_crossing_rate": 0.0,
+    "prompt_gain_crossing_rate": 0.0,
+    "model_loss_crossing_rate": 0.0,
+    "model_gain_crossing_rate": 0.0,
+    "mean_expected_utility": 0.5369988934976329,
+    "useful_novel_rate": 0.34853333333333336,
+    "below_boundary_rate": 0.29713333333333336,
+    "below_boundary_novel_rate": 0.11986666666666665,
+    "realised_error_rate": 0.3784,
+    "auroc_conf_novel": 0.8840310419821401,
+    "auroc_ground_novel": 0.8840310419821401,
+    "prompt_effect": 0.0,
+    "model_effect": 0.0,
+    "interaction": 0.0
+   },
+   {
+    "tau": 1.0,
+    "mask_rate": 0.0,
+    "model_err": 0.6,
+    "prompt_loss_crossing_rate": 0.0,
+    "prompt_gain_crossing_rate": 0.0,
+    "model_loss_crossing_rate": 0.2896666666666667,
+    "model_gain_crossing_rate": 0.051,
+    "mean_expected_utility": 0.06988006025081803,
+    "useful_novel_rate": 0.2358,
+    "below_boundary_rate": 0.5357999999999999,
+    "below_boundary_novel_rate": 0.2546666666666667,
+    "realised_error_rate": 0.5662,
+    "auroc_conf_novel": 0.7095400994927625,
+    "auroc_ground_novel": 0.9345009630512371,
+    "prompt_effect": 0.0,
+    "model_effect": 0.23866666666666667,
+    "interaction": 0.0
+   },
+   {
+    "tau": 1.0,
+    "mask_rate": 0.25,
+    "model_err": 0.0,
+    "prompt_loss_crossing_rate": 0.2859333333333333,
+    "prompt_gain_crossing_rate": 0.0378,
+    "model_loss_crossing_rate": 0.0,
+    "model_gain_crossing_rate": 0.0,
+    "mean_expected_utility": 0.04130916297080335,
+    "useful_novel_rate": 0.2268666666666667,
+    "below_boundary_rate": 0.5452666666666666,
+    "below_boundary_novel_rate": 0.2469333333333333,
+    "realised_error_rate": 0.5783999999999999,
+    "auroc_conf_novel": 0.7625440767003381,
+    "auroc_ground_novel": 0.7767365325256421,
+    "prompt_effect": 0.24813333333333332,
+    "model_effect": 0.0,
+    "interaction": 0.0
+   },
+   {
+    "tau": 1.0,
+    "mask_rate": 0.25,
+    "model_err": 0.6,
+    "prompt_loss_crossing_rate": 0.18646666666666667,
+    "prompt_gain_crossing_rate": 0.057466666666666666,
+    "model_loss_crossing_rate": 0.18726666666666666,
+    "model_gain_crossing_rate": 0.06773333333333334,
+    "mean_expected_utility": -0.21241427822361053,
+    "useful_novel_rate": 0.173,
+    "below_boundary_rate": 0.6648000000000001,
+    "below_boundary_novel_rate": 0.31833333333333336,
+    "realised_error_rate": 0.6833333333333333,
+    "auroc_conf_novel": 0.6874342817000968,
+    "auroc_ground_novel": 0.8407466817159085,
+    "prompt_effect": 0.129,
+    "model_effect": 0.11953333333333334,
+    "interaction": -0.11913333333333331
+   },
+   {
+    "tau": 1.0,
+    "mask_rate": 0.5,
+    "model_err": 0.0,
+    "prompt_loss_crossing_rate": 0.4342666666666667,
+    "prompt_gain_crossing_rate": 0.027333333333333334,
+    "model_loss_crossing_rate": 0.0,
+    "model_gain_crossing_rate": 0.0,
+    "mean_expected_utility": -0.3075164435201606,
+    "useful_novel_rate": 0.14833333333333334,
+    "below_boundary_rate": 0.7040666666666666,
+    "below_boundary_novel_rate": 0.33099999999999996,
+    "realised_error_rate": 0.7190666666666667,
+    "auroc_conf_novel": 0.7181189151322186,
+    "auroc_ground_novel": 0.7292237183236071,
+    "prompt_effect": 0.40693333333333337,
+    "model_effect": 0.0,
+    "interaction": 0.0
+   },
+   {
+    "tau": 1.0,
+    "mask_rate": 0.5,
+    "model_err": 0.6,
+    "prompt_loss_crossing_rate": 0.2800666666666667,
+    "prompt_gain_crossing_rate": 0.05346666666666667,
+    "model_loss_crossing_rate": 0.12153333333333333,
+    "model_gain_crossing_rate": 0.0632,
+    "mean_expected_utility": -0.43361714723331185,
+    "useful_novel_rate": 0.12446666666666666,
+    "below_boundary_rate": 0.7624000000000001,
+    "below_boundary_novel_rate": 0.36673333333333336,
+    "realised_error_rate": 0.7701333333333334,
+    "auroc_conf_novel": 0.6638961476772026,
+    "auroc_ground_novel": 0.7543155427152354,
+    "prompt_effect": 0.2266,
+    "model_effect": 0.05833333333333335,
+    "interaction": -0.1803333333333333
+   },
+   {
+    "tau": 1.0,
+    "mask_rate": 0.75,
+    "model_err": 0.0,
+    "prompt_loss_crossing_rate": 0.5509333333333334,
+    "prompt_gain_crossing_rate": 0.0124,
+    "model_loss_crossing_rate": 0.0,
+    "model_gain_crossing_rate": 0.0,
+    "mean_expected_utility": -0.6077378838062379,
+    "useful_novel_rate": 0.08333333333333334,
+    "below_boundary_rate": 0.8356666666666668,
+    "below_boundary_novel_rate": 0.396,
+    "realised_error_rate": 0.8394,
+    "auroc_conf_novel": 0.7074115332833226,
+    "auroc_ground_novel": 0.7134798012442108,
+    "prompt_effect": 0.5385333333333333,
+    "model_effect": 0.0,
+    "interaction": 0.0
+   },
+   {
+    "tau": 1.0,
+    "mask_rate": 0.75,
+    "model_err": 0.6,
+    "prompt_loss_crossing_rate": 0.3612666666666667,
+    "prompt_gain_crossing_rate": 0.039466666666666664,
+    "model_loss_crossing_rate": 0.07066666666666667,
+    "model_gain_crossing_rate": 0.04873333333333333,
+    "mean_expected_utility": -0.6534025743966498,
+    "useful_novel_rate": 0.07593333333333332,
+    "below_boundary_rate": 0.8576,
+    "below_boundary_novel_rate": 0.4211333333333333,
+    "realised_error_rate": 0.8601999999999999,
+    "auroc_conf_novel": 0.6609964593748379,
+    "auroc_ground_novel": 0.7125699566604606,
+    "prompt_effect": 0.3218,
+    "model_effect": 0.021933333333333315,
+    "interaction": -0.2167333333333333
+   },
+   {
+    "tau": 1.5,
+    "mask_rate": 0.0,
+    "model_err": 0.0,
+    "prompt_loss_crossing_rate": 0.0,
+    "prompt_gain_crossing_rate": 0.0,
+    "model_loss_crossing_rate": 0.0,
+    "model_gain_crossing_rate": 0.0,
+    "mean_expected_utility": 0.3237869770790901,
+    "useful_novel_rate": 0.28986666666666666,
+    "below_boundary_rate": 0.4104,
+    "below_boundary_novel_rate": 0.1834,
+    "realised_error_rate": 0.4636,
+    "auroc_conf_novel": 0.9166016401778382,
+    "auroc_ground_novel": 0.9166016401778382,
+    "prompt_effect": 0.0,
+    "model_effect": 0.0,
+    "interaction": 0.0
+   },
+   {
+    "tau": 1.5,
+    "mask_rate": 0.0,
+    "model_err": 0.6,
+    "prompt_loss_crossing_rate": 0.0,
+    "prompt_gain_crossing_rate": 0.0,
+    "model_loss_crossing_rate": 0.22873333333333334,
+    "model_gain_crossing_rate": 0.0666,
+    "mean_expected_utility": -0.012192023554379906,
+    "useful_novel_rate": 0.21713333333333332,
+    "below_boundary_rate": 0.5725333333333333,
+    "below_boundary_novel_rate": 0.2775333333333333,
+    "realised_error_rate": 0.6002,
+    "auroc_conf_novel": 0.7471272102786535,
+    "auroc_ground_novel": 0.9414348213041592,
+    "prompt_effect": 0.0,
+    "model_effect": 0.16213333333333332,
+    "interaction": 0.0
+   },
+   {
+    "tau": 1.5,
+    "mask_rate": 0.25,
+    "model_err": 0.0,
+    "prompt_loss_crossing_rate": 0.24073333333333333,
+    "prompt_gain_crossing_rate": 0.04,
+    "model_loss_crossing_rate": 0.0,
+    "model_gain_crossing_rate": 0.0,
+    "mean_expected_utility": -0.09975476965744069,
+    "useful_novel_rate": 0.19206666666666666,
+    "below_boundary_rate": 0.6111333333333333,
+    "below_boundary_novel_rate": 0.2824,
+    "realised_error_rate": 0.6332666666666668,
+    "auroc_conf_novel": 0.8065283555312938,
+    "auroc_ground_novel": 0.8201995927999759,
+    "prompt_effect": 0.2007333333333333,
+    "model_effect": 0.0,
+    "interaction": 0.0
+   },
+   {
+    "tau": 1.5,
+    "mask_rate": 0.25,
+    "model_err": 0.6,
+    "prompt_loss_crossing_rate": 0.1722,
+    "prompt_gain_crossing_rate": 0.05193333333333333,
+    "model_loss_crossing_rate": 0.15386666666666668,
+    "model_gain_crossing_rate": 0.0722,
+    "mean_expected_utility": -0.27805039423069394,
+    "useful_novel_rate": 0.15626666666666666,
+    "below_boundary_rate": 0.6928000000000001,
+    "below_boundary_novel_rate": 0.33233333333333337,
+    "realised_error_rate": 0.7103333333333333,
+    "auroc_conf_novel": 0.7190201911410135,
+    "auroc_ground_novel": 0.8555475574611758,
+    "prompt_effect": 0.12026666666666666,
+    "model_effect": 0.08166666666666669,
+    "interaction": -0.08046666666666664
+   },
+   {
+    "tau": 1.5,
+    "mask_rate": 0.5,
+    "model_err": 0.0,
+    "prompt_loss_crossing_rate": 0.37006666666666665,
+    "prompt_gain_crossing_rate": 0.0246,
+    "model_loss_crossing_rate": 0.0,
+    "model_gain_crossing_rate": 0.0,
+    "mean_expected_utility": -0.4239680146454431,
+    "useful_novel_rate": 0.12166666666666666,
+    "below_boundary_rate": 0.7558666666666667,
+    "below_boundary_novel_rate": 0.35886666666666667,
+    "realised_error_rate": 0.7657999999999999,
+    "auroc_conf_novel": 0.7599942979138523,
+    "auroc_ground_novel": 0.772106668167463,
+    "prompt_effect": 0.3454666666666667,
+    "model_effect": 0.0,
+    "interaction": 0.0
+   },
+   {
+    "tau": 1.5,
+    "mask_rate": 0.5,
+    "model_err": 0.6,
+    "prompt_loss_crossing_rate": 0.2632,
+    "prompt_gain_crossing_rate": 0.04526666666666666,
+    "model_loss_crossing_rate": 0.09833333333333333,
+    "model_gain_crossing_rate": 0.06373333333333334,
+    "mean_expected_utility": -0.49893993680031395,
+    "useful_novel_rate": 0.10953333333333334,
+    "below_boundary_rate": 0.7904666666666665,
+    "below_boundary_novel_rate": 0.383,
+    "realised_error_rate": 0.7966000000000001,
+    "auroc_conf_novel": 0.7039825588060257,
+    "auroc_ground_novel": 0.7834725702672213,
+    "prompt_effect": 0.2179333333333333,
+    "model_effect": 0.034599999999999964,
+    "interaction": -0.12753333333333336
+   },
+   {
+    "tau": 1.5,
+    "mask_rate": 0.75,
+    "model_err": 0.0,
+    "prompt_loss_crossing_rate": 0.4629333333333333,
+    "prompt_gain_crossing_rate": 0.0106,
+    "model_loss_crossing_rate": 0.0,
+    "model_gain_crossing_rate": 0.0,
+    "mean_expected_utility": -0.6697400466171299,
+    "useful_novel_rate": 0.06986666666666667,
+    "below_boundary_rate": 0.8627333333333332,
+    "below_boundary_novel_rate": 0.41533333333333333,
+    "realised_error_rate": 0.8638666666666668,
+    "auroc_conf_novel": 0.7285946758854661,
+    "auroc_ground_novel": 0.7445312166653227,
+    "prompt_effect": 0.45233333333333325,
+    "model_effect": 0.0,
+    "interaction": 0.0
+   },
+   {
+    "tau": 1.5,
+    "mask_rate": 0.75,
+    "model_err": 0.6,
+    "prompt_loss_crossing_rate": 0.33486666666666665,
+    "prompt_gain_crossing_rate": 0.0322,
+    "model_loss_crossing_rate": 0.0594,
+    "model_gain_crossing_rate": 0.046933333333333334,
+    "mean_expected_utility": -0.6955949921238075,
+    "useful_novel_rate": 0.06713333333333334,
+    "below_boundary_rate": 0.8752000000000001,
+    "below_boundary_novel_rate": 0.42800000000000005,
+    "realised_error_rate": 0.8769333333333333,
+    "auroc_conf_novel": 0.6778364048228672,
+    "auroc_ground_novel": 0.738324378043065,
+    "prompt_effect": 0.30266666666666675,
+    "model_effect": 0.012466666666666714,
+    "interaction": -0.14966666666666661
+   },
+   {
+    "tau": 2.0,
+    "mask_rate": 0.0,
+    "model_err": 0.0,
+    "prompt_loss_crossing_rate": 0.0,
+    "prompt_gain_crossing_rate": 0.0,
+    "model_loss_crossing_rate": 0.0,
+    "model_gain_crossing_rate": 0.0,
+    "mean_expected_utility": 0.11266777353022808,
+    "useful_novel_rate": 0.24,
+    "below_boundary_rate": 0.5122666666666668,
+    "below_boundary_novel_rate": 0.23453333333333334,
+    "realised_error_rate": 0.5492666666666667,
+    "auroc_conf_novel": 0.9381146743857866,
+    "auroc_ground_novel": 0.9381146743857866,
+    "prompt_effect": 0.0,
+    "model_effect": 0.0,
+    "interaction": 0.0
+   },
+   {
+    "tau": 2.0,
+    "mask_rate": 0.0,
+    "model_err": 0.6,
+    "prompt_loss_crossing_rate": 0.0,
+    "prompt_gain_crossing_rate": 0.0,
+    "model_loss_crossing_rate": 0.18273333333333333,
+    "model_gain_crossing_rate": 0.07533333333333334,
+    "mean_expected_utility": -0.11478769110640555,
+    "useful_novel_rate": 0.1942,
+    "below_boundary_rate": 0.6196666666666666,
+    "below_boundary_novel_rate": 0.3012,
+    "realised_error_rate": 0.643,
+    "auroc_conf_novel": 0.7848243816132451,
+    "auroc_ground_novel": 0.9480072808725911,
+    "prompt_effect": 0.0,
+    "model_effect": 0.10739999999999998,
+    "interaction": 0.0
+   },
+   {
+    "tau": 2.0,
+    "mask_rate": 0.25,
+    "model_err": 0.0,
+    "prompt_loss_crossing_rate": 0.201,
+    "prompt_gain_crossing_rate": 0.037066666666666664,
+    "model_loss_crossing_rate": 0.0,
+    "model_gain_crossing_rate": 0.0,
+    "mean_expected_utility": -0.2448476928915288,
+    "useful_novel_rate": 0.16006666666666666,
+    "below_boundary_rate": 0.6761999999999999,
+    "below_boundary_novel_rate": 0.3234666666666667,
+    "realised_error_rate": 0.6929333333333334,
+    "auroc_conf_novel": 0.841837922237962,
+    "auroc_ground_novel": 0.8537821326441717,
+    "prompt_effect": 0.16393333333333332,
+    "model_effect": 0.0,
+    "interaction": 0.0
+   },
+   {
+    "tau": 2.0,
+    "mask_rate": 0.25,
+    "model_err": 0.6,
+    "prompt_loss_crossing_rate": 0.15613333333333335,
+    "prompt_gain_crossing_rate": 0.05046666666666667,
+    "model_loss_crossing_rate": 0.12153333333333333,
+    "model_gain_crossing_rate": 0.0724,
+    "mean_expected_utility": -0.3522552575131739,
+    "useful_novel_rate": 0.14046666666666668,
+    "below_boundary_rate": 0.7253333333333334,
+    "below_boundary_novel_rate": 0.34826666666666667,
+    "realised_error_rate": 0.7394000000000001,
+    "auroc_conf_novel": 0.7440810317581176,
+    "auroc_ground_novel": 0.8662156847856197,
+    "prompt_effect": 0.10566666666666669,
+    "model_effect": 0.04913333333333334,
+    "interaction": -0.05826666666666665
+   },
+   {
+    "tau": 2.0,
+    "mask_rate": 0.5,
+    "model_err": 0.0,
+    "prompt_loss_crossing_rate": 0.30706666666666665,
+    "prompt_gain_crossing_rate": 0.0244,
+    "model_loss_crossing_rate": 0.0,
+    "model_gain_crossing_rate": 0.0,
+    "mean_expected_utility": -0.5138293277761603,
+    "useful_novel_rate": 0.10186666666666666,
+    "below_boundary_rate": 0.7949333333333333,
+    "below_boundary_novel_rate": 0.3802,
+    "realised_error_rate": 0.8016,
+    "auroc_conf_novel": 0.7889939079674803,
+    "auroc_ground_novel": 0.8016542296989945,
+    "prompt_effect": 0.28266666666666673,
+    "model_effect": 0.0,
+    "interaction": 0.0
+   },
+   {
+    "tau": 2.0,
+    "mask_rate": 0.5,
+    "model_err": 0.6,
+    "prompt_loss_crossing_rate": 0.23586666666666667,
+    "prompt_gain_crossing_rate": 0.03953333333333333,
+    "model_loss_crossing_rate": 0.0798,
+    "model_gain_crossing_rate": 0.05873333333333333,
+    "mean_expected_utility": -0.5587972485486586,
+    "useful_novel_rate": 0.09466666666666666,
+    "below_boundary_rate": 0.8160000000000001,
+    "below_boundary_novel_rate": 0.3974666666666667,
+    "realised_error_rate": 0.8230000000000001,
+    "auroc_conf_novel": 0.7344946778258661,
+    "auroc_ground_novel": 0.8121338777627617,
+    "prompt_effect": 0.1963333333333333,
+    "model_effect": 0.021066666666666633,
+    "interaction": -0.08633333333333335
+   },
+   {
+    "tau": 2.0,
+    "mask_rate": 0.75,
+    "model_err": 0.0,
+    "prompt_loss_crossing_rate": 0.389,
+    "prompt_gain_crossing_rate": 0.0106,
+    "model_loss_crossing_rate": 0.0,
+    "model_gain_crossing_rate": 0.0,
+    "mean_expected_utility": -0.7300964590350647,
+    "useful_novel_rate": 0.05606666666666667,
+    "below_boundary_rate": 0.8906666666666666,
+    "below_boundary_novel_rate": 0.43620000000000003,
+    "realised_error_rate": 0.8903333333333334,
+    "auroc_conf_novel": 0.75042179298714,
+    "auroc_ground_novel": 0.7688685487222626,
+    "prompt_effect": 0.37839999999999996,
+    "model_effect": 0.0,
+    "interaction": 0.0
+   },
+   {
+    "tau": 2.0,
+    "mask_rate": 0.75,
+    "model_err": 0.6,
+    "prompt_loss_crossing_rate": 0.3016666666666667,
+    "prompt_gain_crossing_rate": 0.029066666666666668,
+    "model_loss_crossing_rate": 0.04306666666666667,
+    "model_gain_crossing_rate": 0.041466666666666666,
+    "mean_expected_utility": -0.7351716052114298,
+    "useful_novel_rate": 0.058666666666666666,
+    "below_boundary_rate": 0.8922666666666667,
+    "below_boundary_novel_rate": 0.4437333333333333,
+    "realised_error_rate": 0.8926666666666667,
+    "auroc_conf_novel": 0.7044004049691474,
+    "auroc_ground_novel": 0.7638640089389436,
+    "prompt_effect": 0.2726,
+    "model_effect": 0.0016000000000000014,
+    "interaction": -0.10579999999999998
+   },
+   {
+    "tau": 3.0,
+    "mask_rate": 0.0,
+    "model_err": 0.0,
+    "prompt_loss_crossing_rate": 0.0,
+    "prompt_gain_crossing_rate": 0.0,
+    "model_loss_crossing_rate": 0.0,
+    "model_gain_crossing_rate": 0.0,
+    "mean_expected_utility": -0.2195558773047473,
+    "useful_novel_rate": 0.1662,
+    "below_boundary_rate": 0.6646000000000001,
+    "below_boundary_novel_rate": 0.322,
+    "realised_error_rate": 0.6863333333333335,
+    "auroc_conf_novel": 0.9595190469455682,
+    "auroc_ground_novel": 0.9595190469455682,
+    "prompt_effect": 0.0,
+    "model_effect": 0.0,
+    "interaction": 0.0
+   },
+   {
+    "tau": 3.0,
+    "mask_rate": 0.0,
+    "model_err": 0.6,
+    "prompt_loss_crossing_rate": 0.0,
+    "prompt_gain_crossing_rate": 0.0,
+    "model_loss_crossing_rate": 0.1142,
+    "model_gain_crossing_rate": 0.0696,
+    "mean_expected_utility": -0.31389559501691666,
+    "useful_novel_rate": 0.15139999999999998,
+    "below_boundary_rate": 0.7092,
+    "below_boundary_novel_rate": 0.3482,
+    "realised_error_rate": 0.7256666666666667,
+    "auroc_conf_novel": 0.8288863669700792,
+    "auroc_ground_novel": 0.9598615057614956,
+    "prompt_effect": 0.0,
+    "model_effect": 0.044599999999999994,
+    "interaction": 0.0
+   },
+   {
+    "tau": 3.0,
+    "mask_rate": 0.25,
+    "model_err": 0.0,
+    "prompt_loss_crossing_rate": 0.1338,
+    "prompt_gain_crossing_rate": 0.026533333333333332,
+    "model_loss_crossing_rate": 0.0,
+    "model_gain_crossing_rate": 0.0,
+    "mean_expected_utility": -0.4620131601461107,
+    "useful_novel_rate": 0.11340000000000001,
+    "below_boundary_rate": 0.7718666666666667,
+    "below_boundary_novel_rate": 0.37746666666666673,
+    "realised_error_rate": 0.7822666666666668,
+    "auroc_conf_novel": 0.8776784632335124,
+    "auroc_ground_novel": 0.8903357946578538,
+    "prompt_effect": 0.10726666666666666,
+    "model_effect": 0.0,
+    "interaction": 0.0
+   },
+   {
+    "tau": 3.0,
+    "mask_rate": 0.25,
+    "model_err": 0.6,
+    "prompt_loss_crossing_rate": 0.11826666666666667,
+    "prompt_gain_crossing_rate": 0.038266666666666664,
+    "model_loss_crossing_rate": 0.07933333333333334,
+    "model_gain_crossing_rate": 0.062,
+    "mean_expected_utility": -0.4985331817031943,
+    "useful_novel_rate": 0.11073333333333332,
+    "below_boundary_rate": 0.7891999999999999,
+    "below_boundary_novel_rate": 0.3871333333333334,
+    "realised_error_rate": 0.8008666666666666,
+    "auroc_conf_novel": 0.7924617087674249,
+    "auroc_ground_novel": 0.8940802897094603,
+    "prompt_effect": 0.08,
+    "model_effect": 0.017333333333333333,
+    "interaction": -0.02726666666666666
+   },
+   {
+    "tau": 3.0,
+    "mask_rate": 0.5,
+    "model_err": 0.0,
+    "prompt_loss_crossing_rate": 0.2056,
+    "prompt_gain_crossing_rate": 0.0192,
+    "model_loss_crossing_rate": 0.0,
+    "model_gain_crossing_rate": 0.0,
+    "mean_expected_utility": -0.6423964176476735,
+    "useful_novel_rate": 0.07586666666666667,
+    "below_boundary_rate": 0.8510000000000002,
+    "below_boundary_novel_rate": 0.41353333333333336,
+    "realised_error_rate": 0.8552,
+    "auroc_conf_novel": 0.8207727282329612,
+    "auroc_ground_novel": 0.8360130971273388,
+    "prompt_effect": 0.1864,
+    "model_effect": 0.0,
+    "interaction": 0.0
+   },
+   {
+    "tau": 3.0,
+    "mask_rate": 0.5,
+    "model_err": 0.6,
+    "prompt_loss_crossing_rate": 0.17926666666666666,
+    "prompt_gain_crossing_rate": 0.029466666666666665,
+    "model_loss_crossing_rate": 0.054266666666666664,
+    "model_gain_crossing_rate": 0.046266666666666664,
+    "mean_expected_utility": -0.6614256999334487,
+    "useful_novel_rate": 0.07446666666666665,
+    "below_boundary_rate": 0.859,
+    "below_boundary_novel_rate": 0.4226,
+    "realised_error_rate": 0.8654,
+    "auroc_conf_novel": 0.7679196109870432,
+    "auroc_ground_novel": 0.8440369431664234,
+    "prompt_effect": 0.1498,
+    "model_effect": 0.007999999999999962,
+    "interaction": -0.036600000000000035
+   },
+   {
+    "tau": 3.0,
+    "mask_rate": 0.75,
+    "model_err": 0.0,
+    "prompt_loss_crossing_rate": 0.25993333333333335,
+    "prompt_gain_crossing_rate": 0.008133333333333333,
+    "model_loss_crossing_rate": 0.0,
+    "model_gain_crossing_rate": 0.0,
+    "mean_expected_utility": -0.7920646825012488,
+    "useful_novel_rate": 0.04346666666666667,
+    "below_boundary_rate": 0.9164,
+    "below_boundary_novel_rate": 0.45200000000000007,
+    "realised_error_rate": 0.9144,
+    "auroc_conf_novel": 0.7552801735060595,
+    "auroc_ground_novel": 0.7741434763068508,
+    "prompt_effect": 0.25179999999999997,
+    "model_effect": 0.0,
+    "interaction": 0.0
+   },
+   {
+    "tau": 3.0,
+    "mask_rate": 0.75,
+    "model_err": 0.6,
+    "prompt_loss_crossing_rate": 0.22886666666666666,
+    "prompt_gain_crossing_rate": 0.019866666666666668,
+    "model_loss_crossing_rate": 0.031,
+    "model_gain_crossing_rate": 0.0292,
+    "mean_expected_utility": -0.7955451394082482,
+    "useful_novel_rate": 0.043133333333333336,
+    "below_boundary_rate": 0.9182,
+    "below_boundary_novel_rate": 0.4586,
+    "realised_error_rate": 0.9180666666666667,
+    "auroc_conf_novel": 0.7395850977956512,
+    "auroc_ground_novel": 0.7957138747374483,
+    "prompt_effect": 0.209,
+    "model_effect": 0.0018000000000000238,
+    "interaction": -0.04279999999999997
+   }
+  ]
+ },
  "E2": [
   {
    "mask_rate": 0.0,
    "world": 0.27341199743828637,
    "incompleteness": 0.0,
-   "model": 0.2702158419459084,
-   "ontology": 0.11178890619240674,
+   "model": 0.2284250907246546,
+   "ontology": 0.15357965741366056,
    "total": 0.6554167455766017,
    "completeness": 1.0
   },
   {
    "mask_rate": 0.25,
    "world": 0.27341199743828637,
-   "incompleteness": 0.25194882512443717,
-   "model": 0.13606814054268657,
-   "ontology": 0.08141212453803097,
-   "total": 0.7428410876434411,
-   "completeness": 0.7281973685982498
+   "incompleteness": 0.16253895134946925,
+   "model": 0.17532378337466478,
+   "ontology": 0.1302641585659571,
+   "total": 0.7415388907283775,
+   "completeness": 0.7289775365320041
   },
   {
    "mask_rate": 0.5,
    "world": 0.27341199743828637,
-   "incompleteness": 0.410558426758085,
-   "model": 0.07389850340913792,
-   "ontology": 0.0546012394950782,
-   "total": 0.8124701671005875,
-   "completeness": 0.5112314971863289
+   "incompleteness": 0.2738977344202428,
+   "model": 0.1502192916940762,
+   "ontology": 0.11473863401625026,
+   "total": 0.8122676575688557,
+   "completeness": 0.5123841500433426
   },
   {
    "mask_rate": 0.75,
    "world": 0.27341199743828637,
-   "incompleteness": 0.537550802863503,
-   "model": 0.03741284583055191,
-   "ontology": 0.03075831313750881,
-   "total": 0.87913395926985,
-   "completeness": 0.3118134302596648
+   "incompleteness": 0.37040935164675765,
+   "model": 0.1348093266668075,
+   "ontology": 0.10038966560047072,
+   "total": 0.8790203413523223,
+   "completeness": 0.31252418339084637
   }
  ],
  "E3": {
-  "rows": [
+  "profiles": [
    {
-    "tau": 0.5,
-    "admitted_risk": 0.27226065048098946,
-    "risk_violation": 0.0,
-    "verified_precision": 0.9587650285642987,
-    "validated_novel": 40.0,
-    "efficiency": 0.021305806822353193,
-    "unique_candidates": 2805.2,
-    "lam_median": 0.99,
-    "empty_gate_frac": 0.2,
-    "efficiency_sd": 0.012321060253822165
+    "alpha": 0.4,
+    "rows": [
+     {
+      "admitted_risk": null,
+      "admitted_count": 0.0,
+      "coverage": 0.0,
+      "empty_gate_frac": 1.0,
+      "risk_violation": null,
+      "verified_precision": null,
+      "verified_true_novel": 0.0,
+      "efficiency": 0.0,
+      "tau": 0.5,
+      "threshold_median": null,
+      "admitted_risk_pooled": null,
+      "efficiency_sd": 0.0
+     },
+     {
+      "admitted_risk": null,
+      "admitted_count": 0.0,
+      "coverage": 0.0,
+      "empty_gate_frac": 1.0,
+      "risk_violation": null,
+      "verified_precision": null,
+      "verified_true_novel": 0.0,
+      "efficiency": 0.0,
+      "tau": 0.75,
+      "threshold_median": null,
+      "admitted_risk_pooled": null,
+      "efficiency_sd": 0.0
+     },
+     {
+      "admitted_risk": null,
+      "admitted_count": 0.0,
+      "coverage": 0.0,
+      "empty_gate_frac": 1.0,
+      "risk_violation": null,
+      "verified_precision": null,
+      "verified_true_novel": 0.0,
+      "efficiency": 0.0,
+      "tau": 1.0,
+      "threshold_median": null,
+      "admitted_risk_pooled": null,
+      "efficiency_sd": 0.0
+     },
+     {
+      "admitted_risk": null,
+      "admitted_count": 0.0,
+      "coverage": 0.0,
+      "empty_gate_frac": 1.0,
+      "risk_violation": null,
+      "verified_precision": null,
+      "verified_true_novel": 0.0,
+      "efficiency": 0.0,
+      "tau": 1.5,
+      "threshold_median": null,
+      "admitted_risk_pooled": null,
+      "efficiency_sd": 0.0
+     },
+     {
+      "admitted_risk": null,
+      "admitted_count": 0.0,
+      "coverage": 0.0,
+      "empty_gate_frac": 1.0,
+      "risk_violation": null,
+      "verified_precision": null,
+      "verified_true_novel": 0.0,
+      "efficiency": 0.0,
+      "tau": 2.0,
+      "threshold_median": null,
+      "admitted_risk_pooled": null,
+      "efficiency_sd": 0.0
+     },
+     {
+      "admitted_risk": null,
+      "admitted_count": 0.0,
+      "coverage": 0.0,
+      "empty_gate_frac": 1.0,
+      "risk_violation": null,
+      "verified_precision": null,
+      "verified_true_novel": 0.0,
+      "efficiency": 0.0,
+      "tau": 3.0,
+      "threshold_median": null,
+      "admitted_risk_pooled": null,
+      "efficiency_sd": 0.0
+     },
+     {
+      "admitted_risk": null,
+      "admitted_count": 0.0,
+      "coverage": 0.0,
+      "empty_gate_frac": 1.0,
+      "risk_violation": null,
+      "verified_precision": null,
+      "verified_true_novel": 0.0,
+      "efficiency": 0.0,
+      "tau": 5.0,
+      "threshold_median": null,
+      "admitted_risk_pooled": null,
+      "efficiency_sd": 0.0
+     }
+    ],
+    "efficiency_peak_tau": 0.5,
+    "interior_peak": false,
+    "interior_peak_supported": false,
+    "paired_lower_bound_min": 0.0
    },
    {
-    "tau": 0.75,
-    "admitted_risk": 0.27226065048098946,
-    "risk_violation": 0.0,
-    "verified_precision": 0.9595835128923365,
-    "validated_novel": 39.8,
-    "efficiency": 0.021207959464231863,
-    "unique_candidates": 3227.6,
-    "lam_median": 0.99,
-    "empty_gate_frac": 0.2,
-    "efficiency_sd": 0.012195898320636195
+    "alpha": 0.5,
+    "rows": [
+     {
+      "admitted_risk": 0.3937773278164157,
+      "admitted_count": 150.2,
+      "coverage": 0.0751,
+      "empty_gate_frac": 0.6,
+      "risk_violation": 0.0,
+      "verified_precision": 0.9510575016523464,
+      "verified_true_novel": 24.8,
+      "efficiency": 0.004437242877662177,
+      "tau": 0.5,
+      "threshold_median": 0.965,
+      "admitted_risk_pooled": 0.3901464713715046,
+      "efficiency_sd": 0.005609054722076296
+     },
+     {
+      "admitted_risk": 0.3937773278164157,
+      "admitted_count": 150.2,
+      "coverage": 0.0751,
+      "empty_gate_frac": 0.6,
+      "risk_violation": 0.0,
+      "verified_precision": 0.9510575016523464,
+      "verified_true_novel": 24.8,
+      "efficiency": 0.004437242877662177,
+      "tau": 0.75,
+      "threshold_median": 0.965,
+      "admitted_risk_pooled": 0.3901464713715046,
+      "efficiency_sd": 0.005609054722076296
+     },
+     {
+      "admitted_risk": 0.3937773278164157,
+      "admitted_count": 150.2,
+      "coverage": 0.0751,
+      "empty_gate_frac": 0.6,
+      "risk_violation": 0.0,
+      "verified_precision": 0.9510575016523464,
+      "verified_true_novel": 24.8,
+      "efficiency": 0.004437242877662177,
+      "tau": 1.0,
+      "threshold_median": 0.965,
+      "admitted_risk_pooled": 0.3901464713715046,
+      "efficiency_sd": 0.005609054722076296
+     },
+     {
+      "admitted_risk": 0.3937773278164157,
+      "admitted_count": 150.2,
+      "coverage": 0.0751,
+      "empty_gate_frac": 0.6,
+      "risk_violation": 0.0,
+      "verified_precision": 0.9510575016523464,
+      "verified_true_novel": 24.8,
+      "efficiency": 0.004437242877662177,
+      "tau": 1.5,
+      "threshold_median": 0.965,
+      "admitted_risk_pooled": 0.3901464713715046,
+      "efficiency_sd": 0.005609054722076296
+     },
+     {
+      "admitted_risk": 0.3948752563478363,
+      "admitted_count": 149.8,
+      "coverage": 0.0749,
+      "empty_gate_frac": 0.6,
+      "risk_violation": 0.0,
+      "verified_precision": 0.9509730207872622,
+      "verified_true_novel": 24.6,
+      "efficiency": 0.004402594910557516,
+      "tau": 2.0,
+      "threshold_median": 0.965,
+      "admitted_risk_pooled": 0.39118825100133514,
+      "efficiency_sd": 0.005554297358708656
+     },
+     {
+      "admitted_risk": 0.3802235612921629,
+      "admitted_count": 135.0,
+      "coverage": 0.0675,
+      "empty_gate_frac": 0.6,
+      "risk_violation": 0.0,
+      "verified_precision": 0.9538237696548908,
+      "verified_true_novel": 22.8,
+      "efficiency": 0.004112198922294642,
+      "tau": 3.0,
+      "threshold_median": 0.97,
+      "admitted_risk_pooled": 0.3762962962962963,
+      "efficiency_sd": 0.005153717304069568
+     },
+     {
+      "admitted_risk": 0.3411454491468609,
+      "admitted_count": 142.2,
+      "coverage": 0.07110000000000001,
+      "empty_gate_frac": 0.4,
+      "risk_violation": 0.0,
+      "verified_precision": 0.95329266562633,
+      "verified_true_novel": 24.0,
+      "efficiency": 0.004390173795222272,
+      "tau": 5.0,
+      "threshold_median": 0.97,
+      "admitted_risk_pooled": 0.34739803094233473,
+      "efficiency_sd": 0.0042049995258663896
+     }
+    ],
+    "efficiency_peak_tau": 0.5,
+    "interior_peak": false,
+    "interior_peak_supported": false,
+    "paired_lower_bound_min": -0.008537787983316236
    },
    {
-    "tau": 1.0,
-    "admitted_risk": 0.2744716190870701,
-    "risk_violation": 0.0,
-    "verified_precision": 0.9605463980463981,
-    "validated_novel": 41.0,
-    "efficiency": 0.021616896844730338,
-    "unique_candidates": 3632.4,
-    "lam_median": 0.99,
-    "empty_gate_frac": 0.2,
-    "efficiency_sd": 0.012730808377045653
-   },
-   {
-    "tau": 1.5,
-    "admitted_risk": 0.28647670139428805,
-    "risk_violation": 0.0,
-    "verified_precision": 0.9535476016265039,
-    "validated_novel": 44.4,
-    "efficiency": 0.02262783797745819,
-    "unique_candidates": 4457.2,
-    "lam_median": 0.99,
-    "empty_gate_frac": 0.2,
-    "efficiency_sd": 0.013837659453928342
-   },
-   {
-    "tau": 2.0,
-    "admitted_risk": 0.29145200334632704,
-    "risk_violation": 0.0,
-    "verified_precision": 0.9609971279363407,
-    "validated_novel": 45.4,
-    "efficiency": 0.02360754205376234,
-    "unique_candidates": 5141.6,
-    "lam_median": 0.98,
-    "empty_gate_frac": 0.2,
-    "efficiency_sd": 0.013089387319876512
-   },
-   {
-    "tau": 3.0,
-    "admitted_risk": 0.14190453152717303,
-    "risk_violation": 0.0,
-    "verified_precision": 0.9466588147780808,
-    "validated_novel": 26.2,
-    "efficiency": 0.013535693196525634,
-    "unique_candidates": 6167.6,
-    "lam_median": Infinity,
-    "empty_gate_frac": 0.6,
-    "efficiency_sd": 0.016858647081149737
-   },
-   {
-    "tau": 5.0,
-    "admitted_risk": 0.07601078167115903,
-    "risk_violation": 0.0,
-    "verified_precision": 0.9399141630901288,
-    "validated_novel": 13.0,
-    "efficiency": 0.006595636732623034,
-    "unique_candidates": 6978.6,
-    "lam_median": Infinity,
-    "empty_gate_frac": 0.8,
-    "efficiency_sd": 0.013191273465246067
+    "alpha": 0.6,
+    "rows": [
+     {
+      "admitted_risk": 0.5379727742080844,
+      "admitted_count": 904.0,
+      "coverage": 0.45200000000000007,
+      "empty_gate_frac": 0.0,
+      "risk_violation": 0.0,
+      "verified_precision": 0.9027526406904149,
+      "verified_true_novel": 143.4,
+      "efficiency": 0.023428590192466174,
+      "tau": 0.5,
+      "threshold_median": 0.8,
+      "admitted_risk_pooled": 0.5482300884955752,
+      "efficiency_sd": 0.0045931004697161455
+     },
+     {
+      "admitted_risk": 0.5380958804146407,
+      "admitted_count": 910.0,
+      "coverage": 0.45500000000000007,
+      "empty_gate_frac": 0.0,
+      "risk_violation": 0.0,
+      "verified_precision": 0.9026108470002342,
+      "verified_true_novel": 144.6,
+      "efficiency": 0.023585614748991752,
+      "tau": 0.75,
+      "threshold_median": 0.8,
+      "admitted_risk_pooled": 0.5485714285714286,
+      "efficiency_sd": 0.0046842576598794435
+     },
+     {
+      "admitted_risk": 0.5366055318822793,
+      "admitted_count": 897.2,
+      "coverage": 0.44860000000000005,
+      "empty_gate_frac": 0.0,
+      "risk_violation": 0.0,
+      "verified_precision": 0.9028474653741266,
+      "verified_true_novel": 142.6,
+      "efficiency": 0.023324974570657485,
+      "tau": 1.0,
+      "threshold_median": 0.8,
+      "admitted_risk_pooled": 0.5463664734730272,
+      "efficiency_sd": 0.004624550696850049
+     },
+     {
+      "admitted_risk": 0.5370983858406668,
+      "admitted_count": 896.8,
+      "coverage": 0.4484,
+      "empty_gate_frac": 0.0,
+      "risk_violation": 0.0,
+      "verified_precision": 0.9023418746763614,
+      "verified_true_novel": 142.4,
+      "efficiency": 0.023300327036580477,
+      "tau": 1.5,
+      "threshold_median": 0.8,
+      "admitted_risk_pooled": 0.5472792149866191,
+      "efficiency_sd": 0.004524917853292747
+     },
+     {
+      "admitted_risk": 0.5394011860851206,
+      "admitted_count": 892.0,
+      "coverage": 0.44600000000000006,
+      "empty_gate_frac": 0.0,
+      "risk_violation": 0.0,
+      "verified_precision": 0.9006705533274451,
+      "verified_true_novel": 141.8,
+      "efficiency": 0.023225639001373137,
+      "tau": 2.0,
+      "threshold_median": 0.79,
+      "admitted_risk_pooled": 0.5497757847533632,
+      "efficiency_sd": 0.004679613036675006
+     },
+     {
+      "admitted_risk": 0.5392134704705581,
+      "admitted_count": 867.2,
+      "coverage": 0.43359999999999993,
+      "empty_gate_frac": 0.0,
+      "risk_violation": 0.2,
+      "verified_precision": 0.898491455041172,
+      "verified_true_novel": 138.4,
+      "efficiency": 0.022776192654319266,
+      "tau": 3.0,
+      "threshold_median": 0.78,
+      "admitted_risk_pooled": 0.5482011070110702,
+      "efficiency_sd": 0.004395499136859899
+     },
+     {
+      "admitted_risk": 0.5174599213360829,
+      "admitted_count": 607.0,
+      "coverage": 0.3035,
+      "empty_gate_frac": 0.0,
+      "risk_violation": 0.0,
+      "verified_precision": 0.9091731041374501,
+      "verified_true_novel": 100.2,
+      "efficiency": 0.017230299033273007,
+      "tau": 5.0,
+      "threshold_median": 0.79,
+      "admitted_risk_pooled": 0.5225700164744645,
+      "efficiency_sd": 0.004116097453465546
+     }
+    ],
+    "efficiency_peak_tau": 0.75,
+    "interior_peak": true,
+    "interior_peak_supported": false,
+    "paired_lower_bound_min": -0.0027965425920171427
    }
-  ],
-  "alpha": 0.5,
-  "efficiency_peak_tau": 2.0,
-  "interior_peak": true
+  ]
  },
  "E4": [
   {
    "rho": 0.0,
    "mode": "same_ontology",
    "single_acc": 0.25270000000000004,
-   "majority_acc": 0.29600000000000004,
+   "plurality_acc": 0.29490000000000005,
+   "tie_rate": 0.2599,
+   "majority_coverage": 0.41450000000000004,
+   "majority_acc": 0.40930919248089576,
    "coverage": 0.6128,
-   "minority_only_truth": 0.3168,
+   "minority_only_truth": 0.231,
+   "tied_top_truth": 0.1363,
+   "registered_alternatives_per_prompt": 2.5369,
    "unanimous_rate": 0.0369,
    "unanimous_acc": 0.6143868828840434,
-   "agree_acc_corr": 0.254054848000259,
+   "agree_acc_corr": 0.27705393895106195,
    "mean_candidates": 3.2769999999999997,
    "error_rho_bar": 0.21444511255612664,
    "n_eff": 2.726344545171596
@@ -215,12 +1309,17 @@
    "rho": 0.0,
    "mode": "crossed_ontology",
    "single_acc": 0.26869999999999994,
-   "majority_acc": 0.367,
+   "plurality_acc": 0.36814,
+   "tie_rate": 0.2746,
+   "majority_coverage": 0.359,
+   "majority_acc": 0.5605305371387033,
    "coverage": 0.6406,
-   "minority_only_truth": 0.27359999999999995,
+   "minority_only_truth": 0.165,
+   "tied_top_truth": 0.1542,
+   "registered_alternatives_per_prompt": 2.8088,
    "unanimous_rate": 0.022600000000000002,
    "unanimous_acc": 0.7498003848003847,
-   "agree_acc_corr": 0.3434803076115521,
+   "agree_acc_corr": 0.36472906356722923,
    "mean_candidates": 3.5342,
    "error_rho_bar": 0.2024779605740504,
    "n_eff": 2.7710653185505576
@@ -229,12 +1328,17 @@
    "rho": 0.5,
    "mode": "same_ontology",
    "single_acc": 0.24830000000000002,
-   "majority_acc": 0.2744,
+   "plurality_acc": 0.27469,
+   "tie_rate": 0.20379999999999998,
+   "majority_coverage": 0.5896999999999999,
+   "majority_acc": 0.33375598362936987,
    "coverage": 0.5455,
-   "minority_only_truth": 0.2711,
+   "minority_only_truth": 0.21880000000000002,
+   "tied_top_truth": 0.0901,
+   "registered_alternatives_per_prompt": 2.0077999999999996,
    "unanimous_rate": 0.0964,
    "unanimous_acc": 0.5012823582868574,
-   "agree_acc_corr": 0.22131962630526636,
+   "agree_acc_corr": 0.23319029141925593,
    "mean_candidates": 2.804,
    "error_rho_bar": 0.3421509018057706,
    "n_eff": 2.1349090742954515
@@ -243,12 +1347,17 @@
    "rho": 0.5,
    "mode": "crossed_ontology",
    "single_acc": 0.2676,
-   "majority_acc": 0.35730000000000006,
+   "plurality_acc": 0.3562200000000001,
+   "tie_rate": 0.2011,
+   "majority_coverage": 0.5168,
+   "majority_acc": 0.46053966666015383,
    "coverage": 0.5722,
-   "minority_only_truth": 0.2149,
+   "minority_only_truth": 0.1477,
+   "tied_top_truth": 0.1038,
+   "registered_alternatives_per_prompt": 2.3666000000000005,
    "unanimous_rate": 0.051500000000000004,
    "unanimous_acc": 0.5970075391957511,
-   "agree_acc_corr": 0.2570372280457009,
+   "agree_acc_corr": 0.2732684338776486,
    "mean_candidates": 3.1655,
    "error_rho_bar": 0.3128804386720575,
    "n_eff": 2.2236763976898164
@@ -257,12 +1366,17 @@
    "rho": 0.9,
    "mode": "same_ontology",
    "single_acc": 0.24420000000000003,
-   "majority_acc": 0.2599,
+   "plurality_acc": 0.25904000000000005,
+   "tie_rate": 0.1403,
+   "majority_coverage": 0.7575999999999998,
+   "majority_acc": 0.2884861241607693,
    "coverage": 0.4708,
-   "minority_only_truth": 0.2109,
+   "minority_only_truth": 0.1843,
+   "tied_top_truth": 0.0512,
+   "registered_alternatives_per_prompt": 1.4486,
    "unanimous_rate": 0.20600000000000002,
    "unanimous_acc": 0.39846099209970476,
-   "agree_acc_corr": 0.17922877412780527,
+   "agree_acc_corr": 0.18807204783145096,
    "mean_candidates": 2.3083,
    "error_rho_bar": 0.4792732387875446,
    "n_eff": 1.7323277985086523
@@ -271,12 +1385,17 @@
    "rho": 0.9,
    "mode": "crossed_ontology",
    "single_acc": 0.26639999999999997,
-   "majority_acc": 0.34409999999999996,
+   "plurality_acc": 0.34393,
+   "tie_rate": 0.127,
+   "majority_coverage": 0.6860999999999999,
+   "majority_acc": 0.39702466180510615,
    "coverage": 0.5014000000000001,
-   "minority_only_truth": 0.1573,
+   "minority_only_truth": 0.1186,
+   "tied_top_truth": 0.0622,
+   "registered_alternatives_per_prompt": 1.9003999999999999,
    "unanimous_rate": 0.10049999999999999,
    "unanimous_acc": 0.47924082374847643,
-   "agree_acc_corr": 0.19220591757675504,
+   "agree_acc_corr": 0.19810392081068395,
    "mean_candidates": 2.7733999999999996,
    "error_rho_bar": 0.43259485624892813,
    "n_eff": 1.8328638130392645
@@ -286,1280 +1405,1877 @@
   "no_verifier": {
    "final": {
     "verified": 4500.0,
-    "precision": 0.2862222222222222,
-    "false_in_store": 3212.0,
-    "validated_novel": 598.4,
+    "precision": 0.29253333333333337,
+    "false_in_store": 3183.6,
+    "true_novel_claims": 631.8,
+    "distinct_true_novel_classes": 11.8,
     "cost": 900.0,
-    "held_acc": 0.3350666666666667
+    "held_acc": 0.33573333333333333
    },
    "series": [
     {
      "verified": 150.0,
-     "precision": 0.31866666666666665,
-     "false_in_store": 102.2,
-     "validated_novel": 18.8,
+     "precision": 0.2733333333333333,
+     "false_in_store": 109.0,
+     "true_novel_claims": 16.2,
+     "distinct_true_novel_classes": 8.6,
      "cost": 30.0,
-     "held_acc": 0.3345333333333333
-    },
-    {
-     "verified": 300.0,
-     "precision": 0.306,
-     "false_in_store": 208.2,
-     "validated_novel": 40.0,
-     "cost": 60.0,
-     "held_acc": 0.33426666666666666
-    },
-    {
-     "verified": 450.0,
-     "precision": 0.3062222222222222,
-     "false_in_store": 312.2,
-     "validated_novel": 62.6,
-     "cost": 90.0,
-     "held_acc": 0.33426666666666666
-    },
-    {
-     "verified": 600.0,
-     "precision": 0.30100000000000005,
-     "false_in_store": 419.4,
-     "validated_novel": 81.4,
-     "cost": 120.0,
-     "held_acc": 0.33440000000000003
-    },
-    {
-     "verified": 750.0,
-     "precision": 0.2986666666666667,
-     "false_in_store": 526.0,
-     "validated_novel": 100.2,
-     "cost": 150.0,
-     "held_acc": 0.33440000000000003
-    },
-    {
-     "verified": 900.0,
-     "precision": 0.29800000000000004,
-     "false_in_store": 631.8,
-     "validated_novel": 124.2,
-     "cost": 180.0,
-     "held_acc": 0.3342666666666667
-    },
-    {
-     "verified": 1050.0,
-     "precision": 0.2965714285714286,
-     "false_in_store": 738.6,
-     "validated_novel": 142.4,
-     "cost": 210.0,
-     "held_acc": 0.3352
-    },
-    {
-     "verified": 1200.0,
-     "precision": 0.29433333333333334,
-     "false_in_store": 846.8,
-     "validated_novel": 162.8,
-     "cost": 240.0,
-     "held_acc": 0.3348
-    },
-    {
-     "verified": 1350.0,
-     "precision": 0.2949629629629629,
-     "false_in_store": 951.8,
-     "validated_novel": 183.4,
-     "cost": 270.0,
-     "held_acc": 0.33426666666666666
-    },
-    {
-     "verified": 1500.0,
-     "precision": 0.292,
-     "false_in_store": 1062.0,
-     "validated_novel": 200.6,
-     "cost": 300.0,
-     "held_acc": 0.33453333333333335
-    },
-    {
-     "verified": 1650.0,
-     "precision": 0.29163636363636364,
-     "false_in_store": 1168.8,
-     "validated_novel": 219.6,
-     "cost": 330.0,
-     "held_acc": 0.3344
-    },
-    {
-     "verified": 1800.0,
-     "precision": 0.2921111111111111,
-     "false_in_store": 1274.2,
-     "validated_novel": 242.2,
-     "cost": 360.0,
      "held_acc": 0.33466666666666667
     },
     {
+     "verified": 300.0,
+     "precision": 0.28933333333333333,
+     "false_in_store": 213.2,
+     "true_novel_claims": 40.2,
+     "distinct_true_novel_classes": 10.4,
+     "cost": 60.0,
+     "held_acc": 0.33466666666666667
+    },
+    {
+     "verified": 450.0,
+     "precision": 0.2822222222222222,
+     "false_in_store": 323.0,
+     "true_novel_claims": 58.2,
+     "distinct_true_novel_classes": 10.6,
+     "cost": 90.0,
+     "held_acc": 0.3350666666666666
+    },
+    {
+     "verified": 600.0,
+     "precision": 0.2846666666666667,
+     "false_in_store": 429.2,
+     "true_novel_claims": 81.0,
+     "distinct_true_novel_classes": 11.0,
+     "cost": 120.0,
+     "held_acc": 0.33466666666666667
+    },
+    {
+     "verified": 750.0,
+     "precision": 0.28586666666666666,
+     "false_in_store": 535.6,
+     "true_novel_claims": 102.6,
+     "distinct_true_novel_classes": 11.2,
+     "cost": 150.0,
+     "held_acc": 0.33506666666666673
+    },
+    {
+     "verified": 900.0,
+     "precision": 0.2886666666666667,
+     "false_in_store": 640.2,
+     "true_novel_claims": 126.0,
+     "distinct_true_novel_classes": 11.4,
+     "cost": 180.0,
+     "held_acc": 0.3348
+    },
+    {
+     "verified": 1050.0,
+     "precision": 0.28895238095238096,
+     "false_in_store": 746.6,
+     "true_novel_claims": 143.8,
+     "distinct_true_novel_classes": 11.4,
+     "cost": 210.0,
+     "held_acc": 0.33533333333333337
+    },
+    {
+     "verified": 1200.0,
+     "precision": 0.29183333333333333,
+     "false_in_store": 849.8,
+     "true_novel_claims": 167.6,
+     "distinct_true_novel_classes": 11.4,
+     "cost": 240.0,
+     "held_acc": 0.33573333333333333
+    },
+    {
+     "verified": 1350.0,
+     "precision": 0.2977777777777778,
+     "false_in_store": 948.0,
+     "true_novel_claims": 192.0,
+     "distinct_true_novel_classes": 11.4,
+     "cost": 270.0,
+     "held_acc": 0.3356
+    },
+    {
+     "verified": 1500.0,
+     "precision": 0.29893333333333333,
+     "false_in_store": 1051.6,
+     "true_novel_claims": 215.0,
+     "distinct_true_novel_classes": 11.4,
+     "cost": 300.0,
+     "held_acc": 0.33533333333333337
+    },
+    {
+     "verified": 1650.0,
+     "precision": 0.29684848484848486,
+     "false_in_store": 1160.2,
+     "true_novel_claims": 233.8,
+     "distinct_true_novel_classes": 11.4,
+     "cost": 330.0,
+     "held_acc": 0.3354666666666667
+    },
+    {
+     "verified": 1800.0,
+     "precision": 0.29533333333333334,
+     "false_in_store": 1268.4,
+     "true_novel_claims": 255.2,
+     "distinct_true_novel_classes": 11.6,
+     "cost": 360.0,
+     "held_acc": 0.3349333333333333
+    },
+    {
      "verified": 1950.0,
-     "precision": 0.2896410256410257,
-     "false_in_store": 1385.2,
-     "validated_novel": 261.6,
+     "precision": 0.29620512820512823,
+     "false_in_store": 1372.4,
+     "true_novel_claims": 275.8,
+     "distinct_true_novel_classes": 11.6,
      "cost": 390.0,
-     "held_acc": 0.3341333333333333
+     "held_acc": 0.3352
     },
     {
      "verified": 2100.0,
-     "precision": 0.2895238095238095,
-     "false_in_store": 1492.0,
-     "validated_novel": 282.0,
+     "precision": 0.296,
+     "false_in_store": 1478.4,
+     "true_novel_claims": 297.4,
+     "distinct_true_novel_classes": 11.6,
      "cost": 420.0,
-     "held_acc": 0.3337333333333333
+     "held_acc": 0.3345333333333333
     },
     {
      "verified": 2250.0,
-     "precision": 0.28871111111111114,
-     "false_in_store": 1600.4,
-     "validated_novel": 301.8,
+     "precision": 0.29555555555555557,
+     "false_in_store": 1585.0,
+     "true_novel_claims": 317.0,
+     "distinct_true_novel_classes": 11.8,
      "cost": 450.0,
-     "held_acc": 0.3341333333333333
+     "held_acc": 0.3348
     },
     {
      "verified": 2400.0,
-     "precision": 0.2881666666666666,
-     "false_in_store": 1708.4,
-     "validated_novel": 322.4,
+     "precision": 0.2958333333333333,
+     "false_in_store": 1690.0,
+     "true_novel_claims": 339.2,
+     "distinct_true_novel_classes": 11.8,
      "cost": 480.0,
-     "held_acc": 0.3342666666666667
+     "held_acc": 0.33466666666666667
     },
     {
      "verified": 2550.0,
-     "precision": 0.2872941176470588,
-     "false_in_store": 1817.4,
-     "validated_novel": 342.4,
+     "precision": 0.2938039215686275,
+     "false_in_store": 1800.8,
+     "true_novel_claims": 357.6,
+     "distinct_true_novel_classes": 11.8,
      "cost": 510.0,
-     "held_acc": 0.3341333333333333
+     "held_acc": 0.33453333333333335
     },
     {
      "verified": 2700.0,
-     "precision": 0.2875555555555556,
-     "false_in_store": 1923.6,
-     "validated_novel": 362.4,
+     "precision": 0.29303703703703704,
+     "false_in_store": 1908.8,
+     "true_novel_claims": 375.4,
+     "distinct_true_novel_classes": 11.8,
      "cost": 540.0,
      "held_acc": 0.33466666666666667
     },
     {
      "verified": 2850.0,
-     "precision": 0.288,
-     "false_in_store": 2029.2,
-     "validated_novel": 383.8,
+     "precision": 0.29403508771929826,
+     "false_in_store": 2012.0,
+     "true_novel_claims": 399.4,
+     "distinct_true_novel_classes": 11.8,
      "cost": 570.0,
-     "held_acc": 0.33453333333333335
+     "held_acc": 0.3344
     },
     {
      "verified": 3000.0,
-     "precision": 0.28700000000000003,
-     "false_in_store": 2139.0,
-     "validated_novel": 399.8,
+     "precision": 0.2949333333333334,
+     "false_in_store": 2115.2,
+     "true_novel_claims": 421.4,
+     "distinct_true_novel_classes": 11.8,
      "cost": 600.0,
-     "held_acc": 0.3346666666666666
+     "held_acc": 0.3350666666666666
     },
     {
      "verified": 3150.0,
-     "precision": 0.28609523809523807,
-     "false_in_store": 2248.8,
-     "validated_novel": 416.4,
+     "precision": 0.29453968253968255,
+     "false_in_store": 2222.2,
+     "true_novel_claims": 442.8,
+     "distinct_true_novel_classes": 11.8,
      "cost": 630.0,
      "held_acc": 0.3348
     },
     {
      "verified": 3300.0,
-     "precision": 0.2878787878787879,
-     "false_in_store": 2350.0,
-     "validated_novel": 437.0,
+     "precision": 0.2932121212121212,
+     "false_in_store": 2332.4,
+     "true_novel_claims": 462.0,
+     "distinct_true_novel_classes": 11.8,
      "cost": 660.0,
-     "held_acc": 0.33493333333333336
+     "held_acc": 0.3348
     },
     {
      "verified": 3450.0,
-     "precision": 0.2879420289855072,
-     "false_in_store": 2456.6,
-     "validated_novel": 458.0,
+     "precision": 0.29344927536231885,
+     "false_in_store": 2437.6,
+     "true_novel_claims": 487.0,
+     "distinct_true_novel_classes": 11.8,
      "cost": 690.0,
-     "held_acc": 0.3352
+     "held_acc": 0.3350666666666667
     },
     {
      "verified": 3600.0,
-     "precision": 0.28755555555555556,
-     "false_in_store": 2564.8,
-     "validated_novel": 476.2,
+     "precision": 0.2927222222222222,
+     "false_in_store": 2546.2,
+     "true_novel_claims": 507.0,
+     "distinct_true_novel_classes": 11.8,
      "cost": 720.0,
-     "held_acc": 0.33466666666666667
+     "held_acc": 0.3350666666666667
     },
     {
      "verified": 3750.0,
-     "precision": 0.2877866666666667,
-     "false_in_store": 2670.8,
-     "validated_novel": 497.6,
+     "precision": 0.29258666666666666,
+     "false_in_store": 2652.8,
+     "true_novel_claims": 528.6,
+     "distinct_true_novel_classes": 11.8,
      "cost": 750.0,
-     "held_acc": 0.3348
+     "held_acc": 0.3354666666666667
     },
     {
      "verified": 3900.0,
-     "precision": 0.2862051282051282,
-     "false_in_store": 2783.8,
-     "validated_novel": 516.4,
+     "precision": 0.2928717948717949,
+     "false_in_store": 2757.8,
+     "true_novel_claims": 551.6,
+     "distinct_true_novel_classes": 11.8,
      "cost": 780.0,
-     "held_acc": 0.3348
+     "held_acc": 0.33573333333333333
     },
     {
      "verified": 4050.0,
-     "precision": 0.2858271604938271,
-     "false_in_store": 2892.4,
-     "validated_novel": 534.6,
+     "precision": 0.2934320987654321,
+     "false_in_store": 2861.6,
+     "true_novel_claims": 573.4,
+     "distinct_true_novel_classes": 11.8,
      "cost": 810.0,
-     "held_acc": 0.33493333333333336
+     "held_acc": 0.3356
     },
     {
      "verified": 4200.0,
-     "precision": 0.28528571428571425,
-     "false_in_store": 3001.8,
-     "validated_novel": 552.8,
+     "precision": 0.29295238095238096,
+     "false_in_store": 2969.6,
+     "true_novel_claims": 592.2,
+     "distinct_true_novel_classes": 11.8,
      "cost": 840.0,
-     "held_acc": 0.33480000000000004
+     "held_acc": 0.33573333333333333
     },
     {
      "verified": 4350.0,
-     "precision": 0.28639080459770117,
-     "false_in_store": 3104.2,
-     "validated_novel": 576.8,
+     "precision": 0.2929655172413793,
+     "false_in_store": 3075.6,
+     "true_novel_claims": 611.8,
+     "distinct_true_novel_classes": 11.8,
      "cost": 870.0,
-     "held_acc": 0.33493333333333336
+     "held_acc": 0.33573333333333333
     },
     {
      "verified": 4500.0,
-     "precision": 0.2862222222222222,
-     "false_in_store": 3212.0,
-     "validated_novel": 598.4,
+     "precision": 0.29253333333333337,
+     "false_in_store": 3183.6,
+     "true_novel_claims": 631.8,
+     "distinct_true_novel_classes": 11.8,
      "cost": 900.0,
-     "held_acc": 0.3350666666666667
+     "held_acc": 0.33573333333333333
     }
    ],
-   "growth_fit": {
+   "distinct_growth_fit": {
     "linear": {
-     "aic": 50.88718609238987,
+     "aic": -42.06970753467868,
      "params": [
-      19.77917686709087,
-      3.3760918768665436
+      0.050767519466073274,
+      10.673103448275866
      ]
     },
     "power": {
-     "aic": 38.25671577534642,
+     "aic": -68.89353650158226,
      "params": [
-      21.054627168923982,
-      0.9824431782502099
+      9.858053690338354,
+      0.060023702559999934
      ]
     },
     "logistic": {
-     "aic": 170.43804076960447,
+     "aic": -101.2781178773679,
      "params": [
-      653.3296156871693,
-      0.14382734165604952,
-      16.38352105163686
-     ]
-    },
-    "best": "power"
-   },
-   "novel_per_cost": 0.6648888888888889,
-   "net_per_cost": -2.904
-  },
-  "verifier": {
-   "final": {
-    "verified": 1483.2,
-    "precision": 0.8318388695549238,
-    "false_in_store": 248.8,
-    "validated_novel": 573.8,
-    "cost": 5400.0,
-    "held_acc": 0.34293333333333337
-   },
-   "series": [
-    {
-     "verified": 53.4,
-     "precision": 0.8363254904579879,
-     "false_in_store": 8.8,
-     "validated_novel": 17.6,
-     "cost": 180.0,
-     "held_acc": 0.3376
-    },
-    {
-     "verified": 100.4,
-     "precision": 0.8375412191731636,
-     "false_in_store": 16.4,
-     "validated_novel": 36.0,
-     "cost": 360.0,
-     "held_acc": 0.33666666666666667
-    },
-    {
-     "verified": 148.4,
-     "precision": 0.8306121002415713,
-     "false_in_store": 25.2,
-     "validated_novel": 55.6,
-     "cost": 540.0,
-     "held_acc": 0.33679999999999993
-    },
-    {
-     "verified": 195.4,
-     "precision": 0.8278032054574735,
-     "false_in_store": 33.6,
-     "validated_novel": 74.4,
-     "cost": 720.0,
-     "held_acc": 0.336
-    },
-    {
-     "verified": 247.6,
-     "precision": 0.824612684691818,
-     "false_in_store": 43.4,
-     "validated_novel": 94.4,
-     "cost": 900.0,
-     "held_acc": 0.3365333333333333
-    },
-    {
-     "verified": 300.8,
-     "precision": 0.8226699076444854,
-     "false_in_store": 53.2,
-     "validated_novel": 117.0,
-     "cost": 1080.0,
-     "held_acc": 0.33640000000000003
-    },
-    {
-     "verified": 347.6,
-     "precision": 0.8237912913942782,
-     "false_in_store": 61.2,
-     "validated_novel": 134.4,
-     "cost": 1260.0,
-     "held_acc": 0.3365333333333333
-    },
-    {
-     "verified": 397.4,
-     "precision": 0.8232062214633162,
-     "false_in_store": 70.2,
-     "validated_novel": 153.8,
-     "cost": 1440.0,
-     "held_acc": 0.3365333333333333
-    },
-    {
-     "verified": 445.2,
-     "precision": 0.8240534650648191,
-     "false_in_store": 78.2,
-     "validated_novel": 172.6,
-     "cost": 1620.0,
-     "held_acc": 0.3370666666666667
-    },
-    {
-     "verified": 493.8,
-     "precision": 0.8250772573472951,
-     "false_in_store": 86.2,
-     "validated_novel": 193.8,
-     "cost": 1800.0,
-     "held_acc": 0.3364
-    },
-    {
-     "verified": 545.6,
-     "precision": 0.8262440544463896,
-     "false_in_store": 94.6,
-     "validated_novel": 213.0,
-     "cost": 1980.0,
-     "held_acc": 0.3361333333333333
-    },
-    {
-     "verified": 590.8,
-     "precision": 0.8301366176268381,
-     "false_in_store": 100.0,
-     "validated_novel": 230.0,
-     "cost": 2160.0,
-     "held_acc": 0.3362666666666666
-    },
-    {
-     "verified": 638.2,
-     "precision": 0.8297326584503599,
-     "false_in_store": 108.4,
-     "validated_novel": 249.2,
-     "cost": 2340.0,
-     "held_acc": 0.33773333333333333
-    },
-    {
-     "verified": 688.6,
-     "precision": 0.8270305508695163,
-     "false_in_store": 118.8,
-     "validated_novel": 270.6,
-     "cost": 2520.0,
-     "held_acc": 0.33786666666666665
-    },
-    {
-     "verified": 739.6,
-     "precision": 0.8286231406211766,
-     "false_in_store": 126.4,
-     "validated_novel": 290.0,
-     "cost": 2700.0,
-     "held_acc": 0.33866666666666667
-    },
-    {
-     "verified": 789.2,
-     "precision": 0.8284648472427534,
-     "false_in_store": 135.0,
-     "validated_novel": 306.6,
-     "cost": 2880.0,
-     "held_acc": 0.3385333333333333
-    },
-    {
-     "verified": 836.4,
-     "precision": 0.8298035149542263,
-     "false_in_store": 142.0,
-     "validated_novel": 324.4,
-     "cost": 3060.0,
-     "held_acc": 0.3382666666666666
-    },
-    {
-     "verified": 886.8,
-     "precision": 0.8275506055021238,
-     "false_in_store": 152.6,
-     "validated_novel": 341.2,
-     "cost": 3240.0,
-     "held_acc": 0.33866666666666667
-    },
-    {
-     "verified": 933.2,
-     "precision": 0.8281539739956815,
-     "false_in_store": 160.0,
-     "validated_novel": 360.2,
-     "cost": 3420.0,
-     "held_acc": 0.33973333333333333
-    },
-    {
-     "verified": 986.0,
-     "precision": 0.8311406234637564,
-     "false_in_store": 166.0,
-     "validated_novel": 380.2,
-     "cost": 3600.0,
-     "held_acc": 0.3404
-    },
-    {
-     "verified": 1038.2,
-     "precision": 0.8306590762410139,
-     "false_in_store": 175.2,
-     "validated_novel": 399.4,
-     "cost": 3780.0,
-     "held_acc": 0.34026666666666666
-    },
-    {
-     "verified": 1089.8,
-     "precision": 0.8301574042483557,
-     "false_in_store": 184.4,
-     "validated_novel": 418.2,
-     "cost": 3960.0,
-     "held_acc": 0.3410666666666667
-    },
-    {
-     "verified": 1137.4,
-     "precision": 0.8294428674724592,
-     "false_in_store": 193.4,
-     "validated_novel": 437.6,
-     "cost": 4140.0,
-     "held_acc": 0.34080000000000005
-    },
-    {
-     "verified": 1185.8,
-     "precision": 0.8306543855068828,
-     "false_in_store": 200.2,
-     "validated_novel": 456.2,
-     "cost": 4320.0,
-     "held_acc": 0.3413333333333333
-    },
-    {
-     "verified": 1233.4,
-     "precision": 0.831408330159408,
-     "false_in_store": 207.4,
-     "validated_novel": 475.8,
-     "cost": 4500.0,
-     "held_acc": 0.34186666666666665
-    },
-    {
-     "verified": 1282.4,
-     "precision": 0.8310180215469061,
-     "false_in_store": 216.2,
-     "validated_novel": 495.0,
-     "cost": 4680.0,
-     "held_acc": 0.3423999999999999
-    },
-    {
-     "verified": 1333.4,
-     "precision": 0.8325196761217617,
-     "false_in_store": 222.8,
-     "validated_novel": 516.0,
-     "cost": 4860.0,
-     "held_acc": 0.3426666666666667
-    },
-    {
-     "verified": 1385.6,
-     "precision": 0.8330550056462271,
-     "false_in_store": 230.8,
-     "validated_novel": 536.0,
-     "cost": 5040.0,
-     "held_acc": 0.34213333333333334
-    },
-    {
-     "verified": 1434.6,
-     "precision": 0.8337538611569029,
-     "false_in_store": 238.0,
-     "validated_novel": 556.4,
-     "cost": 5220.0,
-     "held_acc": 0.34240000000000004
-    },
-    {
-     "verified": 1483.2,
-     "precision": 0.8318388695549238,
-     "false_in_store": 248.8,
-     "validated_novel": 573.8,
-     "cost": 5400.0,
-     "held_acc": 0.34293333333333337
-    }
-   ],
-   "growth_fit": {
-    "linear": {
-     "aic": 42.884278447202625,
-     "params": [
-      19.090856507230257,
-      0.07172413793097088
-     ]
-    },
-    "power": {
-     "aic": 42.2079896394107,
-     "params": [
-      19.244728328044985,
-      0.9974569281231105
-     ]
-    },
-    "logistic": {
-     "aic": 171.17601288845978,
-     "params": [
-      635.6473802945412,
-      0.14226600596598724,
-      16.718563079368113
-     ]
-    },
-    "best": "power"
-   },
-   "novel_per_cost": 0.10625925925925925,
-   "net_per_cost": 0.060185185185185175
-  },
-  "gate_verifier": {
-   "final": {
-    "verified": 198.8,
-    "precision": 0.8342115019948724,
-    "false_in_store": 33.0,
-    "validated_novel": 71.4,
-    "cost": 1483.0,
-    "held_acc": 0.3408
-   },
-   "series": [
-    {
-     "verified": 53.4,
-     "precision": 0.8363254904579879,
-     "false_in_store": 8.8,
-     "validated_novel": 17.6,
-     "cost": 180.0,
-     "held_acc": 0.3376
-    },
-    {
-     "verified": 58.6,
-     "precision": 0.8493658600563971,
-     "false_in_store": 9.0,
-     "validated_novel": 20.0,
-     "cost": 226.2,
-     "held_acc": 0.33813333333333334
-    },
-    {
-     "verified": 62.6,
-     "precision": 0.8404022478556639,
-     "false_in_store": 10.2,
-     "validated_novel": 21.4,
-     "cost": 270.8,
-     "held_acc": 0.3394666666666667
-    },
-    {
-     "verified": 69.0,
-     "precision": 0.84049675438804,
-     "false_in_store": 11.2,
-     "validated_novel": 23.4,
-     "cost": 316.2,
-     "held_acc": 0.3389333333333333
-    },
-    {
-     "verified": 73.0,
-     "precision": 0.8355541120430884,
-     "false_in_store": 12.2,
-     "validated_novel": 25.4,
-     "cost": 361.2,
-     "held_acc": 0.3389333333333333
-    },
-    {
-     "verified": 77.4,
-     "precision": 0.8295486885419985,
-     "false_in_store": 13.4,
-     "validated_novel": 27.0,
-     "cost": 406.4,
-     "held_acc": 0.33919999999999995
-    },
-    {
-     "verified": 81.0,
-     "precision": 0.8267272749180645,
-     "false_in_store": 14.2,
-     "validated_novel": 27.6,
-     "cost": 445.8,
-     "held_acc": 0.33999999999999997
-    },
-    {
-     "verified": 86.2,
-     "precision": 0.8223420040521543,
-     "false_in_store": 15.6,
-     "validated_novel": 29.2,
-     "cost": 489.6,
-     "held_acc": 0.3393333333333334
-    },
-    {
-     "verified": 90.8,
-     "precision": 0.8156886446830818,
-     "false_in_store": 17.0,
-     "validated_novel": 30.8,
-     "cost": 533.6,
-     "held_acc": 0.33853333333333335
-    },
-    {
-     "verified": 97.2,
-     "precision": 0.8224075825797419,
-     "false_in_store": 17.6,
-     "validated_novel": 33.0,
-     "cost": 578.0,
-     "held_acc": 0.3392
-    },
-    {
-     "verified": 102.4,
-     "precision": 0.8242352744448758,
-     "false_in_store": 18.4,
-     "validated_novel": 35.8,
-     "cost": 621.6,
-     "held_acc": 0.33920000000000006
-    },
-    {
-     "verified": 107.0,
-     "precision": 0.8302856172651895,
-     "false_in_store": 18.6,
-     "validated_novel": 37.4,
-     "cost": 664.2,
-     "held_acc": 0.3394666666666667
-    },
-    {
-     "verified": 112.2,
-     "precision": 0.8297518282378634,
-     "false_in_store": 19.6,
-     "validated_novel": 39.2,
-     "cost": 708.6,
-     "held_acc": 0.3394666666666667
-    },
-    {
-     "verified": 117.0,
-     "precision": 0.8317918279161217,
-     "false_in_store": 20.2,
-     "validated_novel": 40.8,
-     "cost": 755.4,
-     "held_acc": 0.33973333333333333
-    },
-    {
-     "verified": 124.4,
-     "precision": 0.8333340936378038,
-     "false_in_store": 21.2,
-     "validated_novel": 43.6,
-     "cost": 801.6,
-     "held_acc": 0.33986666666666665
-    },
-    {
-     "verified": 129.8,
-     "precision": 0.8356556733944153,
-     "false_in_store": 21.8,
-     "validated_novel": 46.2,
-     "cost": 849.0,
-     "held_acc": 0.34013333333333334
-    },
-    {
-     "verified": 133.4,
-     "precision": 0.8370056145320875,
-     "false_in_store": 22.2,
-     "validated_novel": 48.0,
-     "cost": 891.4,
-     "held_acc": 0.3392
-    },
-    {
-     "verified": 138.2,
-     "precision": 0.8342283406684678,
-     "false_in_store": 23.2,
-     "validated_novel": 49.2,
-     "cost": 937.8,
-     "held_acc": 0.33919999999999995
-    },
-    {
-     "verified": 144.4,
-     "precision": 0.837178351270698,
-     "false_in_store": 23.8,
-     "validated_novel": 51.8,
-     "cost": 983.2,
-     "held_acc": 0.3396
-    },
-    {
-     "verified": 150.0,
-     "precision": 0.8354184285537471,
-     "false_in_store": 24.8,
-     "validated_novel": 53.6,
-     "cost": 1028.0,
-     "held_acc": 0.3396
-    },
-    {
-     "verified": 154.0,
-     "precision": 0.8340709424068915,
-     "false_in_store": 25.6,
-     "validated_novel": 55.2,
-     "cost": 1071.4,
-     "held_acc": 0.3396
-    },
-    {
-     "verified": 157.6,
-     "precision": 0.8322812966678077,
-     "false_in_store": 26.4,
-     "validated_novel": 56.2,
-     "cost": 1115.4,
-     "held_acc": 0.33973333333333333
-    },
-    {
-     "verified": 162.6,
-     "precision": 0.8308159345430199,
-     "false_in_store": 27.6,
-     "validated_novel": 57.8,
-     "cost": 1161.6,
-     "held_acc": 0.33986666666666665
-    },
-    {
-     "verified": 170.0,
-     "precision": 0.8316718107985889,
-     "false_in_store": 28.8,
-     "validated_novel": 60.0,
-     "cost": 1210.0,
-     "held_acc": 0.33973333333333333
-    },
-    {
-     "verified": 176.6,
-     "precision": 0.8309415878540303,
-     "false_in_store": 30.0,
-     "validated_novel": 62.4,
-     "cost": 1257.0,
-     "held_acc": 0.3393333333333334
-    },
-    {
-     "verified": 180.6,
-     "precision": 0.8335815966531357,
-     "false_in_store": 30.2,
-     "validated_novel": 64.0,
-     "cost": 1301.0,
-     "held_acc": 0.33973333333333333
-    },
-    {
-     "verified": 184.6,
-     "precision": 0.8348037694600542,
-     "false_in_store": 30.6,
-     "validated_novel": 65.6,
-     "cost": 1345.6,
-     "held_acc": 0.34026666666666666
-    },
-    {
-     "verified": 189.8,
-     "precision": 0.8350945991407229,
-     "false_in_store": 31.4,
-     "validated_novel": 68.0,
-     "cost": 1391.8,
-     "held_acc": 0.34026666666666666
-    },
-    {
-     "verified": 194.6,
-     "precision": 0.8350261016028335,
-     "false_in_store": 32.2,
-     "validated_novel": 70.0,
-     "cost": 1438.2,
-     "held_acc": 0.33986666666666665
-    },
-    {
-     "verified": 198.8,
-     "precision": 0.8342115019948724,
-     "false_in_store": 33.0,
-     "validated_novel": 71.4,
-     "cost": 1483.0,
-     "held_acc": 0.3408
-    }
-   ],
-   "growth_fit": {
-    "linear": {
-     "aic": -22.574460603905447,
-     "params": [
-      1.8728364849592316,
-      15.357701150307047
-     ]
-    },
-    "power": {
-     "aic": 63.11114188071742,
-     "params": [
-      9.133475763094237,
-      0.592402008090087
-     ]
-    },
-    "logistic": {
-     "aic": -23.49097053301976,
-     "params": [
-      91.81006386586522,
-      0.08845510925159814,
-      16.350794116860214
+      11.705680013093286,
+      0.5477081212360674,
+      -1.105258658596599
      ]
     },
     "best": "logistic"
    },
-   "novel_per_cost": 0.048145650708024276,
-   "net_per_cost": 0.02589345920431558
+   "true_novel_claims_per_cost": 0.702,
+   "net_claims_per_cost": -2.8353333333333337
   },
-  "gate_verifier_audit": {
+  "verifier": {
    "final": {
-    "verified": 170.0,
-    "precision": 0.9402633225783503,
-    "false_in_store": 10.2,
-    "validated_novel": 72.8,
-    "cost": 2206.6,
-    "held_acc": 0.3422666666666667
+    "verified": 1463.8,
+    "precision": 0.8274265025591108,
+    "false_in_store": 252.6,
+    "true_novel_claims": 577.2,
+    "distinct_true_novel_classes": 11.8,
+    "cost": 5400.0,
+    "held_acc": 0.3416
    },
    "series": [
     {
-     "verified": 53.4,
-     "precision": 0.8363254904579879,
-     "false_in_store": 8.8,
-     "validated_novel": 17.6,
+     "verified": 43.4,
+     "precision": 0.8530522998550267,
+     "false_in_store": 6.4,
+     "true_novel_claims": 15.0,
+     "distinct_true_novel_classes": 8.4,
      "cost": 180.0,
-     "held_acc": 0.3376
+     "held_acc": 0.3342666666666667
     },
     {
-     "verified": 58.6,
-     "precision": 0.8493658600563971,
-     "false_in_store": 9.0,
-     "validated_novel": 20.0,
-     "cost": 226.2,
-     "held_acc": 0.33813333333333334
+     "verified": 95.6,
+     "precision": 0.8319569880515386,
+     "false_in_store": 16.0,
+     "true_novel_claims": 37.4,
+     "distinct_true_novel_classes": 10.2,
+     "cost": 360.0,
+     "held_acc": 0.3352
     },
     {
-     "verified": 62.6,
-     "precision": 0.8404022478556639,
-     "false_in_store": 10.2,
-     "validated_novel": 21.4,
-     "cost": 270.8,
+     "verified": 142.4,
+     "precision": 0.8311672758125846,
+     "false_in_store": 24.0,
+     "true_novel_claims": 54.6,
+     "distinct_true_novel_classes": 10.4,
+     "cost": 540.0,
+     "held_acc": 0.3354666666666667
+    },
+    {
+     "verified": 193.0,
+     "precision": 0.8245486967533949,
+     "false_in_store": 34.0,
+     "true_novel_claims": 75.2,
+     "distinct_true_novel_classes": 10.6,
+     "cost": 720.0,
+     "held_acc": 0.33506666666666673
+    },
+    {
+     "verified": 237.6,
+     "precision": 0.8268020576327031,
+     "false_in_store": 41.2,
+     "true_novel_claims": 94.0,
+     "distinct_true_novel_classes": 10.8,
+     "cost": 900.0,
+     "held_acc": 0.33613333333333334
+    },
+    {
+     "verified": 288.4,
+     "precision": 0.8258052821832825,
+     "false_in_store": 50.2,
+     "true_novel_claims": 115.6,
+     "distinct_true_novel_classes": 11.2,
+     "cost": 1080.0,
+     "held_acc": 0.3356
+    },
+    {
+     "verified": 335.2,
+     "precision": 0.8300573696497177,
+     "false_in_store": 57.0,
+     "true_novel_claims": 131.2,
+     "distinct_true_novel_classes": 11.4,
+     "cost": 1260.0,
+     "held_acc": 0.33613333333333334
+    },
+    {
+     "verified": 386.6,
+     "precision": 0.8318134451581223,
+     "false_in_store": 65.0,
+     "true_novel_claims": 153.6,
+     "distinct_true_novel_classes": 11.4,
+     "cost": 1440.0,
+     "held_acc": 0.3365333333333333
+    },
+    {
+     "verified": 441.8,
+     "precision": 0.838269028327935,
+     "false_in_store": 71.4,
+     "true_novel_claims": 175.8,
+     "distinct_true_novel_classes": 11.4,
+     "cost": 1620.0,
+     "held_acc": 0.3368
+    },
+    {
+     "verified": 494.8,
+     "precision": 0.8359773139544988,
+     "false_in_store": 81.2,
+     "true_novel_claims": 197.0,
+     "distinct_true_novel_classes": 11.4,
+     "cost": 1800.0,
+     "held_acc": 0.3368
+    },
+    {
+     "verified": 540.4,
+     "precision": 0.8349778877954049,
+     "false_in_store": 89.2,
+     "true_novel_claims": 213.8,
+     "distinct_true_novel_classes": 11.4,
+     "cost": 1980.0,
+     "held_acc": 0.33746666666666664
+    },
+    {
+     "verified": 589.2,
+     "precision": 0.8319823089158611,
+     "false_in_store": 99.0,
+     "true_novel_claims": 233.2,
+     "distinct_true_novel_classes": 11.6,
+     "cost": 2160.0,
+     "held_acc": 0.33826666666666666
+    },
+    {
+     "verified": 640.0,
+     "precision": 0.8311681520670472,
+     "false_in_store": 108.0,
+     "true_novel_claims": 251.8,
+     "distinct_true_novel_classes": 11.6,
+     "cost": 2340.0,
+     "held_acc": 0.33826666666666666
+    },
+    {
+     "verified": 689.4,
+     "precision": 0.8286539786336699,
+     "false_in_store": 118.2,
+     "true_novel_claims": 270.6,
+     "distinct_true_novel_classes": 11.6,
+     "cost": 2520.0,
+     "held_acc": 0.33853333333333335
+    },
+    {
+     "verified": 739.6,
+     "precision": 0.8281667250144829,
+     "false_in_store": 127.2,
+     "true_novel_claims": 288.8,
+     "distinct_true_novel_classes": 11.8,
+     "cost": 2700.0,
+     "held_acc": 0.3385333333333333
+    },
+    {
+     "verified": 792.2,
+     "precision": 0.8260250668533704,
+     "false_in_store": 138.0,
+     "true_novel_claims": 309.0,
+     "distinct_true_novel_classes": 11.8,
+     "cost": 2880.0,
+     "held_acc": 0.3390666666666667
+    },
+    {
+     "verified": 837.4,
+     "precision": 0.8255943041778012,
+     "false_in_store": 146.2,
+     "true_novel_claims": 325.4,
+     "distinct_true_novel_classes": 11.8,
+     "cost": 3060.0,
+     "held_acc": 0.33920000000000006
+    },
+    {
+     "verified": 884.8,
+     "precision": 0.8244689192438692,
+     "false_in_store": 155.4,
+     "true_novel_claims": 341.4,
+     "distinct_true_novel_classes": 11.8,
+     "cost": 3240.0,
+     "held_acc": 0.3390666666666667
+    },
+    {
+     "verified": 937.6,
+     "precision": 0.8239416433938125,
+     "false_in_store": 165.2,
+     "true_novel_claims": 363.0,
+     "distinct_true_novel_classes": 11.8,
+     "cost": 3420.0,
+     "held_acc": 0.33920000000000006
+    },
+    {
+     "verified": 987.4,
+     "precision": 0.825145708521602,
+     "false_in_store": 172.8,
+     "true_novel_claims": 383.2,
+     "distinct_true_novel_classes": 11.8,
+     "cost": 3600.0,
      "held_acc": 0.3394666666666667
     },
     {
-     "verified": 69.0,
-     "precision": 0.84049675438804,
-     "false_in_store": 11.2,
-     "validated_novel": 23.4,
-     "cost": 316.2,
-     "held_acc": 0.3389333333333333
-    },
-    {
-     "verified": 66.6,
-     "precision": 0.9094602041827733,
-     "false_in_store": 6.4,
-     "validated_novel": 25.2,
-     "cost": 481.2,
-     "held_acc": 0.33906666666666674
-    },
-    {
-     "verified": 71.4,
-     "precision": 0.9070917330832942,
-     "false_in_store": 7.0,
-     "validated_novel": 27.4,
-     "cost": 525.4,
+     "verified": 1035.0,
+     "precision": 0.824159159883337,
+     "false_in_store": 182.0,
+     "true_novel_claims": 402.4,
+     "distinct_true_novel_classes": 11.8,
+     "cost": 3780.0,
      "held_acc": 0.3393333333333334
     },
     {
-     "verified": 76.4,
-     "precision": 0.9041924702096781,
-     "false_in_store": 7.6,
-     "validated_novel": 29.0,
-     "cost": 569.4,
+     "verified": 1080.0,
+     "precision": 0.8242854461566805,
+     "false_in_store": 189.8,
+     "true_novel_claims": 421.4,
+     "distinct_true_novel_classes": 11.8,
+     "cost": 3960.0,
+     "held_acc": 0.3390666666666667
+    },
+    {
+     "verified": 1128.2,
+     "precision": 0.8245984773496271,
+     "false_in_store": 197.8,
+     "true_novel_claims": 443.8,
+     "distinct_true_novel_classes": 11.8,
+     "cost": 4140.0,
      "held_acc": 0.33973333333333333
     },
     {
-     "verified": 81.4,
-     "precision": 0.901017653999421,
-     "false_in_store": 8.4,
-     "validated_novel": 31.2,
-     "cost": 614.8,
-     "held_acc": 0.34026666666666666
-    },
-    {
-     "verified": 86.8,
-     "precision": 0.8908261988989595,
-     "false_in_store": 9.8,
-     "validated_novel": 33.4,
-     "cost": 658.8,
-     "held_acc": 0.34093333333333337
-    },
-    {
-     "verified": 86.8,
-     "precision": 0.939406271081241,
-     "false_in_store": 5.4,
-     "validated_novel": 35.8,
-     "cost": 825.4,
-     "held_acc": 0.3401333333333333
-    },
-    {
-     "verified": 90.8,
-     "precision": 0.9380829229172047,
-     "false_in_store": 5.8,
-     "validated_novel": 37.4,
-     "cost": 869.8,
+     "verified": 1175.8,
+     "precision": 0.8236465183582112,
+     "false_in_store": 207.2,
+     "true_novel_claims": 462.4,
+     "distinct_true_novel_classes": 11.8,
+     "cost": 4320.0,
      "held_acc": 0.33999999999999997
     },
     {
-     "verified": 96.6,
-     "precision": 0.934362558012731,
-     "false_in_store": 6.6,
-     "validated_novel": 40.2,
-     "cost": 915.6,
-     "held_acc": 0.34026666666666666
+     "verified": 1224.4,
+     "precision": 0.8235332263173486,
+     "false_in_store": 216.0,
+     "true_novel_claims": 481.6,
+     "distinct_true_novel_classes": 11.8,
+     "cost": 4500.0,
+     "held_acc": 0.3406666666666667
     },
     {
-     "verified": 100.6,
-     "precision": 0.9335348862052403,
-     "false_in_store": 7.0,
-     "validated_novel": 42.4,
-     "cost": 959.4,
-     "held_acc": 0.34
+     "verified": 1271.4,
+     "precision": 0.8253615529808718,
+     "false_in_store": 222.0,
+     "true_novel_claims": 502.4,
+     "distinct_true_novel_classes": 11.8,
+     "cost": 4680.0,
+     "held_acc": 0.3408
     },
     {
-     "verified": 107.0,
-     "precision": 0.9266943459058841,
-     "false_in_store": 8.2,
-     "validated_novel": 44.8,
-     "cost": 1005.0,
-     "held_acc": 0.34026666666666666
+     "verified": 1321.6,
+     "precision": 0.8269010702876376,
+     "false_in_store": 228.8,
+     "true_novel_claims": 523.2,
+     "distinct_true_novel_classes": 11.8,
+     "cost": 4860.0,
+     "held_acc": 0.34146666666666664
     },
     {
-     "verified": 108.2,
-     "precision": 0.943250840796017,
-     "false_in_store": 6.4,
-     "validated_novel": 46.2,
-     "cost": 1171.2,
-     "held_acc": 0.34093333333333337
+     "verified": 1369.0,
+     "precision": 0.8271715305628525,
+     "false_in_store": 236.6,
+     "true_novel_claims": 541.8,
+     "distinct_true_novel_classes": 11.8,
+     "cost": 5040.0,
+     "held_acc": 0.3410666666666667
     },
     {
-     "verified": 112.4,
-     "precision": 0.9358600401194017,
-     "false_in_store": 7.6,
-     "validated_novel": 47.0,
-     "cost": 1215.2,
-     "held_acc": 0.33999999999999997
-    },
-    {
-     "verified": 115.8,
-     "precision": 0.9339981328317828,
-     "false_in_store": 8.0,
-     "validated_novel": 49.0,
-     "cost": 1257.6,
-     "held_acc": 0.34013333333333334
-    },
-    {
-     "verified": 120.4,
-     "precision": 0.9311478796982197,
-     "false_in_store": 8.6,
-     "validated_novel": 50.2,
-     "cost": 1300.6,
-     "held_acc": 0.33986666666666665
-    },
-    {
-     "verified": 123.4,
-     "precision": 0.9282785115370766,
-     "false_in_store": 9.2,
-     "validated_novel": 51.2,
-     "cost": 1345.6,
-     "held_acc": 0.3414666666666667
-    },
-    {
-     "verified": 124.4,
-     "precision": 0.9465582198683761,
-     "false_in_store": 6.8,
-     "validated_novel": 53.0,
-     "cost": 1510.4,
-     "held_acc": 0.3404
-    },
-    {
-     "verified": 130.0,
-     "precision": 0.940445521524594,
-     "false_in_store": 7.8,
-     "validated_novel": 55.6,
-     "cost": 1557.4,
-     "held_acc": 0.3405333333333333
-    },
-    {
-     "verified": 135.8,
-     "precision": 0.9376599093884769,
-     "false_in_store": 8.6,
-     "validated_novel": 57.4,
-     "cost": 1601.0,
-     "held_acc": 0.3414666666666667
-    },
-    {
-     "verified": 141.0,
-     "precision": 0.9329522706778587,
-     "false_in_store": 9.6,
-     "validated_novel": 59.6,
-     "cost": 1645.8,
-     "held_acc": 0.34173333333333333
-    },
-    {
-     "verified": 145.6,
-     "precision": 0.9280496563756045,
-     "false_in_store": 10.6,
-     "validated_novel": 60.8,
-     "cost": 1694.6,
-     "held_acc": 0.34226666666666666
-    },
-    {
-     "verified": 149.6,
-     "precision": 0.9307224030048591,
-     "false_in_store": 10.4,
-     "validated_novel": 63.4,
-     "cost": 1860.6,
-     "held_acc": 0.34159999999999996
-    },
-    {
-     "verified": 153.8,
-     "precision": 0.9301094624440047,
-     "false_in_store": 10.8,
-     "validated_novel": 65.4,
-     "cost": 1903.8,
+     "verified": 1417.8,
+     "precision": 0.8270174011442448,
+     "false_in_store": 245.2,
+     "true_novel_claims": 559.8,
+     "distinct_true_novel_classes": 11.8,
+     "cost": 5220.0,
      "held_acc": 0.3412
     },
     {
-     "verified": 159.4,
-     "precision": 0.9232737565181933,
-     "false_in_store": 12.2,
-     "validated_novel": 66.6,
-     "cost": 1949.6,
+     "verified": 1463.8,
+     "precision": 0.8274265025591108,
+     "false_in_store": 252.6,
+     "true_novel_claims": 577.2,
+     "distinct_true_novel_classes": 11.8,
+     "cost": 5400.0,
      "held_acc": 0.3416
-    },
-    {
-     "verified": 165.0,
-     "precision": 0.9174168596579759,
-     "false_in_store": 13.6,
-     "validated_novel": 69.2,
-     "cost": 1994.2,
-     "held_acc": 0.3413333333333333
-    },
-    {
-     "verified": 169.2,
-     "precision": 0.9171126823087992,
-     "false_in_store": 14.0,
-     "validated_novel": 70.6,
-     "cost": 2040.2,
-     "held_acc": 0.34186666666666665
-    },
-    {
-     "verified": 170.0,
-     "precision": 0.9402633225783503,
-     "false_in_store": 10.2,
-     "validated_novel": 72.8,
-     "cost": 2206.6,
-     "held_acc": 0.3422666666666667
     }
    ],
-   "growth_fit": {
+   "distinct_growth_fit": {
     "linear": {
-     "aic": -13.070195706992862,
+     "aic": -38.399794621179765,
      "params": [
-      1.8798665180786576,
-      16.435402303113495
+      0.059132369299221166,
+      10.49011494252874
      ]
     },
     "power": {
-     "aic": 52.893066339094865,
+     "aic": -69.45000175348947,
      "params": [
-      9.979256113309141,
-      0.5706663378159162
+      9.585601975247332,
+      0.06925405114698145
      ]
     },
     "logistic": {
-     "aic": 10.238676284095376,
+     "aic": -100.04245899324829,
      "params": [
-      88.18609520029932,
-      0.0927333842161294,
-      14.649031763377518
+      11.74455678432966,
+      0.38362956330852443,
+      -1.9281622321212863
      ]
     },
-    "best": "linear"
+    "best": "logistic"
    },
-   "novel_per_cost": 0.03299193329103598,
-   "net_per_cost": 0.028369437143116103
+   "true_novel_claims_per_cost": 0.1068888888888889,
+   "net_claims_per_cost": 0.060111111111111115
+  },
+  "gate_verifier": {
+   "final": {
+    "verified": 180.8,
+    "precision": 0.8594125661846037,
+    "false_in_store": 25.4,
+    "true_novel_claims": 74.8,
+    "distinct_true_novel_classes": 11.0,
+    "cost": 1472.4,
+    "held_acc": 0.3445333333333333
+   },
+   "series": [
+    {
+     "verified": 43.4,
+     "precision": 0.8530522998550267,
+     "false_in_store": 6.4,
+     "true_novel_claims": 15.0,
+     "distinct_true_novel_classes": 8.4,
+     "cost": 180.0,
+     "held_acc": 0.3342666666666667
+    },
+    {
+     "verified": 49.4,
+     "precision": 0.8624633584659159,
+     "false_in_store": 6.8,
+     "true_novel_claims": 18.8,
+     "distinct_true_novel_classes": 9.2,
+     "cost": 226.8,
+     "held_acc": 0.3350666666666667
+    },
+    {
+     "verified": 54.6,
+     "precision": 0.8503708440714988,
+     "false_in_store": 8.2,
+     "true_novel_claims": 20.4,
+     "distinct_true_novel_classes": 9.2,
+     "cost": 271.6,
+     "held_acc": 0.33493333333333336
+    },
+    {
+     "verified": 58.8,
+     "precision": 0.8550843584055926,
+     "false_in_store": 8.6,
+     "true_novel_claims": 21.8,
+     "distinct_true_novel_classes": 9.4,
+     "cost": 315.4,
+     "held_acc": 0.3350666666666667
+    },
+    {
+     "verified": 63.6,
+     "precision": 0.8597882213860697,
+     "false_in_store": 9.0,
+     "true_novel_claims": 23.8,
+     "distinct_true_novel_classes": 9.4,
+     "cost": 360.4,
+     "held_acc": 0.3361333333333333
+    },
+    {
+     "verified": 71.0,
+     "precision": 0.8421417797888386,
+     "false_in_store": 11.2,
+     "true_novel_claims": 26.6,
+     "distinct_true_novel_classes": 9.6,
+     "cost": 407.0,
+     "held_acc": 0.3369333333333333
+    },
+    {
+     "verified": 75.4,
+     "precision": 0.8412017545215932,
+     "false_in_store": 12.0,
+     "true_novel_claims": 27.6,
+     "distinct_true_novel_classes": 9.6,
+     "cost": 452.4,
+     "held_acc": 0.33653333333333335
+    },
+    {
+     "verified": 79.4,
+     "precision": 0.8491568111526565,
+     "false_in_store": 12.0,
+     "true_novel_claims": 29.8,
+     "distinct_true_novel_classes": 9.6,
+     "cost": 497.2,
+     "held_acc": 0.3369333333333333
+    },
+    {
+     "verified": 85.2,
+     "precision": 0.8595768955675421,
+     "false_in_store": 12.0,
+     "true_novel_claims": 33.4,
+     "distinct_true_novel_classes": 9.8,
+     "cost": 543.0,
+     "held_acc": 0.3370666666666667
+    },
+    {
+     "verified": 92.4,
+     "precision": 0.8594665614351307,
+     "false_in_store": 13.0,
+     "true_novel_claims": 36.8,
+     "distinct_true_novel_classes": 9.8,
+     "cost": 588.8,
+     "held_acc": 0.33666666666666667
+    },
+    {
+     "verified": 96.4,
+     "precision": 0.8525536467828273,
+     "false_in_store": 14.2,
+     "true_novel_claims": 38.6,
+     "distinct_true_novel_classes": 10.2,
+     "cost": 632.8,
+     "held_acc": 0.33693333333333336
+    },
+    {
+     "verified": 99.2,
+     "precision": 0.8544544295226351,
+     "false_in_store": 14.4,
+     "true_novel_claims": 39.6,
+     "distinct_true_novel_classes": 10.2,
+     "cost": 674.6,
+     "held_acc": 0.3366666666666666
+    },
+    {
+     "verified": 104.2,
+     "precision": 0.8554665063232652,
+     "false_in_store": 15.0,
+     "true_novel_claims": 41.2,
+     "distinct_true_novel_classes": 10.2,
+     "cost": 718.2,
+     "held_acc": 0.33599999999999997
+    },
+    {
+     "verified": 108.2,
+     "precision": 0.8514764983290931,
+     "false_in_store": 16.0,
+     "true_novel_claims": 42.6,
+     "distinct_true_novel_classes": 10.2,
+     "cost": 762.8,
+     "held_acc": 0.33613333333333334
+    },
+    {
+     "verified": 114.0,
+     "precision": 0.855758956839226,
+     "false_in_store": 16.4,
+     "true_novel_claims": 45.6,
+     "distinct_true_novel_classes": 10.2,
+     "cost": 809.6,
+     "held_acc": 0.33640000000000003
+    },
+    {
+     "verified": 119.0,
+     "precision": 0.8572101171611374,
+     "false_in_store": 17.0,
+     "true_novel_claims": 47.6,
+     "distinct_true_novel_classes": 10.2,
+     "cost": 853.2,
+     "held_acc": 0.3372
+    },
+    {
+     "verified": 123.8,
+     "precision": 0.8548421353470375,
+     "false_in_store": 18.0,
+     "true_novel_claims": 49.4,
+     "distinct_true_novel_classes": 10.2,
+     "cost": 896.6,
+     "held_acc": 0.3373333333333334
+    },
+    {
+     "verified": 128.4,
+     "precision": 0.8540689865689866,
+     "false_in_store": 18.8,
+     "true_novel_claims": 51.2,
+     "distinct_true_novel_classes": 10.4,
+     "cost": 940.0,
+     "held_acc": 0.3368
+    },
+    {
+     "verified": 133.2,
+     "precision": 0.8560258024662619,
+     "false_in_store": 19.2,
+     "true_novel_claims": 53.8,
+     "distinct_true_novel_classes": 10.6,
+     "cost": 986.4,
+     "held_acc": 0.3382666666666666
+    },
+    {
+     "verified": 136.6,
+     "precision": 0.858152498842154,
+     "false_in_store": 19.4,
+     "true_novel_claims": 55.2,
+     "distinct_true_novel_classes": 10.8,
+     "cost": 1029.4,
+     "held_acc": 0.3390666666666667
+    },
+    {
+     "verified": 141.0,
+     "precision": 0.8550214242572874,
+     "false_in_store": 20.4,
+     "true_novel_claims": 57.0,
+     "distinct_true_novel_classes": 10.8,
+     "cost": 1072.6,
+     "held_acc": 0.33973333333333333
+    },
+    {
+     "verified": 146.2,
+     "precision": 0.8602904553705784,
+     "false_in_store": 20.4,
+     "true_novel_claims": 59.8,
+     "distinct_true_novel_classes": 10.8,
+     "cost": 1117.6,
+     "held_acc": 0.3405333333333333
+    },
+    {
+     "verified": 152.6,
+     "precision": 0.8584356032574135,
+     "false_in_store": 21.6,
+     "true_novel_claims": 64.0,
+     "distinct_true_novel_classes": 11.0,
+     "cost": 1164.8,
+     "held_acc": 0.3416
+    },
+    {
+     "verified": 156.8,
+     "precision": 0.8571573200298044,
+     "false_in_store": 22.4,
+     "true_novel_claims": 65.0,
+     "distinct_true_novel_classes": 11.0,
+     "cost": 1209.2,
+     "held_acc": 0.34173333333333333
+    },
+    {
+     "verified": 159.8,
+     "precision": 0.8561524215747074,
+     "false_in_store": 23.0,
+     "true_novel_claims": 66.4,
+     "distinct_true_novel_classes": 11.0,
+     "cost": 1251.8,
+     "held_acc": 0.34199999999999997
+    },
+    {
+     "verified": 163.6,
+     "precision": 0.8545076544865349,
+     "false_in_store": 23.8,
+     "true_novel_claims": 68.4,
+     "distinct_true_novel_classes": 11.0,
+     "cost": 1295.2,
+     "held_acc": 0.34240000000000004
+    },
+    {
+     "verified": 167.8,
+     "precision": 0.8532421558230927,
+     "false_in_store": 24.6,
+     "true_novel_claims": 69.2,
+     "distinct_true_novel_classes": 11.0,
+     "cost": 1338.6,
+     "held_acc": 0.3430666666666667
+    },
+    {
+     "verified": 173.2,
+     "precision": 0.8557090831714408,
+     "false_in_store": 25.0,
+     "true_novel_claims": 71.8,
+     "distinct_true_novel_classes": 11.0,
+     "cost": 1385.6,
+     "held_acc": 0.3434666666666667
+    },
+    {
+     "verified": 175.8,
+     "precision": 0.8567514591068569,
+     "false_in_store": 25.2,
+     "true_novel_claims": 73.0,
+     "distinct_true_novel_classes": 11.0,
+     "cost": 1426.6,
+     "held_acc": 0.34386666666666665
+    },
+    {
+     "verified": 180.8,
+     "precision": 0.8594125661846037,
+     "false_in_store": 25.4,
+     "true_novel_claims": 74.8,
+     "distinct_true_novel_classes": 11.0,
+     "cost": 1472.4,
+     "held_acc": 0.3445333333333333
+    }
+   ],
+   "distinct_growth_fit": {
+    "linear": {
+     "aic": -94.22117719688252,
+     "params": [
+      0.07652947705704816,
+      9.040459772575245
+     ]
+    },
+    "power": {
+     "aic": -104.38759460497207,
+     "params": [
+      8.31456129716381,
+      0.08224176264119862
+     ]
+    },
+    "logistic": {
+     "aic": -110.06194073989363,
+     "params": [
+      11.577413755398291,
+      0.06797845540135736,
+      -16.180588083800227
+     ]
+    },
+    "best": "logistic"
+   },
+   "true_novel_claims_per_cost": 0.05080141265960336,
+   "net_claims_per_cost": 0.03355066558000543
+  },
+  "gate_verifier_audit": {
+   "final": {
+    "verified": 162.6,
+    "precision": 0.9532578655376984,
+    "false_in_store": 7.6,
+    "true_novel_claims": 74.6,
+    "distinct_true_novel_classes": 10.6,
+    "cost": 2192.4,
+    "held_acc": 0.3424
+   },
+   "series": [
+    {
+     "verified": 43.4,
+     "precision": 0.8530522998550267,
+     "false_in_store": 6.4,
+     "true_novel_claims": 15.0,
+     "distinct_true_novel_classes": 8.4,
+     "cost": 180.0,
+     "held_acc": 0.3342666666666667
+    },
+    {
+     "verified": 49.4,
+     "precision": 0.8624633584659159,
+     "false_in_store": 6.8,
+     "true_novel_claims": 18.8,
+     "distinct_true_novel_classes": 9.2,
+     "cost": 226.8,
+     "held_acc": 0.3350666666666667
+    },
+    {
+     "verified": 54.6,
+     "precision": 0.8503708440714988,
+     "false_in_store": 8.2,
+     "true_novel_claims": 20.4,
+     "distinct_true_novel_classes": 9.2,
+     "cost": 271.6,
+     "held_acc": 0.33493333333333336
+    },
+    {
+     "verified": 58.8,
+     "precision": 0.8550843584055926,
+     "false_in_store": 8.6,
+     "true_novel_claims": 21.8,
+     "distinct_true_novel_classes": 9.4,
+     "cost": 315.4,
+     "held_acc": 0.3350666666666667
+    },
+    {
+     "verified": 58.6,
+     "precision": 0.9332418601904614,
+     "false_in_store": 4.0,
+     "true_novel_claims": 23.8,
+     "distinct_true_novel_classes": 9.4,
+     "cost": 480.4,
+     "held_acc": 0.33653333333333335
+    },
+    {
+     "verified": 66.0,
+     "precision": 0.9060736831599172,
+     "false_in_store": 6.2,
+     "true_novel_claims": 26.6,
+     "distinct_true_novel_classes": 9.6,
+     "cost": 527.0,
+     "held_acc": 0.3370666666666667
+    },
+    {
+     "verified": 70.4,
+     "precision": 0.9009535871764974,
+     "false_in_store": 7.0,
+     "true_novel_claims": 27.6,
+     "distinct_true_novel_classes": 9.6,
+     "cost": 572.4,
+     "held_acc": 0.3364
+    },
+    {
+     "verified": 74.6,
+     "precision": 0.9064580232739438,
+     "false_in_store": 7.0,
+     "true_novel_claims": 30.0,
+     "distinct_true_novel_classes": 9.6,
+     "cost": 617.2,
+     "held_acc": 0.3372
+    },
+    {
+     "verified": 80.4,
+     "precision": 0.9134147361697623,
+     "false_in_store": 7.0,
+     "true_novel_claims": 33.6,
+     "distinct_true_novel_classes": 9.8,
+     "cost": 663.0,
+     "held_acc": 0.3373333333333334
+    },
+    {
+     "verified": 82.6,
+     "precision": 0.9614757608082473,
+     "false_in_store": 3.2,
+     "true_novel_claims": 36.8,
+     "distinct_true_novel_classes": 9.8,
+     "cost": 828.8,
+     "held_acc": 0.3381333333333333
+    },
+    {
+     "verified": 86.6,
+     "precision": 0.9489671264551456,
+     "false_in_store": 4.4,
+     "true_novel_claims": 38.6,
+     "distinct_true_novel_classes": 10.2,
+     "cost": 872.8,
+     "held_acc": 0.33786666666666665
+    },
+    {
+     "verified": 89.4,
+     "precision": 0.9479958989143716,
+     "false_in_store": 4.6,
+     "true_novel_claims": 39.6,
+     "distinct_true_novel_classes": 10.2,
+     "cost": 914.6,
+     "held_acc": 0.33786666666666665
+    },
+    {
+     "verified": 94.2,
+     "precision": 0.9442190252045155,
+     "false_in_store": 5.2,
+     "true_novel_claims": 41.2,
+     "distinct_true_novel_classes": 10.2,
+     "cost": 958.2,
+     "held_acc": 0.33786666666666665
+    },
+    {
+     "verified": 98.2,
+     "precision": 0.936307970073574,
+     "false_in_store": 6.2,
+     "true_novel_claims": 42.6,
+     "distinct_true_novel_classes": 10.2,
+     "cost": 1002.8,
+     "held_acc": 0.3376
+    },
+    {
+     "verified": 101.0,
+     "precision": 0.9611753061184792,
+     "false_in_store": 4.0,
+     "true_novel_claims": 45.4,
+     "distinct_true_novel_classes": 10.2,
+     "cost": 1169.6,
+     "held_acc": 0.3376
+    },
+    {
+     "verified": 106.0,
+     "precision": 0.9575615956922731,
+     "false_in_store": 4.6,
+     "true_novel_claims": 47.4,
+     "distinct_true_novel_classes": 10.2,
+     "cost": 1213.2,
+     "held_acc": 0.3383999999999999
+    },
+    {
+     "verified": 110.8,
+     "precision": 0.9509237306366494,
+     "false_in_store": 5.6,
+     "true_novel_claims": 49.2,
+     "distinct_true_novel_classes": 10.2,
+     "cost": 1256.6,
+     "held_acc": 0.33826666666666666
+    },
+    {
+     "verified": 115.6,
+     "precision": 0.9463866989650725,
+     "false_in_store": 6.4,
+     "true_novel_claims": 51.2,
+     "distinct_true_novel_classes": 10.4,
+     "cost": 1300.0,
+     "held_acc": 0.3381333333333333
+    },
+    {
+     "verified": 120.4,
+     "precision": 0.9449449957251896,
+     "false_in_store": 6.8,
+     "true_novel_claims": 53.8,
+     "distinct_true_novel_classes": 10.6,
+     "cost": 1346.4,
+     "held_acc": 0.33919999999999995
+    },
+    {
+     "verified": 123.2,
+     "precision": 0.9540581128260625,
+     "false_in_store": 5.8,
+     "true_novel_claims": 55.4,
+     "distinct_true_novel_classes": 10.6,
+     "cost": 1509.4,
+     "held_acc": 0.33973333333333333
+    },
+    {
+     "verified": 127.6,
+     "precision": 0.9473704913264784,
+     "false_in_store": 6.8,
+     "true_novel_claims": 57.2,
+     "distinct_true_novel_classes": 10.6,
+     "cost": 1552.6,
+     "held_acc": 0.33973333333333333
+    },
+    {
+     "verified": 132.8,
+     "precision": 0.9494789673736154,
+     "false_in_store": 6.8,
+     "true_novel_claims": 60.0,
+     "distinct_true_novel_classes": 10.6,
+     "cost": 1597.6,
+     "held_acc": 0.3404
+    },
+    {
+     "verified": 138.8,
+     "precision": 0.9432926579772314,
+     "false_in_store": 8.0,
+     "true_novel_claims": 63.8,
+     "distinct_true_novel_classes": 10.6,
+     "cost": 1644.8,
+     "held_acc": 0.3406666666666666
+    },
+    {
+     "verified": 143.0,
+     "precision": 0.9393902902674137,
+     "false_in_store": 8.8,
+     "true_novel_claims": 64.8,
+     "distinct_true_novel_classes": 10.6,
+     "cost": 1689.2,
+     "held_acc": 0.34026666666666666
+    },
+    {
+     "verified": 143.8,
+     "precision": 0.9475833130965015,
+     "false_in_store": 7.6,
+     "true_novel_claims": 66.0,
+     "distinct_true_novel_classes": 10.6,
+     "cost": 1851.8,
+     "held_acc": 0.34186666666666665
+    },
+    {
+     "verified": 147.8,
+     "precision": 0.9435581978519902,
+     "false_in_store": 8.4,
+     "true_novel_claims": 68.0,
+     "distinct_true_novel_classes": 10.6,
+     "cost": 1895.2,
+     "held_acc": 0.34240000000000004
+    },
+    {
+     "verified": 152.0,
+     "precision": 0.9395560325997525,
+     "false_in_store": 9.2,
+     "true_novel_claims": 68.8,
+     "distinct_true_novel_classes": 10.6,
+     "cost": 1938.6,
+     "held_acc": 0.34319999999999995
+    },
+    {
+     "verified": 157.2,
+     "precision": 0.9390972791620061,
+     "false_in_store": 9.6,
+     "true_novel_claims": 71.4,
+     "distinct_true_novel_classes": 10.6,
+     "cost": 1985.6,
+     "held_acc": 0.34293333333333337
+    },
+    {
+     "verified": 159.8,
+     "precision": 0.938823043616369,
+     "false_in_store": 9.8,
+     "true_novel_claims": 72.6,
+     "distinct_true_novel_classes": 10.6,
+     "cost": 2026.6,
+     "held_acc": 0.3433333333333333
+    },
+    {
+     "verified": 162.6,
+     "precision": 0.9532578655376984,
+     "false_in_store": 7.6,
+     "true_novel_claims": 74.6,
+     "distinct_true_novel_classes": 10.6,
+     "cost": 2192.4,
+     "held_acc": 0.3424
+    }
+   ],
+   "distinct_growth_fit": {
+    "linear": {
+     "aic": -83.00922484532964,
+     "params": [
+      0.05939933243046088,
+      9.179310347327856
+     ]
+    },
+    "power": {
+     "aic": -125.67401872816058,
+     "params": [
+      8.518206006525443,
+      0.06781285254718789
+     ]
+    },
+    "logistic": {
+     "aic": -120.83339053826322,
+     "params": [
+      10.727336063290487,
+      0.1193962876509434,
+      -11.403724184831187
+     ]
+    },
+    "best": "power"
+   },
+   "true_novel_claims_per_cost": 0.034026637474913336,
+   "net_claims_per_cost": 0.03056011676701332
   }
  },
- "E6": [
-  {
-   "vi": 0.6353849155132838,
-   "groups": 13.0,
-   "held_acc": 0.24786666666666662,
-   "round": 0
-  },
-  {
-   "vi": 0.5776226504666214,
-   "groups": 14.0,
-   "held_acc": 0.2692,
-   "round": 1
-  },
-  {
-   "vi": 0.5198603854199589,
-   "groups": 15.0,
-   "held_acc": 0.3004,
-   "round": 2
-  },
-  {
-   "vi": 0.4620981203732965,
-   "groups": 16.0,
-   "held_acc": 0.3204,
-   "round": 3
-  },
-  {
-   "vi": 0.4043358553266344,
-   "groups": 17.0,
-   "held_acc": 0.32880000000000004,
-   "round": 4
-  },
-  {
-   "vi": 0.34657359027997287,
-   "groups": 18.0,
-   "held_acc": 0.3509333333333333,
-   "round": 5
-  },
-  {
-   "vi": 0.28881132523331116,
-   "groups": 19.0,
-   "held_acc": 0.3592,
-   "round": 6
-  },
-  {
-   "vi": 0.23104906018664906,
-   "groups": 20.0,
-   "held_acc": 0.368,
-   "round": 7
-  },
-  {
-   "vi": 0.1848392481493198,
-   "groups": 20.8,
-   "held_acc": 0.37439999999999996,
-   "round": 8
-  },
-  {
-   "vi": 0.1270769831026577,
-   "groups": 21.8,
-   "held_acc": 0.3872,
-   "round": 9
-  },
-  {
-   "vi": 0.10397207708399314,
-   "groups": 22.2,
-   "held_acc": 0.3905333333333333,
-   "round": 10
-  },
-  {
-   "vi": 0.08086717106532752,
-   "groups": 22.6,
-   "held_acc": 0.396,
-   "round": 11
-  },
-  {
-   "vi": 0.08086717106532752,
-   "groups": 22.6,
-   "held_acc": 0.396,
-   "round": 12
-  },
-  {
-   "vi": 0.08086717106532752,
-   "groups": 22.6,
-   "held_acc": 0.396,
-   "round": 13
-  },
-  {
-   "vi": 0.08086717106532752,
-   "groups": 22.6,
-   "held_acc": 0.396,
-   "round": 14
-  },
-  {
-   "vi": 0.08086717106532752,
-   "groups": 22.6,
-   "held_acc": 0.396,
-   "round": 15
-  },
-  {
-   "vi": 0.06931471805599525,
-   "groups": 22.8,
-   "held_acc": 0.396,
-   "round": 16
-  },
-  {
-   "vi": 0.05776226504666297,
-   "groups": 23.0,
-   "held_acc": 0.3977333333333333,
-   "round": 17
-  },
-  {
-   "vi": 0.05776226504666297,
-   "groups": 23.0,
-   "held_acc": 0.3977333333333333,
-   "round": 18
-  },
-  {
-   "vi": 0.05776226504666297,
-   "groups": 23.0,
-   "held_acc": 0.3977333333333333,
-   "round": 19
-  },
-  {
-   "vi": 0.05776226504666297,
-   "groups": 23.0,
-   "held_acc": 0.3977333333333333,
-   "round": 20
-  },
-  {
-   "vi": 0.05776226504666297,
-   "groups": 23.0,
-   "held_acc": 0.3977333333333333,
-   "round": 21
-  },
-  {
-   "vi": 0.05776226504666297,
-   "groups": 23.0,
-   "held_acc": 0.3977333333333333,
-   "round": 22
-  },
-  {
-   "vi": 0.05776226504666297,
-   "groups": 23.0,
-   "held_acc": 0.3977333333333333,
-   "round": 23
-  },
-  {
-   "vi": 0.0462098120373307,
-   "groups": 23.2,
-   "held_acc": 0.39893333333333336,
-   "round": 24
-  }
- ],
+ "E6": {
+  "mdl": [
+   {
+    "round": 0,
+    "vi": 0.6353849155132838,
+    "groups": 13.0,
+    "held_acc": 0.24786666666666662
+   },
+   {
+    "round": 1,
+    "vi": 0.5776226504666214,
+    "groups": 14.0,
+    "held_acc": 0.2692
+   },
+   {
+    "round": 2,
+    "vi": 0.5198603854199589,
+    "groups": 15.0,
+    "held_acc": 0.3004
+   },
+   {
+    "round": 3,
+    "vi": 0.4620981203732965,
+    "groups": 16.0,
+    "held_acc": 0.3204
+   },
+   {
+    "round": 4,
+    "vi": 0.4043358553266344,
+    "groups": 17.0,
+    "held_acc": 0.32880000000000004
+   },
+   {
+    "round": 5,
+    "vi": 0.34657359027997287,
+    "groups": 18.0,
+    "held_acc": 0.3509333333333333
+   },
+   {
+    "round": 6,
+    "vi": 0.28881132523331116,
+    "groups": 19.0,
+    "held_acc": 0.3592
+   },
+   {
+    "round": 7,
+    "vi": 0.23104906018664906,
+    "groups": 20.0,
+    "held_acc": 0.368
+   },
+   {
+    "round": 8,
+    "vi": 0.1848392481493198,
+    "groups": 20.8,
+    "held_acc": 0.37439999999999996
+   },
+   {
+    "round": 9,
+    "vi": 0.1270769831026577,
+    "groups": 21.8,
+    "held_acc": 0.3872
+   },
+   {
+    "round": 10,
+    "vi": 0.10397207708399314,
+    "groups": 22.2,
+    "held_acc": 0.3905333333333333
+   },
+   {
+    "round": 11,
+    "vi": 0.08086717106532752,
+    "groups": 22.6,
+    "held_acc": 0.396
+   },
+   {
+    "round": 12,
+    "vi": 0.08086717106532752,
+    "groups": 22.6,
+    "held_acc": 0.396
+   },
+   {
+    "round": 13,
+    "vi": 0.08086717106532752,
+    "groups": 22.6,
+    "held_acc": 0.396
+   },
+   {
+    "round": 14,
+    "vi": 0.08086717106532752,
+    "groups": 22.6,
+    "held_acc": 0.396
+   },
+   {
+    "round": 15,
+    "vi": 0.08086717106532752,
+    "groups": 22.6,
+    "held_acc": 0.396
+   },
+   {
+    "round": 16,
+    "vi": 0.06931471805599525,
+    "groups": 22.8,
+    "held_acc": 0.396
+   },
+   {
+    "round": 17,
+    "vi": 0.05776226504666297,
+    "groups": 23.0,
+    "held_acc": 0.3977333333333333
+   },
+   {
+    "round": 18,
+    "vi": 0.05776226504666297,
+    "groups": 23.0,
+    "held_acc": 0.3977333333333333
+   },
+   {
+    "round": 19,
+    "vi": 0.05776226504666297,
+    "groups": 23.0,
+    "held_acc": 0.3977333333333333
+   },
+   {
+    "round": 20,
+    "vi": 0.05776226504666297,
+    "groups": 23.0,
+    "held_acc": 0.3977333333333333
+   },
+   {
+    "round": 21,
+    "vi": 0.05776226504666297,
+    "groups": 23.0,
+    "held_acc": 0.3977333333333333
+   },
+   {
+    "round": 22,
+    "vi": 0.05776226504666297,
+    "groups": 23.0,
+    "held_acc": 0.3977333333333333
+   },
+   {
+    "round": 23,
+    "vi": 0.05776226504666297,
+    "groups": 23.0,
+    "held_acc": 0.3977333333333333
+   },
+   {
+    "round": 24,
+    "vi": 0.0462098120373307,
+    "groups": 23.2,
+    "held_acc": 0.39893333333333336
+   }
+  ],
+  "no_split": [
+   {
+    "round": 0,
+    "vi": 0.6931471805599454,
+    "groups": 12.0,
+    "held_acc": 0.21173333333333333
+   },
+   {
+    "round": 1,
+    "vi": 0.6931471805599454,
+    "groups": 12.0,
+    "held_acc": 0.21173333333333333
+   },
+   {
+    "round": 2,
+    "vi": 0.6931471805599454,
+    "groups": 12.0,
+    "held_acc": 0.21173333333333333
+   },
+   {
+    "round": 3,
+    "vi": 0.6931471805599454,
+    "groups": 12.0,
+    "held_acc": 0.21173333333333333
+   },
+   {
+    "round": 4,
+    "vi": 0.6931471805599454,
+    "groups": 12.0,
+    "held_acc": 0.21173333333333333
+   },
+   {
+    "round": 5,
+    "vi": 0.6931471805599454,
+    "groups": 12.0,
+    "held_acc": 0.21173333333333333
+   },
+   {
+    "round": 6,
+    "vi": 0.6931471805599454,
+    "groups": 12.0,
+    "held_acc": 0.21173333333333333
+   },
+   {
+    "round": 7,
+    "vi": 0.6931471805599454,
+    "groups": 12.0,
+    "held_acc": 0.21173333333333333
+   },
+   {
+    "round": 8,
+    "vi": 0.6931471805599454,
+    "groups": 12.0,
+    "held_acc": 0.21173333333333333
+   },
+   {
+    "round": 9,
+    "vi": 0.6931471805599454,
+    "groups": 12.0,
+    "held_acc": 0.21173333333333333
+   },
+   {
+    "round": 10,
+    "vi": 0.6931471805599454,
+    "groups": 12.0,
+    "held_acc": 0.21173333333333333
+   },
+   {
+    "round": 11,
+    "vi": 0.6931471805599454,
+    "groups": 12.0,
+    "held_acc": 0.21173333333333333
+   },
+   {
+    "round": 12,
+    "vi": 0.6931471805599454,
+    "groups": 12.0,
+    "held_acc": 0.21173333333333333
+   },
+   {
+    "round": 13,
+    "vi": 0.6931471805599454,
+    "groups": 12.0,
+    "held_acc": 0.21173333333333333
+   },
+   {
+    "round": 14,
+    "vi": 0.6931471805599454,
+    "groups": 12.0,
+    "held_acc": 0.21173333333333333
+   },
+   {
+    "round": 15,
+    "vi": 0.6931471805599454,
+    "groups": 12.0,
+    "held_acc": 0.21173333333333333
+   },
+   {
+    "round": 16,
+    "vi": 0.6931471805599454,
+    "groups": 12.0,
+    "held_acc": 0.21173333333333333
+   },
+   {
+    "round": 17,
+    "vi": 0.6931471805599454,
+    "groups": 12.0,
+    "held_acc": 0.21173333333333333
+   },
+   {
+    "round": 18,
+    "vi": 0.6931471805599454,
+    "groups": 12.0,
+    "held_acc": 0.21173333333333333
+   },
+   {
+    "round": 19,
+    "vi": 0.6931471805599454,
+    "groups": 12.0,
+    "held_acc": 0.21173333333333333
+   },
+   {
+    "round": 20,
+    "vi": 0.6931471805599454,
+    "groups": 12.0,
+    "held_acc": 0.21173333333333333
+   },
+   {
+    "round": 21,
+    "vi": 0.6931471805599454,
+    "groups": 12.0,
+    "held_acc": 0.21173333333333333
+   },
+   {
+    "round": 22,
+    "vi": 0.6931471805599454,
+    "groups": 12.0,
+    "held_acc": 0.21173333333333333
+   },
+   {
+    "round": 23,
+    "vi": 0.6931471805599454,
+    "groups": 12.0,
+    "held_acc": 0.21173333333333333
+   },
+   {
+    "round": 24,
+    "vi": 0.6931471805599454,
+    "groups": 12.0,
+    "held_acc": 0.21173333333333333
+   }
+  ],
+  "matched_random": [
+   {
+    "round": 0,
+    "vi": 0.6353849155132837,
+    "groups": 13.0,
+    "held_acc": 0.23213333333333336
+   },
+   {
+    "round": 1,
+    "vi": 0.5776226504666214,
+    "groups": 14.0,
+    "held_acc": 0.2573333333333333
+   },
+   {
+    "round": 2,
+    "vi": 0.5198603854199588,
+    "groups": 15.0,
+    "held_acc": 0.27293333333333336
+   },
+   {
+    "round": 3,
+    "vi": 0.46209812037329634,
+    "groups": 16.0,
+    "held_acc": 0.28586666666666666
+   },
+   {
+    "round": 4,
+    "vi": 0.4043358553266344,
+    "groups": 17.0,
+    "held_acc": 0.29946666666666666
+   },
+   {
+    "round": 5,
+    "vi": 0.34657359027997287,
+    "groups": 18.0,
+    "held_acc": 0.3068000000000001
+   },
+   {
+    "round": 6,
+    "vi": 0.28881132523331116,
+    "groups": 19.0,
+    "held_acc": 0.33546666666666664
+   },
+   {
+    "round": 7,
+    "vi": 0.23104906018664906,
+    "groups": 20.0,
+    "held_acc": 0.3486666666666667
+   },
+   {
+    "round": 8,
+    "vi": 0.18483924814931924,
+    "groups": 20.8,
+    "held_acc": 0.3618666666666666
+   },
+   {
+    "round": 9,
+    "vi": 0.12707698310265786,
+    "groups": 21.8,
+    "held_acc": 0.37733333333333335
+   },
+   {
+    "round": 10,
+    "vi": 0.10397207708399332,
+    "groups": 22.2,
+    "held_acc": 0.38
+   },
+   {
+    "round": 11,
+    "vi": 0.0808671710653277,
+    "groups": 22.6,
+    "held_acc": 0.386
+   },
+   {
+    "round": 12,
+    "vi": 0.0808671710653277,
+    "groups": 22.6,
+    "held_acc": 0.386
+   },
+   {
+    "round": 13,
+    "vi": 0.0808671710653277,
+    "groups": 22.6,
+    "held_acc": 0.386
+   },
+   {
+    "round": 14,
+    "vi": 0.0808671710653277,
+    "groups": 22.6,
+    "held_acc": 0.386
+   },
+   {
+    "round": 15,
+    "vi": 0.0808671710653277,
+    "groups": 22.6,
+    "held_acc": 0.386
+   },
+   {
+    "round": 16,
+    "vi": 0.06931471805599543,
+    "groups": 22.8,
+    "held_acc": 0.38826666666666665
+   },
+   {
+    "round": 17,
+    "vi": 0.05776226504666315,
+    "groups": 23.0,
+    "held_acc": 0.39239999999999997
+   },
+   {
+    "round": 18,
+    "vi": 0.05776226504666315,
+    "groups": 23.0,
+    "held_acc": 0.39239999999999997
+   },
+   {
+    "round": 19,
+    "vi": 0.05776226504666315,
+    "groups": 23.0,
+    "held_acc": 0.39239999999999997
+   },
+   {
+    "round": 20,
+    "vi": 0.05776226504666315,
+    "groups": 23.0,
+    "held_acc": 0.39239999999999997
+   },
+   {
+    "round": 21,
+    "vi": 0.05776226504666315,
+    "groups": 23.0,
+    "held_acc": 0.39239999999999997
+   },
+   {
+    "round": 22,
+    "vi": 0.05776226504666315,
+    "groups": 23.0,
+    "held_acc": 0.39239999999999997
+   },
+   {
+    "round": 23,
+    "vi": 0.05776226504666315,
+    "groups": 23.0,
+    "held_acc": 0.39239999999999997
+   },
+   {
+    "round": 24,
+    "vi": 0.0462098120373307,
+    "groups": 23.2,
+    "held_acc": 0.39253333333333335
+   }
+  ],
+  "always_random": [
+   {
+    "round": 0,
+    "vi": 0.635384915513284,
+    "groups": 13.0,
+    "held_acc": 0.23213333333333336
+   },
+   {
+    "round": 1,
+    "vi": 0.5776226504666218,
+    "groups": 14.0,
+    "held_acc": 0.2516
+   },
+   {
+    "round": 2,
+    "vi": 0.5198603854199592,
+    "groups": 15.0,
+    "held_acc": 0.2713333333333333
+   },
+   {
+    "round": 3,
+    "vi": 0.46209812037329634,
+    "groups": 16.0,
+    "held_acc": 0.2917333333333333
+   },
+   {
+    "round": 4,
+    "vi": 0.4043358553266344,
+    "groups": 17.0,
+    "held_acc": 0.3089333333333334
+   },
+   {
+    "round": 5,
+    "vi": 0.34657359027997287,
+    "groups": 18.0,
+    "held_acc": 0.33053333333333335
+   },
+   {
+    "round": 6,
+    "vi": 0.2888113252333113,
+    "groups": 19.0,
+    "held_acc": 0.3401333333333333
+   },
+   {
+    "round": 7,
+    "vi": 0.23104906018664906,
+    "groups": 20.0,
+    "held_acc": 0.3602666666666666
+   },
+   {
+    "round": 8,
+    "vi": 0.1732867951399868,
+    "groups": 21.0,
+    "held_acc": 0.36546666666666666
+   },
+   {
+    "round": 9,
+    "vi": 0.11552453009332542,
+    "groups": 22.0,
+    "held_acc": 0.37693333333333334
+   },
+   {
+    "round": 10,
+    "vi": 0.05776226504666404,
+    "groups": 23.0,
+    "held_acc": 0.3892
+   },
+   {
+    "round": 11,
+    "vi": 0.0,
+    "groups": 24.0,
+    "held_acc": 0.40120000000000006
+   },
+   {
+    "round": 12,
+    "vi": 0.0,
+    "groups": 24.0,
+    "held_acc": 0.40120000000000006
+   },
+   {
+    "round": 13,
+    "vi": 0.0,
+    "groups": 24.0,
+    "held_acc": 0.40120000000000006
+   },
+   {
+    "round": 14,
+    "vi": 0.0,
+    "groups": 24.0,
+    "held_acc": 0.40120000000000006
+   },
+   {
+    "round": 15,
+    "vi": 0.0,
+    "groups": 24.0,
+    "held_acc": 0.40120000000000006
+   },
+   {
+    "round": 16,
+    "vi": 0.0,
+    "groups": 24.0,
+    "held_acc": 0.40120000000000006
+   },
+   {
+    "round": 17,
+    "vi": 0.0,
+    "groups": 24.0,
+    "held_acc": 0.40120000000000006
+   },
+   {
+    "round": 18,
+    "vi": 0.0,
+    "groups": 24.0,
+    "held_acc": 0.40120000000000006
+   },
+   {
+    "round": 19,
+    "vi": 0.0,
+    "groups": 24.0,
+    "held_acc": 0.40120000000000006
+   },
+   {
+    "round": 20,
+    "vi": 0.0,
+    "groups": 24.0,
+    "held_acc": 0.40120000000000006
+   },
+   {
+    "round": 21,
+    "vi": 0.0,
+    "groups": 24.0,
+    "held_acc": 0.40120000000000006
+   },
+   {
+    "round": 22,
+    "vi": 0.0,
+    "groups": 24.0,
+    "held_acc": 0.40120000000000006
+   },
+   {
+    "round": 23,
+    "vi": 0.0,
+    "groups": 24.0,
+    "held_acc": 0.40120000000000006
+   },
+   {
+    "round": 24,
+    "vi": 0.0,
+    "groups": 24.0,
+    "held_acc": 0.40120000000000006
+   }
+  ]
+ },
  "config": {
-  "seeds": 5,
+  "schema_version": 2,
+  "seeds": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
   "world": {
    "k": 24,
    "m": 16,
    "signal": 2.5,
    "known_frac": 0.5
   },
-  "numpy": "2.5.3"
+  "versions": {
+   "numpy": "2.5.5",
+   "scipy": "1.18.1",
+   "epistemic-space": "0.1.0",
+   "epistemic-gate": "0.1.0",
+   "mapie": "1.6.0",
+   "duens": "0.1.0",
+   "kledger": "0.1.0"
+  }
  }
 }

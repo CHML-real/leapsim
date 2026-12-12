@@ -61,13 +61,24 @@ class Generator:
     def learn(self, b: Batch, y_label: np.ndarray, lr: float = 0.3) -> np.ndarray:
         """Softmax-regression step on (prompt, label). Returns the update so a
         ledger can roll it back. Wrong labels corrupt the model."""
+        return self.learn_contributions(b, y_label, lr).sum(axis=0)
+
+    def learn_contributions(self, b: Batch, y_label: np.ndarray, lr: float = 0.3) -> np.ndarray:
+        """Apply one batch update and return each observation's actual contribution."""
         x = self.features(b)
         p = softmax(self.world.signal * x @ self.W_hat.T)
-        onehot = np.eye(self.world.k)[y_label]
-        dW = lr * (onehot - p).T @ x / max(len(y_label), 1)
-        self.W_hat += dW
+        residual = np.eye(self.world.k)[y_label] - p
+        updates = lr * residual[:, :, None] * x[:, None, :] / max(len(y_label), 1)
+        self.W_hat += updates.sum(axis=0)
         self.known[np.unique(y_label)] = True
-        return dW
+        return updates
+
+    def undo_learning(self, updates, active_answers) -> None:
+        """Remove recorded contributions and rebuild familiarity from active claims."""
+        for update in updates:
+            self.W_hat -= update
+        self.known[:] = self.world.known
+        self.known[list(active_answers)] = True
 
 
 def score(world: World, b: Batch, y_hat: np.ndarray, p_gen: np.ndarray,

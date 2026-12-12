@@ -11,20 +11,41 @@ validation on real models is experiment E7 (planned).
 
 | ID | Question | Main output |
 | --- | --- | --- |
-| E1 | Do intuition and hallucination come from the same leap? | truth–novelty correlation, AUROC of confidence vs grounding |
-| E2 | How does error split into world / prompt / model / ontology? | error decomposition by prompt masking |
-| E3 | Where are the validity and efficiency boundaries? | gated risk, validated novelty per total cost over leap size |
-| E4 | Is agreement among correlated models evidence of truth? | majority vs crossed-ontology ensembles, minority-only truth |
-| E5 | Does self-regulation prevent contamination; does knowledge "explode"? | store precision, net value per cost, growth-model fit |
-| E6 | Can an MDL gate move a coarse ontology toward the world's partition? | VI trajectory, held-out accuracy |
+| E1 | When does a generative leap lose task value? | Paired crossings of an expected-utility boundary under prompt masking and model error |
+| E2 | How does error split into world / prompt / model / ontology? | World baseline and order-averaged contributions of three interventions |
+| E3 | Where are the validity and efficiency boundaries? | Coverage, conditional and pooled risk, and cost efficiency across temperature and risk targets |
+| E4 | Is agreement among correlated models evidence of truth? | Unanimity, strict-majority accuracy and coverage, plurality with neutral ties, and minority coverage |
+| E5 | Does self-regulation prevent contamination and grow knowledge? | Store precision, distinct correct novel classes, claim counts, and net claims per cost |
+| E6 | Does the MDL gate improve ontology refinement? | VI and held-out accuracy vs no refinement, random budget-matched refinement, and unconditional refinement |
+
+E1 defines usefulness as positive expected task utility relative to abstention.
+A correct known answer earns 1, a correct novel answer earns 2, and a false answer costs 1 by default.
+The simulator uses the full-context answer law to score candidates after generation. Prompt masking
+and model error are crossed on matched queries and sampling uniforms.
+
+E3 calibrates one candidate per prompt using noisy evaluator labels and the simulator's known error
+rates. It applies the same selection rule in calibration and evaluation. Risk is conditional on
+admission. Efficiency includes calibration and test generation and verification. The sampled
+efficiency peak is reported with a paired-interval check across seeds.
+
+E5 counts active correct novel claims and distinct correct novel classes separately. Retraction
+subtracts the claim's historical contribution and rebuilds familiarity from active claims. Later
+training rounds are not replayed. The rolling gate uses independent exploration draws for
+calibration and is assessed empirically under drift. E6 uses four policies on matched data.
+The same-budget control tests whether MDL improves the choice of which groups to split.
 
 ## Install and run
 
-```bash
-pip install -e ".[dev]"     # needs epistemic-space; mapie for the risk-control gate
-pytest -q
-python run_all.py results   # about 15 s on 2 CPU cores -> results/results.json
-```
+    python -m pip install -r requirements-dev.txt
+    python -m pytest -q
+    python run_all.py results
+
+Run these commands from the repository root. The requirements file installs the four sibling
+packages at pinned GitHub commits, including dependencies unavailable in the package index.
+
+The runner writes standard JSON with schema version 2. Undefined statistics and unavailable thresholds
+are represented by null. Default runs use five seeds and E3 risk targets 0.4, 0.5 and 0.6.
+Use the --seeds 30 option for a larger run.
 
 ## Layout
 
