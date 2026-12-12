@@ -9,6 +9,7 @@ from importlib.metadata import version
 from pathlib import Path
 
 from leapsim import experiments as ex
+from leapsim.claims import evaluate_claims
 
 
 def json_value(value):
@@ -38,6 +39,7 @@ def main():
         ("E4", ex.e4_dual_ensemble),
         ("E5", ex.e5_growth),
         ("E6", ex.e6_ontology),
+        ("E6b", ex.e6b_twins),
     ]
     results, start = {}, time.monotonic()
     for name, run in experiments:
@@ -45,6 +47,7 @@ def main():
         print(f"{name} done {time.monotonic() - start:.1f}s", flush=True)
 
     packages = ("numpy", "scipy", "epistemic-space", "epistemic-gate", "mapie", "duens", "kledger")
+    results["claims"] = evaluate_claims(json_value(results))
     results["config"] = {
         "schema_version": 2,
         "seeds": list(seeds),

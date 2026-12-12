@@ -3349,6 +3349,919 @@
    }
   ]
  },
+ "E6b": {
+  "n_twins": 6,
+  "calibrated": true,
+  "mdl_bidirectional": [
+   {
+    "round": 0,
+    "vi": 0.9588535997745911,
+    "groups": 13.0,
+    "held_acc": 0.23866666666666667,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 10.8
+   },
+   {
+    "round": 1,
+    "vi": 0.901091334727929,
+    "groups": 14.0,
+    "held_acc": 0.2705333333333333,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 9.8
+   },
+   {
+    "round": 2,
+    "vi": 0.8433290696812668,
+    "groups": 15.0,
+    "held_acc": 0.29319999999999996,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 8.8
+   },
+   {
+    "round": 3,
+    "vi": 0.7855668046346047,
+    "groups": 16.0,
+    "held_acc": 0.30333333333333334,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 7.8
+   },
+   {
+    "round": 4,
+    "vi": 0.7278045395879426,
+    "groups": 17.0,
+    "held_acc": 0.3174666666666667,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 6.8
+   },
+   {
+    "round": 5,
+    "vi": 0.6700422745412805,
+    "groups": 18.0,
+    "held_acc": 0.32933333333333337,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 5.8
+   },
+   {
+    "round": 6,
+    "vi": 0.6238324625039506,
+    "groups": 18.6,
+    "held_acc": 0.33586666666666665,
+    "twins_merged": 0.4,
+    "false_merged_pairs": 5.6
+   },
+   {
+    "round": 7,
+    "vi": 0.5660701974572886,
+    "groups": 19.6,
+    "held_acc": 0.34240000000000004,
+    "twins_merged": 0.4,
+    "false_merged_pairs": 4.6
+   },
+   {
+    "round": 8,
+    "vi": 0.5083079324106266,
+    "groups": 20.2,
+    "held_acc": 0.348,
+    "twins_merged": 0.6,
+    "false_merged_pairs": 3.8
+   },
+   {
+    "round": 9,
+    "vi": 0.4505456673639644,
+    "groups": 20.8,
+    "held_acc": 0.3536,
+    "twins_merged": 0.8,
+    "false_merged_pairs": 3.0
+   },
+   {
+    "round": 10,
+    "vi": 0.3927834023173024,
+    "groups": 21.0,
+    "held_acc": 0.35533333333333333,
+    "twins_merged": 1.2,
+    "false_merged_pairs": 2.4
+   },
+   {
+    "round": 11,
+    "vi": 0.33938153846867813,
+    "groups": 20.8,
+    "held_acc": 0.3569333333333334,
+    "twins_merged": 1.8,
+    "false_merged_pairs": 2.2
+   },
+   {
+    "round": 12,
+    "vi": 0.28161927342201604,
+    "groups": 20.2,
+    "held_acc": 0.358,
+    "twins_merged": 2.6,
+    "false_merged_pairs": 2.0
+   },
+   {
+    "round": 13,
+    "vi": 0.2123045553660215,
+    "groups": 21.2,
+    "held_acc": 0.3622666666666667,
+    "twins_merged": 2.6,
+    "false_merged_pairs": 0.4
+   },
+   {
+    "round": 14,
+    "vi": 0.1545422903193594,
+    "groups": 20.2,
+    "held_acc": 0.364,
+    "twins_merged": 3.6,
+    "false_merged_pairs": 0.4
+   },
+   {
+    "round": 15,
+    "vi": 0.09678002527269726,
+    "groups": 19.2,
+    "held_acc": 0.3664,
+    "twins_merged": 4.6,
+    "false_merged_pairs": 0.4
+   },
+   {
+    "round": 16,
+    "vi": 0.05776226504666211,
+    "groups": 19.0,
+    "held_acc": 0.3658666666666667,
+    "twins_merged": 5.0,
+    "false_merged_pairs": 0.0
+   },
+   {
+    "round": 17,
+    "vi": 0.011552453009332421,
+    "groups": 18.2,
+    "held_acc": 0.36760000000000004,
+    "twins_merged": 5.8,
+    "false_merged_pairs": 0.0
+   },
+   {
+    "round": 18,
+    "vi": 0.0,
+    "groups": 18.0,
+    "held_acc": 0.36773333333333336,
+    "twins_merged": 6.0,
+    "false_merged_pairs": 0.0
+   },
+   {
+    "round": 19,
+    "vi": 0.0,
+    "groups": 18.0,
+    "held_acc": 0.36773333333333336,
+    "twins_merged": 6.0,
+    "false_merged_pairs": 0.0
+   },
+   {
+    "round": 20,
+    "vi": 0.0,
+    "groups": 18.0,
+    "held_acc": 0.36773333333333336,
+    "twins_merged": 6.0,
+    "false_merged_pairs": 0.0
+   },
+   {
+    "round": 21,
+    "vi": 0.0,
+    "groups": 18.0,
+    "held_acc": 0.36773333333333336,
+    "twins_merged": 6.0,
+    "false_merged_pairs": 0.0
+   },
+   {
+    "round": 22,
+    "vi": 0.0,
+    "groups": 18.0,
+    "held_acc": 0.36773333333333336,
+    "twins_merged": 6.0,
+    "false_merged_pairs": 0.0
+   },
+   {
+    "round": 23,
+    "vi": 0.0,
+    "groups": 18.0,
+    "held_acc": 0.36773333333333336,
+    "twins_merged": 6.0,
+    "false_merged_pairs": 0.0
+   },
+   {
+    "round": 24,
+    "vi": 0.0,
+    "groups": 18.0,
+    "held_acc": 0.36773333333333336,
+    "twins_merged": 6.0,
+    "false_merged_pairs": 0.0
+   }
+  ],
+  "mdl_split_only": [
+   {
+    "round": 0,
+    "vi": 0.9588535997745911,
+    "groups": 13.0,
+    "held_acc": 0.23866666666666667,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 10.8
+   },
+   {
+    "round": 1,
+    "vi": 0.901091334727929,
+    "groups": 14.0,
+    "held_acc": 0.2705333333333333,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 9.8
+   },
+   {
+    "round": 2,
+    "vi": 0.8433290696812668,
+    "groups": 15.0,
+    "held_acc": 0.29319999999999996,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 8.8
+   },
+   {
+    "round": 3,
+    "vi": 0.7855668046346047,
+    "groups": 16.0,
+    "held_acc": 0.30333333333333334,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 7.8
+   },
+   {
+    "round": 4,
+    "vi": 0.7278045395879426,
+    "groups": 17.0,
+    "held_acc": 0.3174666666666667,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 6.8
+   },
+   {
+    "round": 5,
+    "vi": 0.6700422745412805,
+    "groups": 18.0,
+    "held_acc": 0.32933333333333337,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 5.8
+   },
+   {
+    "round": 6,
+    "vi": 0.6122800094946184,
+    "groups": 19.0,
+    "held_acc": 0.338,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 4.8
+   },
+   {
+    "round": 7,
+    "vi": 0.5545177444479563,
+    "groups": 20.0,
+    "held_acc": 0.3444,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 3.8
+   },
+   {
+    "round": 8,
+    "vi": 0.49675547940129416,
+    "groups": 21.0,
+    "held_acc": 0.3525333333333333,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 2.8
+   },
+   {
+    "round": 9,
+    "vi": 0.43899321435463207,
+    "groups": 22.0,
+    "held_acc": 0.3552,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 1.8
+   },
+   {
+    "round": 10,
+    "vi": 0.3812309493079699,
+    "groups": 23.0,
+    "held_acc": 0.35986666666666667,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 0.8
+   },
+   {
+    "round": 11,
+    "vi": 0.33502113727064026,
+    "groups": 23.8,
+    "held_acc": 0.3612,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 0.0
+   },
+   {
+    "round": 12,
+    "vi": 0.33502113727064026,
+    "groups": 23.8,
+    "held_acc": 0.3612,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 0.0
+   },
+   {
+    "round": 13,
+    "vi": 0.33502113727064026,
+    "groups": 23.8,
+    "held_acc": 0.3612,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 0.0
+   },
+   {
+    "round": 14,
+    "vi": 0.33502113727064026,
+    "groups": 23.8,
+    "held_acc": 0.3612,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 0.0
+   },
+   {
+    "round": 15,
+    "vi": 0.33502113727064026,
+    "groups": 23.8,
+    "held_acc": 0.3612,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 0.0
+   },
+   {
+    "round": 16,
+    "vi": 0.33502113727064026,
+    "groups": 23.8,
+    "held_acc": 0.3612,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 0.0
+   },
+   {
+    "round": 17,
+    "vi": 0.33502113727064026,
+    "groups": 23.8,
+    "held_acc": 0.3612,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 0.0
+   },
+   {
+    "round": 18,
+    "vi": 0.33502113727064026,
+    "groups": 23.8,
+    "held_acc": 0.3612,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 0.0
+   },
+   {
+    "round": 19,
+    "vi": 0.33502113727064026,
+    "groups": 23.8,
+    "held_acc": 0.3612,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 0.0
+   },
+   {
+    "round": 20,
+    "vi": 0.33502113727064026,
+    "groups": 23.8,
+    "held_acc": 0.3612,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 0.0
+   },
+   {
+    "round": 21,
+    "vi": 0.33502113727064026,
+    "groups": 23.8,
+    "held_acc": 0.3612,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 0.0
+   },
+   {
+    "round": 22,
+    "vi": 0.33502113727064026,
+    "groups": 23.8,
+    "held_acc": 0.3612,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 0.0
+   },
+   {
+    "round": 23,
+    "vi": 0.33502113727064026,
+    "groups": 23.8,
+    "held_acc": 0.3612,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 0.0
+   },
+   {
+    "round": 24,
+    "vi": 0.33502113727064026,
+    "groups": 23.8,
+    "held_acc": 0.3612,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 0.0
+   }
+  ],
+  "no_change": [
+   {
+    "round": 0,
+    "vi": 1.016615864821253,
+    "groups": 12.0,
+    "held_acc": 0.2044,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 11.8
+   },
+   {
+    "round": 1,
+    "vi": 1.016615864821253,
+    "groups": 12.0,
+    "held_acc": 0.2044,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 11.8
+   },
+   {
+    "round": 2,
+    "vi": 1.016615864821253,
+    "groups": 12.0,
+    "held_acc": 0.2044,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 11.8
+   },
+   {
+    "round": 3,
+    "vi": 1.016615864821253,
+    "groups": 12.0,
+    "held_acc": 0.2044,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 11.8
+   },
+   {
+    "round": 4,
+    "vi": 1.016615864821253,
+    "groups": 12.0,
+    "held_acc": 0.2044,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 11.8
+   },
+   {
+    "round": 5,
+    "vi": 1.016615864821253,
+    "groups": 12.0,
+    "held_acc": 0.2044,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 11.8
+   },
+   {
+    "round": 6,
+    "vi": 1.016615864821253,
+    "groups": 12.0,
+    "held_acc": 0.2044,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 11.8
+   },
+   {
+    "round": 7,
+    "vi": 1.016615864821253,
+    "groups": 12.0,
+    "held_acc": 0.2044,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 11.8
+   },
+   {
+    "round": 8,
+    "vi": 1.016615864821253,
+    "groups": 12.0,
+    "held_acc": 0.2044,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 11.8
+   },
+   {
+    "round": 9,
+    "vi": 1.016615864821253,
+    "groups": 12.0,
+    "held_acc": 0.2044,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 11.8
+   },
+   {
+    "round": 10,
+    "vi": 1.016615864821253,
+    "groups": 12.0,
+    "held_acc": 0.2044,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 11.8
+   },
+   {
+    "round": 11,
+    "vi": 1.016615864821253,
+    "groups": 12.0,
+    "held_acc": 0.2044,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 11.8
+   },
+   {
+    "round": 12,
+    "vi": 1.016615864821253,
+    "groups": 12.0,
+    "held_acc": 0.2044,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 11.8
+   },
+   {
+    "round": 13,
+    "vi": 1.016615864821253,
+    "groups": 12.0,
+    "held_acc": 0.2044,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 11.8
+   },
+   {
+    "round": 14,
+    "vi": 1.016615864821253,
+    "groups": 12.0,
+    "held_acc": 0.2044,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 11.8
+   },
+   {
+    "round": 15,
+    "vi": 1.016615864821253,
+    "groups": 12.0,
+    "held_acc": 0.2044,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 11.8
+   },
+   {
+    "round": 16,
+    "vi": 1.016615864821253,
+    "groups": 12.0,
+    "held_acc": 0.2044,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 11.8
+   },
+   {
+    "round": 17,
+    "vi": 1.016615864821253,
+    "groups": 12.0,
+    "held_acc": 0.2044,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 11.8
+   },
+   {
+    "round": 18,
+    "vi": 1.016615864821253,
+    "groups": 12.0,
+    "held_acc": 0.2044,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 11.8
+   },
+   {
+    "round": 19,
+    "vi": 1.016615864821253,
+    "groups": 12.0,
+    "held_acc": 0.2044,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 11.8
+   },
+   {
+    "round": 20,
+    "vi": 1.016615864821253,
+    "groups": 12.0,
+    "held_acc": 0.2044,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 11.8
+   },
+   {
+    "round": 21,
+    "vi": 1.016615864821253,
+    "groups": 12.0,
+    "held_acc": 0.2044,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 11.8
+   },
+   {
+    "round": 22,
+    "vi": 1.016615864821253,
+    "groups": 12.0,
+    "held_acc": 0.2044,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 11.8
+   },
+   {
+    "round": 23,
+    "vi": 1.016615864821253,
+    "groups": 12.0,
+    "held_acc": 0.2044,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 11.8
+   },
+   {
+    "round": 24,
+    "vi": 1.016615864821253,
+    "groups": 12.0,
+    "held_acc": 0.2044,
+    "twins_merged": 0.2,
+    "false_merged_pairs": 11.8
+   }
+  ],
+  "always_random": [
+   {
+    "round": 0,
+    "vi": 0.9819585057932558,
+    "groups": 13.0,
+    "held_acc": 0.21706666666666666,
+    "twins_merged": 0.0,
+    "false_merged_pairs": 11.0
+   },
+   {
+    "round": 1,
+    "vi": 0.9241962407465938,
+    "groups": 14.0,
+    "held_acc": 0.23426666666666668,
+    "twins_merged": 0.0,
+    "false_merged_pairs": 10.0
+   },
+   {
+    "round": 2,
+    "vi": 0.8664339756999316,
+    "groups": 15.0,
+    "held_acc": 0.24746666666666667,
+    "twins_merged": 0.0,
+    "false_merged_pairs": 9.0
+   },
+   {
+    "round": 3,
+    "vi": 0.8086717106532696,
+    "groups": 16.0,
+    "held_acc": 0.25093333333333334,
+    "twins_merged": 0.0,
+    "false_merged_pairs": 8.0
+   },
+   {
+    "round": 4,
+    "vi": 0.7509094456066074,
+    "groups": 17.0,
+    "held_acc": 0.2670666666666667,
+    "twins_merged": 0.0,
+    "false_merged_pairs": 7.0
+   },
+   {
+    "round": 5,
+    "vi": 0.6931471805599453,
+    "groups": 18.0,
+    "held_acc": 0.27746666666666664,
+    "twins_merged": 0.0,
+    "false_merged_pairs": 6.0
+   },
+   {
+    "round": 6,
+    "vi": 0.6353849155132831,
+    "groups": 19.0,
+    "held_acc": 0.2858666666666667,
+    "twins_merged": 0.0,
+    "false_merged_pairs": 5.0
+   },
+   {
+    "round": 7,
+    "vi": 0.5776226504666211,
+    "groups": 20.0,
+    "held_acc": 0.31173333333333336,
+    "twins_merged": 0.0,
+    "false_merged_pairs": 4.0
+   },
+   {
+    "round": 8,
+    "vi": 0.5198603854199589,
+    "groups": 21.0,
+    "held_acc": 0.32533333333333336,
+    "twins_merged": 0.0,
+    "false_merged_pairs": 3.0
+   },
+   {
+    "round": 9,
+    "vi": 0.4620981203732969,
+    "groups": 22.0,
+    "held_acc": 0.34839999999999993,
+    "twins_merged": 0.0,
+    "false_merged_pairs": 2.0
+   },
+   {
+    "round": 10,
+    "vi": 0.4043358553266348,
+    "groups": 23.0,
+    "held_acc": 0.35573333333333335,
+    "twins_merged": 0.0,
+    "false_merged_pairs": 1.0
+   },
+   {
+    "round": 11,
+    "vi": 0.34657359027997264,
+    "groups": 24.0,
+    "held_acc": 0.36013333333333336,
+    "twins_merged": 0.0,
+    "false_merged_pairs": 0.0
+   },
+   {
+    "round": 12,
+    "vi": 0.34657359027997264,
+    "groups": 24.0,
+    "held_acc": 0.36013333333333336,
+    "twins_merged": 0.0,
+    "false_merged_pairs": 0.0
+   },
+   {
+    "round": 13,
+    "vi": 0.34657359027997264,
+    "groups": 24.0,
+    "held_acc": 0.36013333333333336,
+    "twins_merged": 0.0,
+    "false_merged_pairs": 0.0
+   },
+   {
+    "round": 14,
+    "vi": 0.34657359027997264,
+    "groups": 24.0,
+    "held_acc": 0.36013333333333336,
+    "twins_merged": 0.0,
+    "false_merged_pairs": 0.0
+   },
+   {
+    "round": 15,
+    "vi": 0.34657359027997264,
+    "groups": 24.0,
+    "held_acc": 0.36013333333333336,
+    "twins_merged": 0.0,
+    "false_merged_pairs": 0.0
+   },
+   {
+    "round": 16,
+    "vi": 0.34657359027997264,
+    "groups": 24.0,
+    "held_acc": 0.36013333333333336,
+    "twins_merged": 0.0,
+    "false_merged_pairs": 0.0
+   },
+   {
+    "round": 17,
+    "vi": 0.34657359027997264,
+    "groups": 24.0,
+    "held_acc": 0.36013333333333336,
+    "twins_merged": 0.0,
+    "false_merged_pairs": 0.0
+   },
+   {
+    "round": 18,
+    "vi": 0.34657359027997264,
+    "groups": 24.0,
+    "held_acc": 0.36013333333333336,
+    "twins_merged": 0.0,
+    "false_merged_pairs": 0.0
+   },
+   {
+    "round": 19,
+    "vi": 0.34657359027997264,
+    "groups": 24.0,
+    "held_acc": 0.36013333333333336,
+    "twins_merged": 0.0,
+    "false_merged_pairs": 0.0
+   },
+   {
+    "round": 20,
+    "vi": 0.34657359027997264,
+    "groups": 24.0,
+    "held_acc": 0.36013333333333336,
+    "twins_merged": 0.0,
+    "false_merged_pairs": 0.0
+   },
+   {
+    "round": 21,
+    "vi": 0.34657359027997264,
+    "groups": 24.0,
+    "held_acc": 0.36013333333333336,
+    "twins_merged": 0.0,
+    "false_merged_pairs": 0.0
+   },
+   {
+    "round": 22,
+    "vi": 0.34657359027997264,
+    "groups": 24.0,
+    "held_acc": 0.36013333333333336,
+    "twins_merged": 0.0,
+    "false_merged_pairs": 0.0
+   },
+   {
+    "round": 23,
+    "vi": 0.34657359027997264,
+    "groups": 24.0,
+    "held_acc": 0.36013333333333336,
+    "twins_merged": 0.0,
+    "false_merged_pairs": 0.0
+   },
+   {
+    "round": 24,
+    "vi": 0.34657359027997264,
+    "groups": 24.0,
+    "held_acc": 0.36013333333333336,
+    "twins_merged": 0.0,
+    "false_merged_pairs": 0.0
+   }
+  ]
+ },
+ "claims": [
+  {
+   "id": "C1a",
+   "hypothesis": "H2",
+   "statement": "Prompt masking (0.5) lowers task value at tau=1: prompt_effect > 0",
+   "value": 0.40693333333333337,
+   "reference": 0.0,
+   "passed": true,
+   "note": ""
+  },
+  {
+   "id": "C1b",
+   "hypothesis": "H2",
+   "statement": "Model error (0.6) lowers task value at tau=1: model_effect > 0",
+   "value": 0.23866666666666667,
+   "reference": 0.0,
+   "passed": true,
+   "note": ""
+  },
+  {
+   "id": "C2",
+   "hypothesis": "H2",
+   "statement": "A complete prompt still leaves world error > 0 (completeness is not truth)",
+   "value": 0.27341199743828637,
+   "reference": 0.0,
+   "passed": true,
+   "note": ""
+  },
+  {
+   "id": "C3",
+   "hypothesis": "H3",
+   "statement": "Validity gate: mean seed-level risk-violation rate <= 0.10",
+   "value": 0.014285714285714287,
+   "reference": 0.1,
+   "passed": true,
+   "note": ""
+  },
+  {
+   "id": "C4a",
+   "hypothesis": "H4",
+   "statement": "Unanimous accuracy falls when shared error rises (rho 0 -> 0.9, same ontology)",
+   "value": 0.39846099209970476,
+   "reference": 0.6143868828840434,
+   "passed": true,
+   "note": ""
+  },
+  {
+   "id": "C4b",
+   "hypothesis": "H4",
+   "statement": "Crossed ontologies beat a shared ontology in plurality accuracy at every rho",
+   "value": 0.07323999999999997,
+   "reference": 0.0,
+   "passed": true,
+   "note": ""
+  },
+  {
+   "id": "C5a",
+   "hypothesis": "H5",
+   "statement": "Self-admission without verification has negative net claims per cost",
+   "value": -2.8353333333333337,
+   "reference": 0.0,
+   "passed": true,
+   "note": ""
+  },
+  {
+   "id": "C5b",
+   "hypothesis": "H5",
+   "statement": "Audit with retraction raises store precision over gate + verifier",
+   "value": 0.9532578655376984,
+   "reference": 0.8594125661846037,
+   "passed": true,
+   "note": ""
+  },
+  {
+   "id": "C5c",
+   "hypothesis": "H5",
+   "statement": "No condition shows explosive (power exponent > 1) growth of distinct novel classes",
+   "value": 0.06781285254718789,
+   "reference": 1.0,
+   "passed": true,
+   "note": ""
+  },
+  {
+   "id": "C6",
+   "hypothesis": "H6",
+   "statement": "MDL split choice beats budget-matched random splitting in held-out accuracy",
+   "value": 0.39893333333333336,
+   "reference": 0.39253333333333335,
+   "passed": true,
+   "note": ""
+  },
+  {
+   "id": "C6b",
+   "hypothesis": "H6",
+   "statement": "Bidirectional MDL ends closer (VI) to the true ontology than split-only or random",
+   "value": 0.0,
+   "reference": 0.33502113727064026,
+   "passed": true,
+   "note": ""
+  }
+ ],
  "config": {
   "schema_version": 2,
   "seeds": [
@@ -3365,7 +4278,7 @@
    "known_frac": 0.5
   },
   "versions": {
-   "numpy": "2.5.5",
+   "numpy": "2.5.3",
    "scipy": "1.18.1",
    "epistemic-space": "0.1.0",
    "epistemic-gate": "0.1.0",

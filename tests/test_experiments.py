@@ -77,6 +77,32 @@ def test_cli_writes_standard_json_to_nested_directory(tmp_path):
         pytest.fail(f"Non-JSON number: {value}")
 
     data = json.loads((path / "results.json").read_text(), parse_constant=reject_constant)
-    assert set(data) == {"E1", "E2", "E3", "E4", "E5", "E6", "config"}
+    assert set(data) == {"E1", "E2", "E3", "E4", "E5", "E6", "E6b", "claims", "config"}
+    assert {c["id"] for c in data["claims"]} >= {"C1a", "C3", "C6b"}
     assert data["config"]["schema_version"] == 2
     assert data["config"]["seeds"] == [0]
+
+
+def test_e6b_twin_world_and_policies():
+    from leapsim.experiments import _twin_world, e6b_twins
+    w, pairs, true = _twin_world(0, 6)
+    assert true.n_blocks == w.k - 6
+    assert all(np.allclose(w.W[a], w.W[b]) for a, b in pairs)
+    out = e6b_twins(seeds=[0], T=6, per_round=120)
+    assert set(out) >= {"mdl_bidirectional", "mdl_split_only", "no_change", "always_random"}
+    assert out["no_change"][-1]["groups"] == 12
+    assert out["always_random"][-1]["groups"] == 18
+    assert out["mdl_split_only"][-1]["twins_merged"] <= out["mdl_split_only"][0]["twins_merged"] + 0
+
+
+def test_world_kw_is_passed_to_every_experiment():
+    from leapsim.experiments import e2_error_sources
+    rows = e2_error_sources(seeds=[0], masks=[0.0], n=60, world_kw={"signal": 6.0})
+    base = e2_error_sources(seeds=[0], masks=[0.0], n=60)
+    assert rows[0]["world"] < base[0]["world"]          # stronger signal -> less world error
+
+
+def test_claims_are_evaluated_and_unevaluable_ones_flagged():
+    from leapsim.claims import evaluate_claims
+    out = evaluate_claims({})
+    assert all(c["passed"] is None and c["note"].startswith("not evaluable") for c in out)

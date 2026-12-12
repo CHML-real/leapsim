@@ -37,7 +37,7 @@ def _auroc(s: np.ndarray, y: np.ndarray) -> float:
 # ------------------------------------------------------------------ E1
 def e1_leap(seeds=range(5), taus=(0.5, 0.75, 1.0, 1.5, 2.0, 3.0), n=3000,
             masks=(0.0, 0.25, 0.5, 0.75), model_errors=(0.0, 0.6), false_cost=1.0,
-            novelty_bonus=1.0):
+            novelty_bonus=1.0, world_kw=None):
     """Measure the same expected-utility boundary across paired interventions."""
     taus = tuple(taus)
     model_errors = tuple(model_errors)
@@ -49,7 +49,7 @@ def e1_leap(seeds=range(5), taus=(0.5, 0.75, 1.0, 1.5, 2.0, 3.0), n=3000,
     cells = {(tau, mask, error): [] for tau in taus for mask in masks for error in model_errors}
     crossings = {key: [] for key in cells}
     for seed in seeds:
-        w = World(seed=seed)
+        w = World(seed=seed, **(world_kw or {}))
         uniforms = np.random.default_rng(175 + seed).random(n)
         for mask in masks:
             b = w.sample(n, mask, np.random.default_rng(100 + seed))
@@ -149,13 +149,13 @@ def _paired_prompt_laws(world, model, batch, rng, mc=48):
 
 
 # ------------------------------------------------------------------ E2
-def e2_error_sources(seeds=range(5), masks=(0.0, 0.25, 0.5, 0.75), n=3000):
+def e2_error_sources(seeds=range(5), masks=(0.0, 0.25, 0.5, 0.75), n=3000, world_kw=None):
     rows = []
     factors = ("incompleteness", "model", "ontology")
     for mask in masks:
         acc = []
         for seed in seeds:
-            w = World(seed=seed)
+            w = World(seed=seed, **(world_kw or {}))
             b = w.sample(n, mask, np.random.default_rng(200 + seed))
             g = Generator(w, seed=seed + 7, familiarity=0.0)
             full, observed = _paired_prompt_laws(w, g, b, np.random.default_rng(250 + seed))
@@ -213,7 +213,7 @@ def _efficiency_peak(rows, own_efficiencies):
 
 
 def e3_boundaries(seeds=range(5), taus=(0.5, 0.75, 1.0, 1.5, 2.0, 3.0, 5.0),
-                  n=2000, k_samples=4, alpha=0.5, alphas=None):
+                  n=2000, k_samples=4, alpha=0.5, alphas=None, world_kw=None):
     if k_samples < 1:
         raise ValueError("At least one proposal per prompt is required")
     levels = tuple(alphas) if alphas is not None else (alpha,)
@@ -221,7 +221,7 @@ def e3_boundaries(seeds=range(5), taus=(0.5, 0.75, 1.0, 1.5, 2.0, 3.0, 5.0),
     for tau in taus:
         acc = {level: [] for level in levels}
         for seed in seeds:
-            w = World(seed=seed)
+            w = World(seed=seed, **(world_kw or {}))
             rng = np.random.default_rng(300 + seed)
             g = Generator(w, seed=seed + 7)
             cal, test = w.sample(n, 0.25, rng), w.sample(n, 0.25, rng)
@@ -278,13 +278,13 @@ def _pooled_risk(records):
 
 
 # ------------------------------------------------------------------ E4
-def e4_dual_ensemble(seeds=range(5), rhos=(0.0, 0.5, 0.9), M=5, n=2000, tau=0.7):
+def e4_dual_ensemble(seeds=range(5), rhos=(0.0, 0.5, 0.9), M=5, n=2000, tau=0.7, world_kw=None):
     rows = []
     for rho in rhos:
         for mode in ("same_ontology", "crossed_ontology"):
             acc = []
             for s in seeds:
-                w = World(seed=s)
+                w = World(seed=s, **(world_kw or {}))
                 rng = np.random.default_rng(400 + s)
                 shared = np.random.default_rng(900 + s).normal(size=w.W.shape)
                 base = Partition.random_pairs(w.k, np.random.default_rng(s), 0.5)
@@ -361,12 +361,12 @@ def _fit_growth(y: np.ndarray) -> dict:
 
 
 def e5_growth(seeds=range(5), T=30, per_round=150, tau=1.5,
-              conditions=("no_verifier", "verifier", "gate_verifier", "gate_verifier_audit")):
+              conditions=("no_verifier", "verifier", "gate_verifier", "gate_verifier_audit"), world_kw=None):
     res = {}
     for cond in conditions:
         traj = []
         for s in seeds:
-            w = World(seed=s)
+            w = World(seed=s, **(world_kw or {}))
             query_rng, generation_rng, verifier_rng, explore_rng, audit_rng = (
                 np.random.default_rng(child) for child in np.random.SeedSequence([500, s]).spawn(5)
             )
@@ -436,12 +436,12 @@ def e5_growth(seeds=range(5), T=30, per_round=150, tau=1.5,
 
 
 # ------------------------------------------------------------------ E6
-def e6_ontology(seeds=range(5), T=25, per_round=120, penalty=1.0):
+def e6_ontology(seeds=range(5), T=25, per_round=120, penalty=1.0, world_kw=None):
     """Compare MDL with no split, random budget-matched, and unconditional splitting."""
     modes = ("mdl", "no_split", "matched_random", "always_random")
     out = {mode: [] for mode in modes}
     for seed in seeds:
-        w = World(seed=seed)
+        w = World(seed=seed, **(world_kw or {}))
         rng = np.random.default_rng(600 + seed)
         control = np.random.default_rng(625 + seed)
         true = Partition.identity(w.k)
@@ -492,3 +492,130 @@ def e6_ontology(seeds=range(5), T=25, per_round=120, penalty=1.0):
         mode: [dict(round=t, **_mean_rows([hist[t] for hist in out[mode]])) for t in range(T)]
         for mode in modes
     }
+
+
+# ------------------------------------------------------------------ E6b
+def _twin_world(seed, n_twins, world_kw=None):
+    """A world whose true ontology is coarser than its class list: each twin pair shares
+    one weight row, so the two classes are indistinguishable from any context."""
+    w = World(seed=seed, **(world_kw or {}))
+    if 2 * n_twins > w.k:
+        raise ValueError("too many twin pairs for the number of classes")
+    atoms = np.random.default_rng(700 + seed).permutation(w.k)[: 2 * n_twins]
+    pairs = [(int(a), int(b)) for a, b in zip(atoms[::2], atoms[1::2], strict=True)]
+    labels = np.arange(w.k)
+    for a, b in pairs:
+        w.W[b] = w.W[a]
+        labels[b] = labels[a]
+    return w, pairs, Partition(tuple(labels.tolist()))
+
+
+_TEMPERATURE_GRID = np.geomspace(0.25, 8.0, 41)
+
+
+def _calibrated_probs(logits, y, grid=_TEMPERATURE_GRID):
+    """Temperature-scale stored logits by maximum likelihood on the labelled store, so that
+    MDL gains are not driven by an over-confident generator."""
+    idx = np.arange(len(y))
+    scores = [float(np.mean(np.log(np.clip(softmax(logits / t)[idx, y], 1e-12, 1)))) for t in grid]
+    return softmax(logits / grid[int(np.argmax(scores))])
+
+
+def _split_candidates(onto, p, y, gate):
+    out = {}
+    for grp in np.unique(onto.arr()):
+        mem = onto.members(grp)
+        sel = np.isin(y, mem)
+        if len(mem) < 2 or sel.sum() < gate.min_n:
+            continue
+        pin = p[sel][:, mem]
+        pin = pin / pin.sum(1, keepdims=True)
+        new = np.log(np.clip(pin[np.arange(sel.sum()), np.searchsorted(mem, y[sel])], 1e-12, 1))
+        out[f"split:{int(grp)}"] = (new, np.full(sel.sum(), -np.log(len(mem))), len(mem) - 1)
+    return out
+
+
+def _merge_candidates(onto, p, y, gate):
+    """Merging blocks g and h: the old model distinguishes g from h through the
+    generator's block masses; the merged block is uniform over its members."""
+    out = {}
+    lab = onto.arr()
+    groups = [int(g) for g in np.unique(lab)]
+    block_mass = np.stack([p[:, lab == g].sum(1) for g in groups], 1)   # (n, blocks)
+    col = {g: i for i, g in enumerate(groups)}
+    size = {g: int((lab == g).sum()) for g in groups}
+    for i, g in enumerate(groups):
+        for h in groups[i + 1:]:
+            sel = np.isin(lab[y], (g, h))
+            if sel.sum() < gate.min_n:
+                continue
+            yb = lab[y[sel]]
+            mg, mh = block_mass[sel, col[g]], block_mass[sel, col[h]]
+            own = np.where(yb == g, mg, mh)
+            own_size = np.where(yb == g, size[g], size[h])
+            old = np.log(np.clip(own / (mg + mh), 1e-12, 1)) - np.log(own_size)
+            new = np.full(sel.sum(), -np.log(size[g] + size[h]))
+            out[f"merge:{g}:{h}"] = (new, old, -1)
+    return out
+
+
+def _apply(onto, name):
+    parts = name.split(":")
+    if parts[0] == "split":
+        return onto.split(int(parts[1]))
+    return onto.merge(int(parts[1]), int(parts[2]))
+
+
+def _pair_stats(onto, true, pairs):
+    lab, tl = onto.arr(), true.arr()
+    same_onto = lab[:, None] == lab[None, :]
+    same_true = tl[:, None] == tl[None, :]
+    upper = np.triu(np.ones_like(same_onto, dtype=bool), 1)
+    return dict(twins_merged=int(sum(lab[a] == lab[b] for a, b in pairs)),
+                false_merged_pairs=int(np.sum(same_onto & ~same_true & upper)))
+
+
+def e6b_twins(seeds=range(5), T=25, per_round=120, n_twins=6, penalty=1.0, calibrate=True,
+              world_kw=None):
+    """E6b: a world that needs merges as well as splits. Policies: bidirectional MDL,
+    split-only MDL, no change, and unconditional random splitting."""
+    modes = ("mdl_bidirectional", "mdl_split_only", "no_change", "always_random")
+    out = {mode: [] for mode in modes}
+    for seed in seeds:
+        w, pairs, true = _twin_world(seed, n_twins, world_kw)
+        rng = np.random.default_rng(800 + seed)
+        control = np.random.default_rng(825 + seed)
+        start = Partition.random_pairs(w.k, np.random.default_rng(seed), 1.0)
+        g = Generator(w, seed=seed + 7, model_err=0.4, ontology=start, familiarity=0.0)
+        gate = OntologyGate(penalty=penalty)
+        parts = dict.fromkeys(modes, start)
+        held = w.sample(1500, 0.25, np.random.default_rng(88 + seed))
+        store_p, store_y, hist = [], [], {mode: [] for mode in modes}
+        for _ in range(T):
+            b = w.sample(per_round, 0.25, rng)
+            store_y.append(np.where(rng.random(b.n) < 0.08, rng.integers(0, w.k, b.n), b.y))
+            store_p.append(w.signal * g.features(b) @ g.W_hat.T)        # logits
+            y = np.concatenate(store_y)
+            p = _calibrated_probs(np.concatenate(store_p), y) if calibrate else softmax(np.concatenate(store_p))
+            for mode in ("mdl_bidirectional", "mdl_split_only"):
+                cands = _split_candidates(parts[mode], p, y, gate)
+                if mode == "mdl_bidirectional":
+                    cands |= _merge_candidates(parts[mode], p, y, gate)
+                if cands:
+                    decision = gate.decide(cands)
+                    if decision.candidate is not None:
+                        parts[mode] = _apply(parts[mode], decision.candidate)
+            onto = parts["always_random"]
+            eligible = [grp for grp in np.unique(onto.arr()) if len(onto.members(grp)) > 1]
+            if eligible:
+                parts["always_random"] = onto.split(int(control.choice(eligible)))
+            for mode, onto in parts.items():
+                g.ontology = onto
+                hist[mode].append(dict(vi=variation_of_information(onto, true), groups=onto.n_groups,
+                                       held_acc=float(np.mean(g.predict(held).argmax(1) == held.y)),
+                                       **_pair_stats(onto, true, pairs)))
+        for mode in modes:
+            out[mode].append(hist[mode])
+    return {"n_twins": n_twins, "calibrated": calibrate,
+            **{mode: [dict(round=t, **_mean_rows([h[t] for h in out[mode]])) for t in range(T)]
+               for mode in modes}}

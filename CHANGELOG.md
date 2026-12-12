@@ -4,6 +4,11 @@
 
 ### Added
 
+- E6b: a twin-class world whose true ontology needs merges; bidirectional MDL (split and merge,
+  temperature-calibrated gains), split-only MDL, no change and unconditional random splitting.
+- `leapsim.claims`: pre-registered claim checks C1a–C6b written into results.json.
+- `world_kw` on every experiment for sensitivity sweeps.
+
 - E1 reports `intuition_rate` and `hallucination_rate` from the shared epistemic-space `Outcome5` rule.
 
 ### Fixed
