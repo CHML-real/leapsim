@@ -1,6 +1,6 @@
 # leapsim
 
-[![PyPI](https://img.shields.io/pypi/v/leapsim)](https://pypi.org/project/leapsim/) [![Python](https://img.shields.io/pypi/pyversions/leapsim)](https://pypi.org/project/leapsim/) [![CI](https://github.com/CHML-real/leapsim/actions/workflows/ci.yml/badge.svg)](https://github.com/CHML-real/leapsim/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![PyPI](https://img.shields.io/pypi/v/leapsim)](https://pypi.org/project/leapsim/) [![Python](https://img.shields.io/pypi/pyversions/leapsim)](https://pypi.org/project/leapsim/) [![CI](https://github.com/CHML-real/leapsim/actions/workflows/ci.yml/badge.svg)](https://github.com/CHML-real/leapsim/actions/workflows/ci.yml) [![License: CHML Restricted](https://img.shields.io/badge/license-CHML%20Restricted-red.svg)](LICENSE)
 
 Simulation testbed for generative leaps in language models: intuition vs hallucination, sources of error,
 uncertainty boundaries, dual ensembles, self-regulated knowledge growth and ontology restructuring.
@@ -89,4 +89,6 @@ Use the --seeds 30 option for a larger run.
 
 ## License
 
-MIT
+CHML Restricted License (Korea Exclusion) v1.0 — see [LICENSE](LICENSE).
+Use by nationals and legal entities of the Republic of Korea is not permitted, except for the author, Chaemun Lee (이채문).
+Versions released before 2026-12-17 remain under the MIT License.

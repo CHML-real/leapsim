@@ -8,7 +8,7 @@ version = "0.2.0"
 description = "Simulation testbed for generative leaps: intuition vs hallucination, error sources, uncertainty boundaries, dual ensembles, self-regulated knowledge growth, ontology restructuring."
 readme = "README.md"
 requires-python = ">=3.10"
-license = "MIT"
+license = "LicenseRef-CHML-Restricted"
 license-files = ["LICENSE"]
 authors = [{ name = "Chaemun Lee" }]
 keywords = ["hallucination", "intuition", "uncertainty", "simulation", "conformal risk control", "ensembles", "knowledge growth"]
